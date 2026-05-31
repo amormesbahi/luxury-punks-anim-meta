@@ -1,0 +1,105 @@
+{
+  "name": "Luxury Punks #147",
+  "description": "A high-end collection of luxury cybernetic punks with metallic assets.",
+  "image": "https://raw.githubusercontent.com/amormesbahi/luxury-punks-anim/main/images/147.svg",
+  "animation_url": "https://amormesbahi.github.io/luxury-punks-anim/html/147.html",
+  "external_url": "https://amormesbahi.github.io/luxury-punks-anim/html/147.html",
+  "attributes": [
+    {
+      "trait_type": "Primary Background",
+      "value": "Cyan Pulse"
+    },
+    {
+      "trait_type": "Secondary Background",
+      "value": "Magenta Static"
+    },
+    {
+      "trait_type": "Skin Tone",
+      "value": "Alien Indigo"
+    },
+    {
+      "trait_type": "Archetype Base",
+      "value": "Soft Female Profile"
+    },
+    {
+      "trait_type": "Gender",
+      "value": "female"
+    },
+    {
+      "trait_type": "Headwear",
+      "value": "Long Neon Hair"
+    },
+    {
+      "trait_type": "Eyewear",
+      "value": "None"
+    },
+    {
+      "trait_type": "Facial Hair",
+      "value": "None"
+    },
+    {
+      "trait_type": "Lip Color",
+      "value": "None"
+    },
+    {
+      "trait_type": "Earring Set",
+      "value": "Emerald Stud"
+    },
+    {
+      "trait_type": "Neckwear",
+      "value": "Neural Link Connector"
+    },
+    {
+      "trait_type": "Mouth Accessory",
+      "value": "LEGENDARY: Chronos Time-Shift (Animated)"
+    },
+    {
+      "trait_type": "Primary Clothing",
+      "value": "Wavy Ships Glitch"
+    },
+    {
+      "trait_type": "Secondary Clothing",
+      "value": "Denim Jacket"
+    },
+    {
+      "trait_type": "Primary Watch",
+      "value": "Retro Digital Steel"
+    },
+    {
+      "trait_type": "Secondary Watch",
+      "value": "Oyster Professional"
+    },
+    {
+      "trait_type": "Hand Interaction",
+      "value": "Pointing Hand"
+    },
+    {
+      "trait_type": "Mental Activity",
+      "value": "Suspicious Squint"
+    },
+    {
+      "trait_type": "Tier",
+      "value": "Rare"
+    },
+    {
+      "trait_type": "Watch Case",
+      "value": "Square Tank"
+    },
+    {
+      "trait_type": "Watch Bezel",
+      "value": "Celtic Knotwork"
+    },
+    {
+      "trait_type": "Watch Dial",
+      "value": "Chronograph"
+    },
+    {
+      "trait_type": "Watch Metal",
+      "value": "Stainless Steel"
+    },
+    {
+      "trait_type": "Watch Face",
+      "value": "Snow White"
+    }
+  ]
+}

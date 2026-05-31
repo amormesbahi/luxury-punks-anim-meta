@@ -1,0 +1,85 @@
+{
+  "name": "Luxury Punks #339",
+  "description": "A high-end collection of luxury cybernetic punks with metallic assets.",
+  "image": "https://raw.githubusercontent.com/amormesbahi/luxury-punks-anim/main/images/339.svg",
+  "animation_url": "https://amormesbahi.github.io/luxury-punks-anim/html/339.html",
+  "external_url": "https://amormesbahi.github.io/luxury-punks-anim/html/339.html",
+  "attributes": [
+    {
+      "trait_type": "Primary Background",
+      "value": "Indigo Scanline"
+    },
+    {
+      "trait_type": "Secondary Background",
+      "value": "Sky Static"
+    },
+    {
+      "trait_type": "Skin Tone",
+      "value": "Alien Indigo"
+    },
+    {
+      "trait_type": "Archetype Base",
+      "value": "Male Profile"
+    },
+    {
+      "trait_type": "Gender",
+      "value": "male"
+    },
+    {
+      "trait_type": "Headwear",
+      "value": "Forward Cap"
+    },
+    {
+      "trait_type": "Eyewear",
+      "value": "Plasma Edge Visor (Animated)"
+    },
+    {
+      "trait_type": "Facial Hair",
+      "value": "Clean Shaven"
+    },
+    {
+      "trait_type": "Lip Color",
+      "value": "None"
+    },
+    {
+      "trait_type": "Earring Set",
+      "value": "None"
+    },
+    {
+      "trait_type": "Neckwear",
+      "value": "Spiked Leather Choker"
+    },
+    {
+      "trait_type": "Mouth Accessory",
+      "value": "LEGENDARY: Plasma Overlord Shield (Animated)"
+    },
+    {
+      "trait_type": "Primary Clothing",
+      "value": "Stealth Suit"
+    },
+    {
+      "trait_type": "Secondary Clothing",
+      "value": "Neon Hoodie"
+    },
+    {
+      "trait_type": "Primary Watch",
+      "value": "None"
+    },
+    {
+      "trait_type": "Secondary Watch",
+      "value": "Oyster Professional"
+    },
+    {
+      "trait_type": "Hand Interaction",
+      "value": "None"
+    },
+    {
+      "trait_type": "Mental Activity",
+      "value": "Active Smoker & Blinking"
+    },
+    {
+      "trait_type": "Tier",
+      "value": "Rare"
+    }
+  ]
+}

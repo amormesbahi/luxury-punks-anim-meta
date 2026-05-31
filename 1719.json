@@ -1,0 +1,105 @@
+{
+  "name": "Luxury Punks #1719",
+  "description": "A high-end collection of luxury cybernetic punks with metallic assets.",
+  "image": "https://raw.githubusercontent.com/amormesbahi/luxury-punks-anim/main/images/1719.svg",
+  "animation_url": "https://amormesbahi.github.io/luxury-punks-anim/html/1719.html",
+  "external_url": "https://amormesbahi.github.io/luxury-punks-anim/html/1719.html",
+  "attributes": [
+    {
+      "trait_type": "Primary Background",
+      "value": "Violet Wave"
+    },
+    {
+      "trait_type": "Secondary Background",
+      "value": "Lime Glitch"
+    },
+    {
+      "trait_type": "Skin Tone",
+      "value": "Bronze Human"
+    },
+    {
+      "trait_type": "Archetype Base",
+      "value": "Male Profile"
+    },
+    {
+      "trait_type": "Gender",
+      "value": "male"
+    },
+    {
+      "trait_type": "Headwear",
+      "value": "Holographic Leafs"
+    },
+    {
+      "trait_type": "Eyewear",
+      "value": "None"
+    },
+    {
+      "trait_type": "Facial Hair",
+      "value": "Shadow Beard"
+    },
+    {
+      "trait_type": "Lip Color",
+      "value": "None"
+    },
+    {
+      "trait_type": "Earring Set",
+      "value": "Diamond Chandelier"
+    },
+    {
+      "trait_type": "Neckwear",
+      "value": "Pulsing Obsidian Disc"
+    },
+    {
+      "trait_type": "Mouth Accessory",
+      "value": "None"
+    },
+    {
+      "trait_type": "Primary Clothing",
+      "value": "Gold Chainmail"
+    },
+    {
+      "trait_type": "Secondary Clothing",
+      "value": "Glass Fiber Chrome"
+    },
+    {
+      "trait_type": "Primary Watch",
+      "value": "Oyster Professional"
+    },
+    {
+      "trait_type": "Secondary Watch",
+      "value": "Cyber Holograph"
+    },
+    {
+      "trait_type": "Hand Interaction",
+      "value": "Hand Shake"
+    },
+    {
+      "trait_type": "Mental Activity",
+      "value": "Scanning Cyber Laser"
+    },
+    {
+      "trait_type": "Tier",
+      "value": "Rare"
+    },
+    {
+      "trait_type": "Watch Case",
+      "value": "Gear Tourbillon"
+    },
+    {
+      "trait_type": "Watch Bezel",
+      "value": "Diver Base"
+    },
+    {
+      "trait_type": "Watch Dial",
+      "value": "Chronograph"
+    },
+    {
+      "trait_type": "Watch Metal",
+      "value": "Rose Gold"
+    },
+    {
+      "trait_type": "Watch Face",
+      "value": "Burgundy"
+    }
+  ]
+}

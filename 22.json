@@ -1,0 +1,85 @@
+{
+  "name": "Legendary Punk #22",
+  "description": "A high-end collection of luxury cybernetic punks with metallic assets.",
+  "image": "https://raw.githubusercontent.com/amormesbahi/luxury-punks-anim/main/images/22.svg",
+  "animation_url": "https://amormesbahi.github.io/luxury-punks-anim/html/22.html",
+  "external_url": "https://amormesbahi.github.io/luxury-punks-anim/html/22.html",
+  "attributes": [
+    {
+      "trait_type": "Primary Background",
+      "value": "Warp Speed #23"
+    },
+    {
+      "trait_type": "Secondary Background",
+      "value": "Orange Particles"
+    },
+    {
+      "trait_type": "Skin Tone",
+      "value": "Shadow Matter"
+    },
+    {
+      "trait_type": "Archetype Base",
+      "value": "Soft Female Profile"
+    },
+    {
+      "trait_type": "Gender",
+      "value": "female"
+    },
+    {
+      "trait_type": "Headwear",
+      "value": "Medusa Cables"
+    },
+    {
+      "trait_type": "Eyewear",
+      "value": "LEGENDARY: Plasma Storm Shield (Animated)"
+    },
+    {
+      "trait_type": "Facial Hair",
+      "value": "None"
+    },
+    {
+      "trait_type": "Lip Color",
+      "value": "None"
+    },
+    {
+      "trait_type": "Earring Set",
+      "value": "None"
+    },
+    {
+      "trait_type": "Neckwear",
+      "value": "Platinum Heavy Link"
+    },
+    {
+      "trait_type": "Mouth Accessory",
+      "value": "Neon Lazer Rayon (Animated)"
+    },
+    {
+      "trait_type": "Primary Clothing",
+      "value": "Silk Kimono"
+    },
+    {
+      "trait_type": "Secondary Clothing",
+      "value": "None"
+    },
+    {
+      "trait_type": "Primary Watch",
+      "value": "LEGENDARY: Kinetic Burst"
+    },
+    {
+      "trait_type": "Secondary Watch",
+      "value": "Retro Digital Steel"
+    },
+    {
+      "trait_type": "Hand Interaction",
+      "value": "Hand Shake"
+    },
+    {
+      "trait_type": "Mental Activity",
+      "value": "Static Punk"
+    },
+    {
+      "trait_type": "Tier",
+      "value": "Legendary"
+    }
+  ]
+}

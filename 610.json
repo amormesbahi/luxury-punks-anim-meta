@@ -1,0 +1,85 @@
+{
+  "name": "Legendary Punk #610",
+  "description": "A high-end collection of luxury cybernetic punks with metallic assets.",
+  "image": "https://raw.githubusercontent.com/amormesbahi/luxury-punks-anim/main/images/610.svg",
+  "animation_url": "https://amormesbahi.github.io/luxury-punks-anim/html/610.html",
+  "external_url": "https://amormesbahi.github.io/luxury-punks-anim/html/610.html",
+  "attributes": [
+    {
+      "trait_type": "Primary Background",
+      "value": "Silicon Soul #61"
+    },
+    {
+      "trait_type": "Secondary Background",
+      "value": "Violet Particles"
+    },
+    {
+      "trait_type": "Skin Tone",
+      "value": "Liquid Mercury"
+    },
+    {
+      "trait_type": "Archetype Base",
+      "value": "Male Profile"
+    },
+    {
+      "trait_type": "Gender",
+      "value": "male"
+    },
+    {
+      "trait_type": "Headwear",
+      "value": "Solar Crown"
+    },
+    {
+      "trait_type": "Eyewear",
+      "value": "LEGENDARY: Plasma Storm Shield (Animated)"
+    },
+    {
+      "trait_type": "Facial Hair",
+      "value": "Clean Shaven"
+    },
+    {
+      "trait_type": "Lip Color",
+      "value": "None"
+    },
+    {
+      "trait_type": "Earring Set",
+      "value": "Gold Hoop"
+    },
+    {
+      "trait_type": "Neckwear",
+      "value": "None"
+    },
+    {
+      "trait_type": "Mouth Accessory",
+      "value": "Magenta Pulse Filter"
+    },
+    {
+      "trait_type": "Primary Clothing",
+      "value": "Shadow Cloak"
+    },
+    {
+      "trait_type": "Secondary Clothing",
+      "value": "Puffer Jacket"
+    },
+    {
+      "trait_type": "Primary Watch",
+      "value": "LEGENDARY: Obsidian Sun"
+    },
+    {
+      "trait_type": "Secondary Watch",
+      "value": "Oyster Professional"
+    },
+    {
+      "trait_type": "Hand Interaction",
+      "value": "Peace Sign"
+    },
+    {
+      "trait_type": "Mental Activity",
+      "value": "Pulsing Iris (Hypnotic)"
+    },
+    {
+      "trait_type": "Tier",
+      "value": "Legendary"
+    }
+  ]
+}

@@ -1,0 +1,85 @@
+{
+  "name": "Luxury Punks #1274",
+  "description": "A high-end collection of luxury cybernetic punks with metallic assets.",
+  "image": "https://raw.githubusercontent.com/amormesbahi/luxury-punks-anim/main/images/1274.svg",
+  "animation_url": "https://amormesbahi.github.io/luxury-punks-anim/html/1274.html",
+  "external_url": "https://amormesbahi.github.io/luxury-punks-anim/html/1274.html",
+  "attributes": [
+    {
+      "trait_type": "Primary Background",
+      "value": "Amber Grid"
+    },
+    {
+      "trait_type": "Secondary Background",
+      "value": "Violet Grid"
+    },
+    {
+      "trait_type": "Skin Tone",
+      "value": "Fair Light"
+    },
+    {
+      "trait_type": "Archetype Base",
+      "value": "Alien Female Profile"
+    },
+    {
+      "trait_type": "Gender",
+      "value": "female"
+    },
+    {
+      "trait_type": "Headwear",
+      "value": "None"
+    },
+    {
+      "trait_type": "Eyewear",
+      "value": "Standard Eye"
+    },
+    {
+      "trait_type": "Facial Hair",
+      "value": "None"
+    },
+    {
+      "trait_type": "Lip Color",
+      "value": "Neon Cyan Lips"
+    },
+    {
+      "trait_type": "Earring Set",
+      "value": "Onyx Spike"
+    },
+    {
+      "trait_type": "Neckwear",
+      "value": "None"
+    },
+    {
+      "trait_type": "Mouth Accessory",
+      "value": "Amethyst Gem Guard"
+    },
+    {
+      "trait_type": "Primary Clothing",
+      "value": "Midnight Corset"
+    },
+    {
+      "trait_type": "Secondary Clothing",
+      "value": "Flannel Shirt"
+    },
+    {
+      "trait_type": "Primary Watch",
+      "value": "None"
+    },
+    {
+      "trait_type": "Secondary Watch",
+      "value": "Luxury Gold Watch"
+    },
+    {
+      "trait_type": "Hand Interaction",
+      "value": "None"
+    },
+    {
+      "trait_type": "Mental Activity",
+      "value": "Rapid Eye Twitch"
+    },
+    {
+      "trait_type": "Tier",
+      "value": "Common"
+    }
+  ]
+}

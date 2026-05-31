@@ -1,0 +1,105 @@
+{
+  "name": "Luxury Punks #485",
+  "description": "A high-end collection of luxury cybernetic punks with metallic assets.",
+  "image": "https://raw.githubusercontent.com/amormesbahi/luxury-punks-anim/main/images/485.svg",
+  "animation_url": "https://amormesbahi.github.io/luxury-punks-anim/html/485.html",
+  "external_url": "https://amormesbahi.github.io/luxury-punks-anim/html/485.html",
+  "attributes": [
+    {
+      "trait_type": "Primary Background",
+      "value": "Sky Pulse"
+    },
+    {
+      "trait_type": "Secondary Background",
+      "value": "Indigo Matrix"
+    },
+    {
+      "trait_type": "Skin Tone",
+      "value": "Zombie PVD"
+    },
+    {
+      "trait_type": "Archetype Base",
+      "value": "Male Profile"
+    },
+    {
+      "trait_type": "Gender",
+      "value": "male"
+    },
+    {
+      "trait_type": "Headwear",
+      "value": "Forward Cap"
+    },
+    {
+      "trait_type": "Eyewear",
+      "value": "Standard Eye"
+    },
+    {
+      "trait_type": "Facial Hair",
+      "value": "Clean Shaven"
+    },
+    {
+      "trait_type": "Lip Color",
+      "value": "None"
+    },
+    {
+      "trait_type": "Earring Set",
+      "value": "None"
+    },
+    {
+      "trait_type": "Neckwear",
+      "value": "Plasma Carbon Stole"
+    },
+    {
+      "trait_type": "Mouth Accessory",
+      "value": "None"
+    },
+    {
+      "trait_type": "Primary Clothing",
+      "value": "Raincoat"
+    },
+    {
+      "trait_type": "Secondary Clothing",
+      "value": "Stealth Suit"
+    },
+    {
+      "trait_type": "Primary Watch",
+      "value": "Cyber Holograph"
+    },
+    {
+      "trait_type": "Secondary Watch",
+      "value": "Retro Digital Steel"
+    },
+    {
+      "trait_type": "Hand Interaction",
+      "value": "Pointing Hand"
+    },
+    {
+      "trait_type": "Mental Activity",
+      "value": "Active Smoker & Blinking"
+    },
+    {
+      "trait_type": "Tier",
+      "value": "Rare"
+    },
+    {
+      "trait_type": "Watch Case",
+      "value": "Pentagon Pilot"
+    },
+    {
+      "trait_type": "Watch Bezel",
+      "value": "Engraved Floral"
+    },
+    {
+      "trait_type": "Watch Dial",
+      "value": "Honeycomb"
+    },
+    {
+      "trait_type": "Watch Metal",
+      "value": "Vintage Bronze"
+    },
+    {
+      "trait_type": "Watch Face",
+      "value": "Salmon"
+    }
+  ]
+}

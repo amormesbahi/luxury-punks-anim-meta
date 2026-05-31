@@ -1,0 +1,85 @@
+{
+  "name": "Luxury Punks #702",
+  "description": "A high-end collection of luxury cybernetic punks with metallic assets.",
+  "image": "https://raw.githubusercontent.com/amormesbahi/luxury-punks-anim/main/images/702.svg",
+  "animation_url": "https://amormesbahi.github.io/luxury-punks-anim/html/702.html",
+  "external_url": "https://amormesbahi.github.io/luxury-punks-anim/html/702.html",
+  "attributes": [
+    {
+      "trait_type": "Primary Background",
+      "value": "Orange Glitch"
+    },
+    {
+      "trait_type": "Secondary Background",
+      "value": "Slate Circuit"
+    },
+    {
+      "trait_type": "Skin Tone",
+      "value": "Warm Olive"
+    },
+    {
+      "trait_type": "Archetype Base",
+      "value": "Alien Profile"
+    },
+    {
+      "trait_type": "Gender",
+      "value": "male"
+    },
+    {
+      "trait_type": "Headwear",
+      "value": "Rainbow Blooming Flowers"
+    },
+    {
+      "trait_type": "Eyewear",
+      "value": "Luxury LED Cat-Eye (Animated)"
+    },
+    {
+      "trait_type": "Facial Hair",
+      "value": "Chinstrap"
+    },
+    {
+      "trait_type": "Lip Color",
+      "value": "None"
+    },
+    {
+      "trait_type": "Earring Set",
+      "value": "Diamond Stud"
+    },
+    {
+      "trait_type": "Neckwear",
+      "value": "Holographic Band"
+    },
+    {
+      "trait_type": "Mouth Accessory",
+      "value": "None"
+    },
+    {
+      "trait_type": "Primary Clothing",
+      "value": "Velvet Suit"
+    },
+    {
+      "trait_type": "Secondary Clothing",
+      "value": "Cyber Suit"
+    },
+    {
+      "trait_type": "Primary Watch",
+      "value": "None"
+    },
+    {
+      "trait_type": "Secondary Watch",
+      "value": "Luxury Gold Watch"
+    },
+    {
+      "trait_type": "Hand Interaction",
+      "value": "None"
+    },
+    {
+      "trait_type": "Mental Activity",
+      "value": "Scanning Cyber Laser"
+    },
+    {
+      "trait_type": "Tier",
+      "value": "Rare"
+    }
+  ]
+}

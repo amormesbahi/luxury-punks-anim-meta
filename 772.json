@@ -1,0 +1,85 @@
+{
+  "name": "Luxury Punks #772",
+  "description": "A high-end collection of luxury cybernetic punks with metallic assets.",
+  "image": "https://raw.githubusercontent.com/amormesbahi/luxury-punks-anim/main/images/772.svg",
+  "animation_url": "https://amormesbahi.github.io/luxury-punks-anim/html/772.html",
+  "external_url": "https://amormesbahi.github.io/luxury-punks-anim/html/772.html",
+  "attributes": [
+    {
+      "trait_type": "Primary Background",
+      "value": "Sky Glitch"
+    },
+    {
+      "trait_type": "Secondary Background",
+      "value": "Violet Circuit"
+    },
+    {
+      "trait_type": "Skin Tone",
+      "value": "Rose Gold"
+    },
+    {
+      "trait_type": "Archetype Base",
+      "value": "Male Profile"
+    },
+    {
+      "trait_type": "Gender",
+      "value": "male"
+    },
+    {
+      "trait_type": "Headwear",
+      "value": "Silk Top Hat"
+    },
+    {
+      "trait_type": "Eyewear",
+      "value": "None"
+    },
+    {
+      "trait_type": "Facial Hair",
+      "value": "Clean Shaven"
+    },
+    {
+      "trait_type": "Lip Color",
+      "value": "None"
+    },
+    {
+      "trait_type": "Earring Set",
+      "value": "Gold Hoop"
+    },
+    {
+      "trait_type": "Neckwear",
+      "value": "Glitch Crystal Collar"
+    },
+    {
+      "trait_type": "Mouth Accessory",
+      "value": "None"
+    },
+    {
+      "trait_type": "Primary Clothing",
+      "value": "Neon Hoodie"
+    },
+    {
+      "trait_type": "Secondary Clothing",
+      "value": "Brick Domino Glitch"
+    },
+    {
+      "trait_type": "Primary Watch",
+      "value": "None"
+    },
+    {
+      "trait_type": "Secondary Watch",
+      "value": "Luxury Gold Watch"
+    },
+    {
+      "trait_type": "Hand Interaction",
+      "value": "None"
+    },
+    {
+      "trait_type": "Mental Activity",
+      "value": "Active Smoker & Blinking"
+    },
+    {
+      "trait_type": "Tier",
+      "value": "Common"
+    }
+  ]
+}

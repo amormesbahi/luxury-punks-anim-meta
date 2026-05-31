@@ -1,0 +1,105 @@
+{
+  "name": "Luxury Punks #1418",
+  "description": "A high-end collection of luxury cybernetic punks with metallic assets.",
+  "image": "https://raw.githubusercontent.com/amormesbahi/luxury-punks-anim/main/images/1418.svg",
+  "animation_url": "https://amormesbahi.github.io/luxury-punks-anim/html/1418.html",
+  "external_url": "https://amormesbahi.github.io/luxury-punks-anim/html/1418.html",
+  "attributes": [
+    {
+      "trait_type": "Primary Background",
+      "value": "Lime Particles"
+    },
+    {
+      "trait_type": "Secondary Background",
+      "value": "Orange Pulse"
+    },
+    {
+      "trait_type": "Skin Tone",
+      "value": "Natural Beige"
+    },
+    {
+      "trait_type": "Archetype Base",
+      "value": "Soft Female Profile"
+    },
+    {
+      "trait_type": "Gender",
+      "value": "female"
+    },
+    {
+      "trait_type": "Headwear",
+      "value": "None"
+    },
+    {
+      "trait_type": "Eyewear",
+      "value": "None"
+    },
+    {
+      "trait_type": "Facial Hair",
+      "value": "None"
+    },
+    {
+      "trait_type": "Lip Color",
+      "value": "Dark Purple Lips"
+    },
+    {
+      "trait_type": "Earring Set",
+      "value": "Onyx Spike"
+    },
+    {
+      "trait_type": "Neckwear",
+      "value": "Pulsing Carbon Locket"
+    },
+    {
+      "trait_type": "Mouth Accessory",
+      "value": "Emerald Neon Grate"
+    },
+    {
+      "trait_type": "Primary Clothing",
+      "value": "None"
+    },
+    {
+      "trait_type": "Secondary Clothing",
+      "value": "White Suit"
+    },
+    {
+      "trait_type": "Primary Watch",
+      "value": "Oyster Professional"
+    },
+    {
+      "trait_type": "Secondary Watch",
+      "value": "Luxury Gold Watch"
+    },
+    {
+      "trait_type": "Hand Interaction",
+      "value": "Peace Sign"
+    },
+    {
+      "trait_type": "Mental Activity",
+      "value": "Suspicious Squint"
+    },
+    {
+      "trait_type": "Tier",
+      "value": "Common"
+    },
+    {
+      "trait_type": "Watch Case",
+      "value": "Octagon Royal"
+    },
+    {
+      "trait_type": "Watch Bezel",
+      "value": "Diver Base"
+    },
+    {
+      "trait_type": "Watch Dial",
+      "value": "Chronograph"
+    },
+    {
+      "trait_type": "Watch Metal",
+      "value": "Yellow Gold"
+    },
+    {
+      "trait_type": "Watch Face",
+      "value": "Snow White"
+    }
+  ]
+}

@@ -1,0 +1,85 @@
+{
+  "name": "Luxury Punks #1342",
+  "description": "A high-end collection of luxury cybernetic punks with metallic assets.",
+  "image": "https://raw.githubusercontent.com/amormesbahi/luxury-punks-anim/main/images/1342.svg",
+  "animation_url": "https://amormesbahi.github.io/luxury-punks-anim/html/1342.html",
+  "external_url": "https://amormesbahi.github.io/luxury-punks-anim/html/1342.html",
+  "attributes": [
+    {
+      "trait_type": "Primary Background",
+      "value": "Lime Static"
+    },
+    {
+      "trait_type": "Secondary Background",
+      "value": "Indigo Circuit"
+    },
+    {
+      "trait_type": "Skin Tone",
+      "value": "Deep Mocha"
+    },
+    {
+      "trait_type": "Archetype Base",
+      "value": "Soft Female Profile"
+    },
+    {
+      "trait_type": "Gender",
+      "value": "female"
+    },
+    {
+      "trait_type": "Headwear",
+      "value": "Galactic Curls"
+    },
+    {
+      "trait_type": "Eyewear",
+      "value": "None"
+    },
+    {
+      "trait_type": "Facial Hair",
+      "value": "None"
+    },
+    {
+      "trait_type": "Lip Color",
+      "value": "Diamond Studded Lips"
+    },
+    {
+      "trait_type": "Earring Set",
+      "value": "Diamond Chandelier"
+    },
+    {
+      "trait_type": "Neckwear",
+      "value": "Silver Dogtags"
+    },
+    {
+      "trait_type": "Mouth Accessory",
+      "value": "None"
+    },
+    {
+      "trait_type": "Primary Clothing",
+      "value": "Trench Coat"
+    },
+    {
+      "trait_type": "Secondary Clothing",
+      "value": "Nerdy Leather Prototype"
+    },
+    {
+      "trait_type": "Primary Watch",
+      "value": "None"
+    },
+    {
+      "trait_type": "Secondary Watch",
+      "value": "Royal Octagon"
+    },
+    {
+      "trait_type": "Hand Interaction",
+      "value": "None"
+    },
+    {
+      "trait_type": "Mental Activity",
+      "value": "Pulsing Iris (Hypnotic)"
+    },
+    {
+      "trait_type": "Tier",
+      "value": "Common"
+    }
+  ]
+}

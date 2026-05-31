@@ -1,0 +1,85 @@
+{
+  "name": "Luxury Punks #1251",
+  "description": "A high-end collection of luxury cybernetic punks with metallic assets.",
+  "image": "https://raw.githubusercontent.com/amormesbahi/luxury-punks-anim/main/images/1251.svg",
+  "animation_url": "https://amormesbahi.github.io/luxury-punks-anim/html/1251.html",
+  "external_url": "https://amormesbahi.github.io/luxury-punks-anim/html/1251.html",
+  "attributes": [
+    {
+      "trait_type": "Primary Background",
+      "value": "Amber Particles"
+    },
+    {
+      "trait_type": "Secondary Background",
+      "value": "Slate Static"
+    },
+    {
+      "trait_type": "Skin Tone",
+      "value": "Pale Steel"
+    },
+    {
+      "trait_type": "Archetype Base",
+      "value": "Heavy Ape Profile"
+    },
+    {
+      "trait_type": "Gender",
+      "value": "male"
+    },
+    {
+      "trait_type": "Headwear",
+      "value": "Top Knot Samurai"
+    },
+    {
+      "trait_type": "Eyewear",
+      "value": "Emerald Oval Specs"
+    },
+    {
+      "trait_type": "Facial Hair",
+      "value": "Chinstrap"
+    },
+    {
+      "trait_type": "Lip Color",
+      "value": "None"
+    },
+    {
+      "trait_type": "Earring Set",
+      "value": "Onyx Spike"
+    },
+    {
+      "trait_type": "Neckwear",
+      "value": "Floating Sapphire Gaiter"
+    },
+    {
+      "trait_type": "Mouth Accessory",
+      "value": "Emerald Neon Grate"
+    },
+    {
+      "trait_type": "Primary Clothing",
+      "value": "Holographic Jacket"
+    },
+    {
+      "trait_type": "Secondary Clothing",
+      "value": "Glass Fiber Chrome"
+    },
+    {
+      "trait_type": "Primary Watch",
+      "value": "None"
+    },
+    {
+      "trait_type": "Secondary Watch",
+      "value": "Luxury Gold Watch"
+    },
+    {
+      "trait_type": "Hand Interaction",
+      "value": "None"
+    },
+    {
+      "trait_type": "Mental Activity",
+      "value": "Scanning Cyber Laser"
+    },
+    {
+      "trait_type": "Tier",
+      "value": "Rare"
+    }
+  ]
+}

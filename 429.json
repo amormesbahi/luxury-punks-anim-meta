@@ -1,0 +1,85 @@
+{
+  "name": "Luxury Punks #429",
+  "description": "A high-end collection of luxury cybernetic punks with metallic assets.",
+  "image": "https://raw.githubusercontent.com/amormesbahi/luxury-punks-anim/main/images/429.svg",
+  "animation_url": "https://amormesbahi.github.io/luxury-punks-anim/html/429.html",
+  "external_url": "https://amormesbahi.github.io/luxury-punks-anim/html/429.html",
+  "attributes": [
+    {
+      "trait_type": "Primary Background",
+      "value": "Rose Pulse"
+    },
+    {
+      "trait_type": "Secondary Background",
+      "value": "Slate Orbit"
+    },
+    {
+      "trait_type": "Skin Tone",
+      "value": "Natural Beige"
+    },
+    {
+      "trait_type": "Archetype Base",
+      "value": "Alien Female Profile"
+    },
+    {
+      "trait_type": "Gender",
+      "value": "female"
+    },
+    {
+      "trait_type": "Headwear",
+      "value": "Side Ponytail"
+    },
+    {
+      "trait_type": "Eyewear",
+      "value": "None"
+    },
+    {
+      "trait_type": "Facial Hair",
+      "value": "None"
+    },
+    {
+      "trait_type": "Lip Color",
+      "value": "None"
+    },
+    {
+      "trait_type": "Earring Set",
+      "value": "None"
+    },
+    {
+      "trait_type": "Neckwear",
+      "value": "Floating Chrome Cord"
+    },
+    {
+      "trait_type": "Mouth Accessory",
+      "value": "Emerald Neon Grate"
+    },
+    {
+      "trait_type": "Primary Clothing",
+      "value": "Blossom Lily Glitch"
+    },
+    {
+      "trait_type": "Secondary Clothing",
+      "value": "Blossom Lily Lavender"
+    },
+    {
+      "trait_type": "Primary Watch",
+      "value": "None"
+    },
+    {
+      "trait_type": "Secondary Watch",
+      "value": "Luxury Gold Watch"
+    },
+    {
+      "trait_type": "Hand Interaction",
+      "value": "None"
+    },
+    {
+      "trait_type": "Mental Activity",
+      "value": "Pulsing Iris (Hypnotic)"
+    },
+    {
+      "trait_type": "Tier",
+      "value": "Common"
+    }
+  ]
+}

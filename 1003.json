@@ -1,0 +1,85 @@
+{
+  "name": "Luxury Punks #1003",
+  "description": "A high-end collection of luxury cybernetic punks with metallic assets.",
+  "image": "https://raw.githubusercontent.com/amormesbahi/luxury-punks-anim/main/images/1003.svg",
+  "animation_url": "https://amormesbahi.github.io/luxury-punks-anim/html/1003.html",
+  "external_url": "https://amormesbahi.github.io/luxury-punks-anim/html/1003.html",
+  "attributes": [
+    {
+      "trait_type": "Primary Background",
+      "value": "Lime Pulse"
+    },
+    {
+      "trait_type": "Secondary Background",
+      "value": "Amber Matrix"
+    },
+    {
+      "trait_type": "Skin Tone",
+      "value": "Deep Mocha"
+    },
+    {
+      "trait_type": "Archetype Base",
+      "value": "Sharp Angular Female"
+    },
+    {
+      "trait_type": "Gender",
+      "value": "female"
+    },
+    {
+      "trait_type": "Headwear",
+      "value": "Side Ponytail"
+    },
+    {
+      "trait_type": "Eyewear",
+      "value": "Ruby Studded Wayfarers"
+    },
+    {
+      "trait_type": "Facial Hair",
+      "value": "None"
+    },
+    {
+      "trait_type": "Lip Color",
+      "value": "Ruby Red Lips"
+    },
+    {
+      "trait_type": "Earring Set",
+      "value": "Diamond Stud"
+    },
+    {
+      "trait_type": "Neckwear",
+      "value": "Camo Neck Gaiter"
+    },
+    {
+      "trait_type": "Mouth Accessory",
+      "value": "None"
+    },
+    {
+      "trait_type": "Primary Clothing",
+      "value": "Business Suit"
+    },
+    {
+      "trait_type": "Secondary Clothing",
+      "value": "Cybernetic Suit"
+    },
+    {
+      "trait_type": "Primary Watch",
+      "value": "None"
+    },
+    {
+      "trait_type": "Secondary Watch",
+      "value": "Royal Octagon"
+    },
+    {
+      "trait_type": "Hand Interaction",
+      "value": "None"
+    },
+    {
+      "trait_type": "Mental Activity",
+      "value": "Static Punk"
+    },
+    {
+      "trait_type": "Tier",
+      "value": "Common"
+    }
+  ]
+}

@@ -1,0 +1,85 @@
+{
+  "name": "Luxury Punks #1530",
+  "description": "A high-end collection of luxury cybernetic punks with metallic assets.",
+  "image": "https://raw.githubusercontent.com/amormesbahi/luxury-punks-anim/main/images/1530.svg",
+  "animation_url": "https://amormesbahi.github.io/luxury-punks-anim/html/1530.html",
+  "external_url": "https://amormesbahi.github.io/luxury-punks-anim/html/1530.html",
+  "attributes": [
+    {
+      "trait_type": "Primary Background",
+      "value": "Slate Circuit"
+    },
+    {
+      "trait_type": "Secondary Background",
+      "value": "Sky Scanline"
+    },
+    {
+      "trait_type": "Skin Tone",
+      "value": "Natural Beige"
+    },
+    {
+      "trait_type": "Archetype Base",
+      "value": "Male Profile"
+    },
+    {
+      "trait_type": "Gender",
+      "value": "male"
+    },
+    {
+      "trait_type": "Headwear",
+      "value": "Forward Cap"
+    },
+    {
+      "trait_type": "Eyewear",
+      "value": "None"
+    },
+    {
+      "trait_type": "Facial Hair",
+      "value": "Clean Shaven"
+    },
+    {
+      "trait_type": "Lip Color",
+      "value": "None"
+    },
+    {
+      "trait_type": "Earring Set",
+      "value": "None"
+    },
+    {
+      "trait_type": "Neckwear",
+      "value": "Plasma Carbon Stole"
+    },
+    {
+      "trait_type": "Mouth Accessory",
+      "value": "Rose Gold Cyber Mask"
+    },
+    {
+      "trait_type": "Primary Clothing",
+      "value": "Glass Fiber Amethyst"
+    },
+    {
+      "trait_type": "Secondary Clothing",
+      "value": "Mesh Shirt"
+    },
+    {
+      "trait_type": "Primary Watch",
+      "value": "None"
+    },
+    {
+      "trait_type": "Secondary Watch",
+      "value": "Retro Digital Steel"
+    },
+    {
+      "trait_type": "Hand Interaction",
+      "value": "None"
+    },
+    {
+      "trait_type": "Mental Activity",
+      "value": "Active Smoker & Blinking"
+    },
+    {
+      "trait_type": "Tier",
+      "value": "Common"
+    }
+  ]
+}

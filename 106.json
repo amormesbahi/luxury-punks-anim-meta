@@ -1,0 +1,85 @@
+{
+  "name": "Luxury Punks #106",
+  "description": "A high-end collection of luxury cybernetic punks with metallic assets.",
+  "image": "https://raw.githubusercontent.com/amormesbahi/luxury-punks-anim/main/images/106.svg",
+  "animation_url": "https://amormesbahi.github.io/luxury-punks-anim/html/106.html",
+  "external_url": "https://amormesbahi.github.io/luxury-punks-anim/html/106.html",
+  "attributes": [
+    {
+      "trait_type": "Primary Background",
+      "value": "Lime Glitch"
+    },
+    {
+      "trait_type": "Secondary Background",
+      "value": "Magenta Scanline"
+    },
+    {
+      "trait_type": "Skin Tone",
+      "value": "Fair Light"
+    },
+    {
+      "trait_type": "Archetype Base",
+      "value": "Male Profile"
+    },
+    {
+      "trait_type": "Gender",
+      "value": "male"
+    },
+    {
+      "trait_type": "Headwear",
+      "value": "Wild Spikes"
+    },
+    {
+      "trait_type": "Eyewear",
+      "value": "LEGENDARY: Spectral Ghost View (Animated)"
+    },
+    {
+      "trait_type": "Facial Hair",
+      "value": "Shadow Beard"
+    },
+    {
+      "trait_type": "Lip Color",
+      "value": "None"
+    },
+    {
+      "trait_type": "Earring Set",
+      "value": "Gold Hoop"
+    },
+    {
+      "trait_type": "Neckwear",
+      "value": "Glitch Crystal Collar"
+    },
+    {
+      "trait_type": "Mouth Accessory",
+      "value": "None"
+    },
+    {
+      "trait_type": "Primary Clothing",
+      "value": "Desert Poncho"
+    },
+    {
+      "trait_type": "Secondary Clothing",
+      "value": "Cyber Suit"
+    },
+    {
+      "trait_type": "Primary Watch",
+      "value": "None"
+    },
+    {
+      "trait_type": "Secondary Watch",
+      "value": "Retro Digital Steel"
+    },
+    {
+      "trait_type": "Hand Interaction",
+      "value": "None"
+    },
+    {
+      "trait_type": "Mental Activity",
+      "value": "Suspicious Squint"
+    },
+    {
+      "trait_type": "Tier",
+      "value": "Common"
+    }
+  ]
+}

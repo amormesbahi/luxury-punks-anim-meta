@@ -1,0 +1,85 @@
+{
+  "name": "Luxury Punks #716",
+  "description": "A high-end collection of luxury cybernetic punks with metallic assets.",
+  "image": "https://raw.githubusercontent.com/amormesbahi/luxury-punks-anim/main/images/716.svg",
+  "animation_url": "https://amormesbahi.github.io/luxury-punks-anim/html/716.html",
+  "external_url": "https://amormesbahi.github.io/luxury-punks-anim/html/716.html",
+  "attributes": [
+    {
+      "trait_type": "Primary Background",
+      "value": "Slate Wave"
+    },
+    {
+      "trait_type": "Secondary Background",
+      "value": "Sky Circuit"
+    },
+    {
+      "trait_type": "Skin Tone",
+      "value": "Natural Beige"
+    },
+    {
+      "trait_type": "Archetype Base",
+      "value": "Sharp Angular Female"
+    },
+    {
+      "trait_type": "Gender",
+      "value": "female"
+    },
+    {
+      "trait_type": "Headwear",
+      "value": "None"
+    },
+    {
+      "trait_type": "Eyewear",
+      "value": "Standard Eye"
+    },
+    {
+      "trait_type": "Facial Hair",
+      "value": "None"
+    },
+    {
+      "trait_type": "Lip Color",
+      "value": "Ruby Red Lips"
+    },
+    {
+      "trait_type": "Earring Set",
+      "value": "None"
+    },
+    {
+      "trait_type": "Neckwear",
+      "value": "None"
+    },
+    {
+      "trait_type": "Mouth Accessory",
+      "value": "None"
+    },
+    {
+      "trait_type": "Primary Clothing",
+      "value": "Midnight Corset"
+    },
+    {
+      "trait_type": "Secondary Clothing",
+      "value": "Mesh Crop Top"
+    },
+    {
+      "trait_type": "Primary Watch",
+      "value": "None"
+    },
+    {
+      "trait_type": "Secondary Watch",
+      "value": "Royal Octagon"
+    },
+    {
+      "trait_type": "Hand Interaction",
+      "value": "None"
+    },
+    {
+      "trait_type": "Mental Activity",
+      "value": "Pulsing Iris (Hypnotic)"
+    },
+    {
+      "trait_type": "Tier",
+      "value": "Common"
+    }
+  ]
+}

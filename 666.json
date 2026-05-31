@@ -1,0 +1,105 @@
+{
+  "name": "Luxury Punks #666",
+  "description": "A high-end collection of luxury cybernetic punks with metallic assets.",
+  "image": "https://raw.githubusercontent.com/amormesbahi/luxury-punks-anim/main/images/666.svg",
+  "animation_url": "https://amormesbahi.github.io/luxury-punks-anim/html/666.html",
+  "external_url": "https://amormesbahi.github.io/luxury-punks-anim/html/666.html",
+  "attributes": [
+    {
+      "trait_type": "Primary Background",
+      "value": "Magenta Wave"
+    },
+    {
+      "trait_type": "Secondary Background",
+      "value": "Sky Grid"
+    },
+    {
+      "trait_type": "Skin Tone",
+      "value": "Diamond Clear"
+    },
+    {
+      "trait_type": "Archetype Base",
+      "value": "Soft Female Profile"
+    },
+    {
+      "trait_type": "Gender",
+      "value": "female"
+    },
+    {
+      "trait_type": "Headwear",
+      "value": "Galactic Curls"
+    },
+    {
+      "trait_type": "Eyewear",
+      "value": "Gold Heartbeat Frames (Animated)"
+    },
+    {
+      "trait_type": "Facial Hair",
+      "value": "None"
+    },
+    {
+      "trait_type": "Lip Color",
+      "value": "Gold Plated Lips"
+    },
+    {
+      "trait_type": "Earring Set",
+      "value": "Diamond Chandelier"
+    },
+    {
+      "trait_type": "Neckwear",
+      "value": "Gold Thick Chain"
+    },
+    {
+      "trait_type": "Mouth Accessory",
+      "value": "None"
+    },
+    {
+      "trait_type": "Primary Clothing",
+      "value": "Blossom Lily White"
+    },
+    {
+      "trait_type": "Secondary Clothing",
+      "value": "Space Suit"
+    },
+    {
+      "trait_type": "Primary Watch",
+      "value": "Oyster Professional"
+    },
+    {
+      "trait_type": "Secondary Watch",
+      "value": "Retro Digital Steel"
+    },
+    {
+      "trait_type": "Hand Interaction",
+      "value": "Hand Shake"
+    },
+    {
+      "trait_type": "Mental Activity",
+      "value": "Active Smoker & Blinking"
+    },
+    {
+      "trait_type": "Tier",
+      "value": "Common"
+    },
+    {
+      "trait_type": "Watch Case",
+      "value": "Procedural Unique"
+    },
+    {
+      "trait_type": "Watch Bezel",
+      "value": "Diver Base"
+    },
+    {
+      "trait_type": "Watch Dial",
+      "value": "Sunburst"
+    },
+    {
+      "trait_type": "Watch Metal",
+      "value": "Rose Gold"
+    },
+    {
+      "trait_type": "Watch Face",
+      "value": "Midnight Blue"
+    }
+  ]
+}

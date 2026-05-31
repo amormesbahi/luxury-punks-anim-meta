@@ -1,0 +1,85 @@
+{
+  "name": "Luxury Punks #1294",
+  "description": "A high-end collection of luxury cybernetic punks with metallic assets.",
+  "image": "https://raw.githubusercontent.com/amormesbahi/luxury-punks-anim/main/images/1294.svg",
+  "animation_url": "https://amormesbahi.github.io/luxury-punks-anim/html/1294.html",
+  "external_url": "https://amormesbahi.github.io/luxury-punks-anim/html/1294.html",
+  "attributes": [
+    {
+      "trait_type": "Primary Background",
+      "value": "Orange Particles"
+    },
+    {
+      "trait_type": "Secondary Background",
+      "value": "Amber Circuit"
+    },
+    {
+      "trait_type": "Skin Tone",
+      "value": "Warm Olive"
+    },
+    {
+      "trait_type": "Archetype Base",
+      "value": "Heavy Ape Profile"
+    },
+    {
+      "trait_type": "Gender",
+      "value": "male"
+    },
+    {
+      "trait_type": "Headwear",
+      "value": "Neon Curly Short (Animated)"
+    },
+    {
+      "trait_type": "Eyewear",
+      "value": "None"
+    },
+    {
+      "trait_type": "Facial Hair",
+      "value": "Shadow Beard"
+    },
+    {
+      "trait_type": "Lip Color",
+      "value": "None"
+    },
+    {
+      "trait_type": "Earring Set",
+      "value": "Gold Hoop"
+    },
+    {
+      "trait_type": "Neckwear",
+      "value": "Plasma Diamond Link"
+    },
+    {
+      "trait_type": "Mouth Accessory",
+      "value": "Carbon Fiber Mask"
+    },
+    {
+      "trait_type": "Primary Clothing",
+      "value": "Silk Robe"
+    },
+    {
+      "trait_type": "Secondary Clothing",
+      "value": "Leather Jacket"
+    },
+    {
+      "trait_type": "Primary Watch",
+      "value": "None"
+    },
+    {
+      "trait_type": "Secondary Watch",
+      "value": "Retro Digital Steel"
+    },
+    {
+      "trait_type": "Hand Interaction",
+      "value": "None"
+    },
+    {
+      "trait_type": "Mental Activity",
+      "value": "Rapid Eye Twitch"
+    },
+    {
+      "trait_type": "Tier",
+      "value": "Common"
+    }
+  ]
+}

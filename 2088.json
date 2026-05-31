@@ -1,0 +1,85 @@
+{
+  "name": "Luxury Punks #2088",
+  "description": "A high-end collection of luxury cybernetic punks with metallic assets.",
+  "image": "https://raw.githubusercontent.com/amormesbahi/luxury-punks-anim/main/images/2088.svg",
+  "animation_url": "https://amormesbahi.github.io/luxury-punks-anim/html/2088.html",
+  "external_url": "https://amormesbahi.github.io/luxury-punks-anim/html/2088.html",
+  "attributes": [
+    {
+      "trait_type": "Primary Background",
+      "value": "Amber Particles"
+    },
+    {
+      "trait_type": "Secondary Background",
+      "value": "Indigo Static"
+    },
+    {
+      "trait_type": "Skin Tone",
+      "value": "LEGENDARY: Cosmic Void"
+    },
+    {
+      "trait_type": "Archetype Base",
+      "value": "Sharp Angular Female"
+    },
+    {
+      "trait_type": "Gender",
+      "value": "female"
+    },
+    {
+      "trait_type": "Headwear",
+      "value": "None"
+    },
+    {
+      "trait_type": "Eyewear",
+      "value": "None"
+    },
+    {
+      "trait_type": "Facial Hair",
+      "value": "None"
+    },
+    {
+      "trait_type": "Lip Color",
+      "value": "Neon Cyan Lips"
+    },
+    {
+      "trait_type": "Earring Set",
+      "value": "Gold Hoop"
+    },
+    {
+      "trait_type": "Neckwear",
+      "value": "Pulsing Cyber Croissant"
+    },
+    {
+      "trait_type": "Mouth Accessory",
+      "value": "Glitch Diamond Shield (Animated)"
+    },
+    {
+      "trait_type": "Primary Clothing",
+      "value": "Cyber Robe"
+    },
+    {
+      "trait_type": "Secondary Clothing",
+      "value": "Royal Gown"
+    },
+    {
+      "trait_type": "Primary Watch",
+      "value": "None"
+    },
+    {
+      "trait_type": "Secondary Watch",
+      "value": "Random Custom Watch"
+    },
+    {
+      "trait_type": "Hand Interaction",
+      "value": "None"
+    },
+    {
+      "trait_type": "Mental Activity",
+      "value": "Active Smoker & Blinking"
+    },
+    {
+      "trait_type": "Tier",
+      "value": "Common"
+    }
+  ]
+}

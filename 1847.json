@@ -1,0 +1,85 @@
+{
+  "name": "Luxury Punks #1847",
+  "description": "A high-end collection of luxury cybernetic punks with metallic assets.",
+  "image": "https://raw.githubusercontent.com/amormesbahi/luxury-punks-anim/main/images/1847.svg",
+  "animation_url": "https://amormesbahi.github.io/luxury-punks-anim/html/1847.html",
+  "external_url": "https://amormesbahi.github.io/luxury-punks-anim/html/1847.html",
+  "attributes": [
+    {
+      "trait_type": "Primary Background",
+      "value": "Amber Glitch"
+    },
+    {
+      "trait_type": "Secondary Background",
+      "value": "Sky Glitch"
+    },
+    {
+      "trait_type": "Skin Tone",
+      "value": "Fair Light"
+    },
+    {
+      "trait_type": "Archetype Base",
+      "value": "Alien Profile"
+    },
+    {
+      "trait_type": "Gender",
+      "value": "male"
+    },
+    {
+      "trait_type": "Headwear",
+      "value": "Prismatic Shifting"
+    },
+    {
+      "trait_type": "Eyewear",
+      "value": "Standard Eye"
+    },
+    {
+      "trait_type": "Facial Hair",
+      "value": "Clean Shaven"
+    },
+    {
+      "trait_type": "Lip Color",
+      "value": "None"
+    },
+    {
+      "trait_type": "Earring Set",
+      "value": "Ruby Tear"
+    },
+    {
+      "trait_type": "Neckwear",
+      "value": "Neon Crystal Scarf"
+    },
+    {
+      "trait_type": "Mouth Accessory",
+      "value": "None"
+    },
+    {
+      "trait_type": "Primary Clothing",
+      "value": "Brick Domino Obsidian"
+    },
+    {
+      "trait_type": "Secondary Clothing",
+      "value": "Hazard Suit"
+    },
+    {
+      "trait_type": "Primary Watch",
+      "value": "None"
+    },
+    {
+      "trait_type": "Secondary Watch",
+      "value": "Retro Digital Steel"
+    },
+    {
+      "trait_type": "Hand Interaction",
+      "value": "None"
+    },
+    {
+      "trait_type": "Mental Activity",
+      "value": "Rapid Eye Twitch"
+    },
+    {
+      "trait_type": "Tier",
+      "value": "Common"
+    }
+  ]
+}

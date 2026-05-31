@@ -1,0 +1,85 @@
+{
+  "name": "Legendary Punk #44",
+  "description": "A high-end collection of luxury cybernetic punks with metallic assets.",
+  "image": "https://raw.githubusercontent.com/amormesbahi/luxury-punks-anim/main/images/44.svg",
+  "animation_url": "https://amormesbahi.github.io/luxury-punks-anim/html/44.html",
+  "external_url": "https://amormesbahi.github.io/luxury-punks-anim/html/44.html",
+  "attributes": [
+    {
+      "trait_type": "Primary Background",
+      "value": "Radar Sweep #45"
+    },
+    {
+      "trait_type": "Secondary Background",
+      "value": "Orange Matrix"
+    },
+    {
+      "trait_type": "Skin Tone",
+      "value": "Neon Skeleton"
+    },
+    {
+      "trait_type": "Archetype Base",
+      "value": "Male Profile"
+    },
+    {
+      "trait_type": "Gender",
+      "value": "male"
+    },
+    {
+      "trait_type": "Headwear",
+      "value": "Solar Crown"
+    },
+    {
+      "trait_type": "Eyewear",
+      "value": "None"
+    },
+    {
+      "trait_type": "Facial Hair",
+      "value": "Shadow Beard"
+    },
+    {
+      "trait_type": "Lip Color",
+      "value": "None"
+    },
+    {
+      "trait_type": "Earring Set",
+      "value": "None"
+    },
+    {
+      "trait_type": "Neckwear",
+      "value": "None"
+    },
+    {
+      "trait_type": "Mouth Accessory",
+      "value": "Amethyst Gem Guard"
+    },
+    {
+      "trait_type": "Primary Clothing",
+      "value": "Velvet Blazer"
+    },
+    {
+      "trait_type": "Secondary Clothing",
+      "value": "Glass Fiber Chrome"
+    },
+    {
+      "trait_type": "Primary Watch",
+      "value": "LEGENDARY: Vector Point"
+    },
+    {
+      "trait_type": "Secondary Watch",
+      "value": "Random Custom Watch"
+    },
+    {
+      "trait_type": "Hand Interaction",
+      "value": "Pointing Hand"
+    },
+    {
+      "trait_type": "Mental Activity",
+      "value": "Pulsing Iris (Hypnotic)"
+    },
+    {
+      "trait_type": "Tier",
+      "value": "Legendary"
+    }
+  ]
+}

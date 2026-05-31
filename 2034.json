@@ -1,0 +1,85 @@
+{
+  "name": "Luxury Punks #2034",
+  "description": "A high-end collection of luxury cybernetic punks with metallic assets.",
+  "image": "https://raw.githubusercontent.com/amormesbahi/luxury-punks-anim/main/images/2034.svg",
+  "animation_url": "https://amormesbahi.github.io/luxury-punks-anim/html/2034.html",
+  "external_url": "https://amormesbahi.github.io/luxury-punks-anim/html/2034.html",
+  "attributes": [
+    {
+      "trait_type": "Primary Background",
+      "value": "Slate Scanline"
+    },
+    {
+      "trait_type": "Secondary Background",
+      "value": "Indigo Glitch"
+    },
+    {
+      "trait_type": "Skin Tone",
+      "value": "Fair Light"
+    },
+    {
+      "trait_type": "Archetype Base",
+      "value": "Male Profile"
+    },
+    {
+      "trait_type": "Gender",
+      "value": "male"
+    },
+    {
+      "trait_type": "Headwear",
+      "value": "None"
+    },
+    {
+      "trait_type": "Eyewear",
+      "value": "Plasma Edge Visor (Animated)"
+    },
+    {
+      "trait_type": "Facial Hair",
+      "value": "Shadow Beard"
+    },
+    {
+      "trait_type": "Lip Color",
+      "value": "None"
+    },
+    {
+      "trait_type": "Earring Set",
+      "value": "None"
+    },
+    {
+      "trait_type": "Neckwear",
+      "value": "Plasma Quantum Blade"
+    },
+    {
+      "trait_type": "Mouth Accessory",
+      "value": "None"
+    },
+    {
+      "trait_type": "Primary Clothing",
+      "value": "Trench Coat"
+    },
+    {
+      "trait_type": "Secondary Clothing",
+      "value": "Midnight Suit"
+    },
+    {
+      "trait_type": "Primary Watch",
+      "value": "None"
+    },
+    {
+      "trait_type": "Secondary Watch",
+      "value": "Random Custom Watch"
+    },
+    {
+      "trait_type": "Hand Interaction",
+      "value": "None"
+    },
+    {
+      "trait_type": "Mental Activity",
+      "value": "Scanning Cyber Laser"
+    },
+    {
+      "trait_type": "Tier",
+      "value": "Rare"
+    }
+  ]
+}

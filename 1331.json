@@ -1,0 +1,85 @@
+{
+  "name": "Luxury Punks #1331",
+  "description": "A high-end collection of luxury cybernetic punks with metallic assets.",
+  "image": "https://raw.githubusercontent.com/amormesbahi/luxury-punks-anim/main/images/1331.svg",
+  "animation_url": "https://amormesbahi.github.io/luxury-punks-anim/html/1331.html",
+  "external_url": "https://amormesbahi.github.io/luxury-punks-anim/html/1331.html",
+  "attributes": [
+    {
+      "trait_type": "Primary Background",
+      "value": "Sky Glitch"
+    },
+    {
+      "trait_type": "Secondary Background",
+      "value": "Orange Scanline"
+    },
+    {
+      "trait_type": "Skin Tone",
+      "value": "Natural Beige"
+    },
+    {
+      "trait_type": "Archetype Base",
+      "value": "Heavy Ape Profile"
+    },
+    {
+      "trait_type": "Gender",
+      "value": "male"
+    },
+    {
+      "trait_type": "Headwear",
+      "value": "Cybernetic Coil (Animated)"
+    },
+    {
+      "trait_type": "Eyewear",
+      "value": "Sapphire Shield Visor"
+    },
+    {
+      "trait_type": "Facial Hair",
+      "value": "Clean Shaven"
+    },
+    {
+      "trait_type": "Lip Color",
+      "value": "None"
+    },
+    {
+      "trait_type": "Earring Set",
+      "value": "Onyx Spike"
+    },
+    {
+      "trait_type": "Neckwear",
+      "value": "Holographic Diamond Choker"
+    },
+    {
+      "trait_type": "Mouth Accessory",
+      "value": "Ruby X-Rayon Filter"
+    },
+    {
+      "trait_type": "Primary Clothing",
+      "value": "Brick Domino Copper"
+    },
+    {
+      "trait_type": "Secondary Clothing",
+      "value": "Graphic Tee"
+    },
+    {
+      "trait_type": "Primary Watch",
+      "value": "None"
+    },
+    {
+      "trait_type": "Secondary Watch",
+      "value": "Luxury Gold Watch"
+    },
+    {
+      "trait_type": "Hand Interaction",
+      "value": "None"
+    },
+    {
+      "trait_type": "Mental Activity",
+      "value": "Static Punk"
+    },
+    {
+      "trait_type": "Tier",
+      "value": "Common"
+    }
+  ]
+}

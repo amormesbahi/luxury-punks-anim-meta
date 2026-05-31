@@ -1,0 +1,105 @@
+{
+  "name": "Luxury Punks #826",
+  "description": "A high-end collection of luxury cybernetic punks with metallic assets.",
+  "image": "https://raw.githubusercontent.com/amormesbahi/luxury-punks-anim/main/images/826.svg",
+  "animation_url": "https://amormesbahi.github.io/luxury-punks-anim/html/826.html",
+  "external_url": "https://amormesbahi.github.io/luxury-punks-anim/html/826.html",
+  "attributes": [
+    {
+      "trait_type": "Primary Background",
+      "value": "Lime Orbit"
+    },
+    {
+      "trait_type": "Secondary Background",
+      "value": "Lime Static"
+    },
+    {
+      "trait_type": "Skin Tone",
+      "value": "Natural Beige"
+    },
+    {
+      "trait_type": "Archetype Base",
+      "value": "Alien Profile"
+    },
+    {
+      "trait_type": "Gender",
+      "value": "male"
+    },
+    {
+      "trait_type": "Headwear",
+      "value": "Blond Afro"
+    },
+    {
+      "trait_type": "Eyewear",
+      "value": "None"
+    },
+    {
+      "trait_type": "Facial Hair",
+      "value": "Gold Trim Beard"
+    },
+    {
+      "trait_type": "Lip Color",
+      "value": "None"
+    },
+    {
+      "trait_type": "Earring Set",
+      "value": "None"
+    },
+    {
+      "trait_type": "Neckwear",
+      "value": "Pulsing Carbon Locket"
+    },
+    {
+      "trait_type": "Mouth Accessory",
+      "value": "None"
+    },
+    {
+      "trait_type": "Primary Clothing",
+      "value": "Flannel Jacket"
+    },
+    {
+      "trait_type": "Secondary Clothing",
+      "value": "Knight Armor"
+    },
+    {
+      "trait_type": "Primary Watch",
+      "value": "Random Custom Watch"
+    },
+    {
+      "trait_type": "Secondary Watch",
+      "value": "Luxury Gold Watch"
+    },
+    {
+      "trait_type": "Hand Interaction",
+      "value": "Peace Sign"
+    },
+    {
+      "trait_type": "Mental Activity",
+      "value": "Suspicious Squint"
+    },
+    {
+      "trait_type": "Tier",
+      "value": "Common"
+    },
+    {
+      "trait_type": "Watch Case",
+      "value": "Arch Cathedral"
+    },
+    {
+      "trait_type": "Watch Bezel",
+      "value": "Celtic Knotwork"
+    },
+    {
+      "trait_type": "Watch Dial",
+      "value": "Carbon Fiber"
+    },
+    {
+      "trait_type": "Watch Metal",
+      "value": "Brushed Titanium"
+    },
+    {
+      "trait_type": "Watch Face",
+      "value": "Racing Green"
+    }
+  ]
+}

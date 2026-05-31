@@ -1,0 +1,85 @@
+{
+  "name": "Luxury Punks #720",
+  "description": "A high-end collection of luxury cybernetic punks with metallic assets.",
+  "image": "https://raw.githubusercontent.com/amormesbahi/luxury-punks-anim/main/images/720.svg",
+  "animation_url": "https://amormesbahi.github.io/luxury-punks-anim/html/720.html",
+  "external_url": "https://amormesbahi.github.io/luxury-punks-anim/html/720.html",
+  "attributes": [
+    {
+      "trait_type": "Primary Background",
+      "value": "Magenta Orbit"
+    },
+    {
+      "trait_type": "Secondary Background",
+      "value": "Orange Glitch"
+    },
+    {
+      "trait_type": "Skin Tone",
+      "value": "Deep Mocha"
+    },
+    {
+      "trait_type": "Archetype Base",
+      "value": "Male Profile"
+    },
+    {
+      "trait_type": "Gender",
+      "value": "male"
+    },
+    {
+      "trait_type": "Headwear",
+      "value": "Bleached Blond Spikes"
+    },
+    {
+      "trait_type": "Eyewear",
+      "value": "None"
+    },
+    {
+      "trait_type": "Facial Hair",
+      "value": "Full Bushy Beard"
+    },
+    {
+      "trait_type": "Lip Color",
+      "value": "None"
+    },
+    {
+      "trait_type": "Earring Set",
+      "value": "None"
+    },
+    {
+      "trait_type": "Neckwear",
+      "value": "Crimson Velvet Wrap"
+    },
+    {
+      "trait_type": "Mouth Accessory",
+      "value": "Opal Shimmer Shield"
+    },
+    {
+      "trait_type": "Primary Clothing",
+      "value": "Glass Fiber Sapphire"
+    },
+    {
+      "trait_type": "Secondary Clothing",
+      "value": "Silk Robe"
+    },
+    {
+      "trait_type": "Primary Watch",
+      "value": "None"
+    },
+    {
+      "trait_type": "Secondary Watch",
+      "value": "Luxury Gold Watch"
+    },
+    {
+      "trait_type": "Hand Interaction",
+      "value": "None"
+    },
+    {
+      "trait_type": "Mental Activity",
+      "value": "Static Punk"
+    },
+    {
+      "trait_type": "Tier",
+      "value": "Common"
+    }
+  ]
+}

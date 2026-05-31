@@ -1,0 +1,85 @@
+{
+  "name": "Luxury Punks #2138",
+  "description": "A high-end collection of luxury cybernetic punks with metallic assets.",
+  "image": "https://raw.githubusercontent.com/amormesbahi/luxury-punks-anim/main/images/2138.svg",
+  "animation_url": "https://amormesbahi.github.io/luxury-punks-anim/html/2138.html",
+  "external_url": "https://amormesbahi.github.io/luxury-punks-anim/html/2138.html",
+  "attributes": [
+    {
+      "trait_type": "Primary Background",
+      "value": "Lime Grid"
+    },
+    {
+      "trait_type": "Secondary Background",
+      "value": "Lime Pulse"
+    },
+    {
+      "trait_type": "Skin Tone",
+      "value": "Deep Mocha"
+    },
+    {
+      "trait_type": "Archetype Base",
+      "value": "Soft Female Profile"
+    },
+    {
+      "trait_type": "Gender",
+      "value": "female"
+    },
+    {
+      "trait_type": "Headwear",
+      "value": "Crystal Tiara"
+    },
+    {
+      "trait_type": "Eyewear",
+      "value": "None"
+    },
+    {
+      "trait_type": "Facial Hair",
+      "value": "None"
+    },
+    {
+      "trait_type": "Lip Color",
+      "value": "None"
+    },
+    {
+      "trait_type": "Earring Set",
+      "value": "None"
+    },
+    {
+      "trait_type": "Neckwear",
+      "value": "Plasma Silver Chain"
+    },
+    {
+      "trait_type": "Mouth Accessory",
+      "value": "None"
+    },
+    {
+      "trait_type": "Primary Clothing",
+      "value": "Business Suit"
+    },
+    {
+      "trait_type": "Secondary Clothing",
+      "value": "Flannel Shirt"
+    },
+    {
+      "trait_type": "Primary Watch",
+      "value": "None"
+    },
+    {
+      "trait_type": "Secondary Watch",
+      "value": "Luxury Gold Watch"
+    },
+    {
+      "trait_type": "Hand Interaction",
+      "value": "None"
+    },
+    {
+      "trait_type": "Mental Activity",
+      "value": "Scanning Cyber Laser"
+    },
+    {
+      "trait_type": "Tier",
+      "value": "Rare"
+    }
+  ]
+}

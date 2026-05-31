@@ -1,0 +1,85 @@
+{
+  "name": "Luxury Punks #2053",
+  "description": "A high-end collection of luxury cybernetic punks with metallic assets.",
+  "image": "https://raw.githubusercontent.com/amormesbahi/luxury-punks-anim/main/images/2053.svg",
+  "animation_url": "https://amormesbahi.github.io/luxury-punks-anim/html/2053.html",
+  "external_url": "https://amormesbahi.github.io/luxury-punks-anim/html/2053.html",
+  "attributes": [
+    {
+      "trait_type": "Primary Background",
+      "value": "Rose Particles"
+    },
+    {
+      "trait_type": "Secondary Background",
+      "value": "Magenta Pulse"
+    },
+    {
+      "trait_type": "Skin Tone",
+      "value": "Warm Olive"
+    },
+    {
+      "trait_type": "Archetype Base",
+      "value": "Heavy Ape Profile"
+    },
+    {
+      "trait_type": "Gender",
+      "value": "male"
+    },
+    {
+      "trait_type": "Headwear",
+      "value": "Ethereal Leafs"
+    },
+    {
+      "trait_type": "Eyewear",
+      "value": "Pearl Browline Glasses"
+    },
+    {
+      "trait_type": "Facial Hair",
+      "value": "Chinstrap"
+    },
+    {
+      "trait_type": "Lip Color",
+      "value": "None"
+    },
+    {
+      "trait_type": "Earring Set",
+      "value": "Diamond Chandelier"
+    },
+    {
+      "trait_type": "Neckwear",
+      "value": "Animated Ruby Wrap"
+    },
+    {
+      "trait_type": "Mouth Accessory",
+      "value": "None"
+    },
+    {
+      "trait_type": "Primary Clothing",
+      "value": "Glass Fiber Prototype"
+    },
+    {
+      "trait_type": "Secondary Clothing",
+      "value": "Techwear Jacket"
+    },
+    {
+      "trait_type": "Primary Watch",
+      "value": "None"
+    },
+    {
+      "trait_type": "Secondary Watch",
+      "value": "Random Custom Watch"
+    },
+    {
+      "trait_type": "Hand Interaction",
+      "value": "None"
+    },
+    {
+      "trait_type": "Mental Activity",
+      "value": "Rapid Eye Twitch"
+    },
+    {
+      "trait_type": "Tier",
+      "value": "Common"
+    }
+  ]
+}

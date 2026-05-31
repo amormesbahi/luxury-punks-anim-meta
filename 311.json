@@ -1,0 +1,85 @@
+{
+  "name": "Luxury Punks #311",
+  "description": "A high-end collection of luxury cybernetic punks with metallic assets.",
+  "image": "https://raw.githubusercontent.com/amormesbahi/luxury-punks-anim/main/images/311.svg",
+  "animation_url": "https://amormesbahi.github.io/luxury-punks-anim/html/311.html",
+  "external_url": "https://amormesbahi.github.io/luxury-punks-anim/html/311.html",
+  "attributes": [
+    {
+      "trait_type": "Primary Background",
+      "value": "Amber Scanline"
+    },
+    {
+      "trait_type": "Secondary Background",
+      "value": "Magenta Circuit"
+    },
+    {
+      "trait_type": "Skin Tone",
+      "value": "Warm Olive"
+    },
+    {
+      "trait_type": "Archetype Base",
+      "value": "Alien Profile"
+    },
+    {
+      "trait_type": "Gender",
+      "value": "male"
+    },
+    {
+      "trait_type": "Headwear",
+      "value": "Cybernetic Coil (Animated)"
+    },
+    {
+      "trait_type": "Eyewear",
+      "value": "None"
+    },
+    {
+      "trait_type": "Facial Hair",
+      "value": "Full Bushy Beard"
+    },
+    {
+      "trait_type": "Lip Color",
+      "value": "None"
+    },
+    {
+      "trait_type": "Earring Set",
+      "value": "Gold Hoop"
+    },
+    {
+      "trait_type": "Neckwear",
+      "value": "Neon Silver Coin"
+    },
+    {
+      "trait_type": "Mouth Accessory",
+      "value": "Hyper-Drive Shield (Animated)"
+    },
+    {
+      "trait_type": "Primary Clothing",
+      "value": "Glass Fiber Amethyst"
+    },
+    {
+      "trait_type": "Secondary Clothing",
+      "value": "Royal Suit"
+    },
+    {
+      "trait_type": "Primary Watch",
+      "value": "None"
+    },
+    {
+      "trait_type": "Secondary Watch",
+      "value": "Oyster Professional"
+    },
+    {
+      "trait_type": "Hand Interaction",
+      "value": "None"
+    },
+    {
+      "trait_type": "Mental Activity",
+      "value": "Static Punk"
+    },
+    {
+      "trait_type": "Tier",
+      "value": "Common"
+    }
+  ]
+}

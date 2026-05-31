@@ -1,0 +1,85 @@
+{
+  "name": "Luxury Punks #629",
+  "description": "A high-end collection of luxury cybernetic punks with metallic assets.",
+  "image": "https://raw.githubusercontent.com/amormesbahi/luxury-punks-anim/main/images/629.svg",
+  "animation_url": "https://amormesbahi.github.io/luxury-punks-anim/html/629.html",
+  "external_url": "https://amormesbahi.github.io/luxury-punks-anim/html/629.html",
+  "attributes": [
+    {
+      "trait_type": "Primary Background",
+      "value": "Lime Wave"
+    },
+    {
+      "trait_type": "Secondary Background",
+      "value": "Sky Glitch"
+    },
+    {
+      "trait_type": "Skin Tone",
+      "value": "LEGENDARY: Metallic Bronze"
+    },
+    {
+      "trait_type": "Archetype Base",
+      "value": "Heavy Ape Profile"
+    },
+    {
+      "trait_type": "Gender",
+      "value": "male"
+    },
+    {
+      "trait_type": "Headwear",
+      "value": "None"
+    },
+    {
+      "trait_type": "Eyewear",
+      "value": "Gold Heartbeat Frames (Animated)"
+    },
+    {
+      "trait_type": "Facial Hair",
+      "value": "Chinstrap"
+    },
+    {
+      "trait_type": "Lip Color",
+      "value": "None"
+    },
+    {
+      "trait_type": "Earring Set",
+      "value": "Gold Hoop"
+    },
+    {
+      "trait_type": "Neckwear",
+      "value": "Glitch Cyber Locket"
+    },
+    {
+      "trait_type": "Mouth Accessory",
+      "value": "Rose Gold Cyber Mask"
+    },
+    {
+      "trait_type": "Primary Clothing",
+      "value": "Royal Suit"
+    },
+    {
+      "trait_type": "Secondary Clothing",
+      "value": "Brick Domino White Marble"
+    },
+    {
+      "trait_type": "Primary Watch",
+      "value": "None"
+    },
+    {
+      "trait_type": "Secondary Watch",
+      "value": "Retro Digital Steel"
+    },
+    {
+      "trait_type": "Hand Interaction",
+      "value": "None"
+    },
+    {
+      "trait_type": "Mental Activity",
+      "value": "Active Smoker & Blinking"
+    },
+    {
+      "trait_type": "Tier",
+      "value": "Common"
+    }
+  ]
+}

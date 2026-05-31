@@ -1,0 +1,85 @@
+{
+  "name": "Luxury Punks #2169",
+  "description": "A high-end collection of luxury cybernetic punks with metallic assets.",
+  "image": "https://raw.githubusercontent.com/amormesbahi/luxury-punks-anim/main/images/2169.svg",
+  "animation_url": "https://amormesbahi.github.io/luxury-punks-anim/html/2169.html",
+  "external_url": "https://amormesbahi.github.io/luxury-punks-anim/html/2169.html",
+  "attributes": [
+    {
+      "trait_type": "Primary Background",
+      "value": "Lime Static"
+    },
+    {
+      "trait_type": "Secondary Background",
+      "value": "Cyan Grid"
+    },
+    {
+      "trait_type": "Skin Tone",
+      "value": "Fair Light"
+    },
+    {
+      "trait_type": "Archetype Base",
+      "value": "Alien Female Profile"
+    },
+    {
+      "trait_type": "Gender",
+      "value": "female"
+    },
+    {
+      "trait_type": "Headwear",
+      "value": "Neon Fade (Animated)"
+    },
+    {
+      "trait_type": "Eyewear",
+      "value": "None"
+    },
+    {
+      "trait_type": "Facial Hair",
+      "value": "None"
+    },
+    {
+      "trait_type": "Lip Color",
+      "value": "None"
+    },
+    {
+      "trait_type": "Earring Set",
+      "value": "Emerald Stud"
+    },
+    {
+      "trait_type": "Neckwear",
+      "value": "Crimson Velvet Wrap"
+    },
+    {
+      "trait_type": "Mouth Accessory",
+      "value": "Ruby X-Rayon Filter"
+    },
+    {
+      "trait_type": "Primary Clothing",
+      "value": "Nerdy Leather White"
+    },
+    {
+      "trait_type": "Secondary Clothing",
+      "value": "Blossom Lily Pink"
+    },
+    {
+      "trait_type": "Primary Watch",
+      "value": "None"
+    },
+    {
+      "trait_type": "Secondary Watch",
+      "value": "Oyster Professional"
+    },
+    {
+      "trait_type": "Hand Interaction",
+      "value": "None"
+    },
+    {
+      "trait_type": "Mental Activity",
+      "value": "Pulsing Iris (Hypnotic)"
+    },
+    {
+      "trait_type": "Tier",
+      "value": "Common"
+    }
+  ]
+}

@@ -1,0 +1,85 @@
+{
+  "name": "Legendary Punk #29",
+  "description": "A high-end collection of luxury cybernetic punks with metallic assets.",
+  "image": "https://raw.githubusercontent.com/amormesbahi/luxury-punks-anim/main/images/29.svg",
+  "animation_url": "https://amormesbahi.github.io/luxury-punks-anim/html/29.html",
+  "external_url": "https://amormesbahi.github.io/luxury-punks-anim/html/29.html",
+  "attributes": [
+    {
+      "trait_type": "Primary Background",
+      "value": "Electric Blue #30"
+    },
+    {
+      "trait_type": "Secondary Background",
+      "value": "Orange Pulse"
+    },
+    {
+      "trait_type": "Skin Tone",
+      "value": "Cosmic Galaxy"
+    },
+    {
+      "trait_type": "Archetype Base",
+      "value": "Male Profile"
+    },
+    {
+      "trait_type": "Gender",
+      "value": "male"
+    },
+    {
+      "trait_type": "Headwear",
+      "value": "Legendary Spiky Hair"
+    },
+    {
+      "trait_type": "Eyewear",
+      "value": "LEGENDARY: Galactic Orbit Lens (Animated)"
+    },
+    {
+      "trait_type": "Facial Hair",
+      "value": "Chinstrap"
+    },
+    {
+      "trait_type": "Lip Color",
+      "value": "None"
+    },
+    {
+      "trait_type": "Earring Set",
+      "value": "None"
+    },
+    {
+      "trait_type": "Neckwear",
+      "value": "Platinum Heavy Link"
+    },
+    {
+      "trait_type": "Mouth Accessory",
+      "value": "None"
+    },
+    {
+      "trait_type": "Primary Clothing",
+      "value": "Brick Domino Rust"
+    },
+    {
+      "trait_type": "Secondary Clothing",
+      "value": "Holographic Tuxedo"
+    },
+    {
+      "trait_type": "Primary Watch",
+      "value": "LEGENDARY: Timeless Vault"
+    },
+    {
+      "trait_type": "Secondary Watch",
+      "value": "Retro Digital Steel"
+    },
+    {
+      "trait_type": "Hand Interaction",
+      "value": "Pointing Hand"
+    },
+    {
+      "trait_type": "Mental Activity",
+      "value": "Static Punk"
+    },
+    {
+      "trait_type": "Tier",
+      "value": "Legendary"
+    }
+  ]
+}

@@ -1,0 +1,85 @@
+{
+  "name": "Luxury Punks #58",
+  "description": "A high-end collection of luxury cybernetic punks with metallic assets.",
+  "image": "https://raw.githubusercontent.com/amormesbahi/luxury-punks-anim/main/images/58.svg",
+  "animation_url": "https://amormesbahi.github.io/luxury-punks-anim/html/58.html",
+  "external_url": "https://amormesbahi.github.io/luxury-punks-anim/html/58.html",
+  "attributes": [
+    {
+      "trait_type": "Primary Background",
+      "value": "Amber Wave"
+    },
+    {
+      "trait_type": "Secondary Background",
+      "value": "Cyan Scanline"
+    },
+    {
+      "trait_type": "Skin Tone",
+      "value": "Warm Olive"
+    },
+    {
+      "trait_type": "Archetype Base",
+      "value": "Heavy Ape Profile"
+    },
+    {
+      "trait_type": "Gender",
+      "value": "male"
+    },
+    {
+      "trait_type": "Headwear",
+      "value": "Top Knot Samurai"
+    },
+    {
+      "trait_type": "Eyewear",
+      "value": "Cyber Flame Wraps (Animated)"
+    },
+    {
+      "trait_type": "Facial Hair",
+      "value": "Full Bushy Beard"
+    },
+    {
+      "trait_type": "Lip Color",
+      "value": "None"
+    },
+    {
+      "trait_type": "Earring Set",
+      "value": "None"
+    },
+    {
+      "trait_type": "Neckwear",
+      "value": "None"
+    },
+    {
+      "trait_type": "Mouth Accessory",
+      "value": "Silver Luxury Veil"
+    },
+    {
+      "trait_type": "Primary Clothing",
+      "value": "Diamond Armor"
+    },
+    {
+      "trait_type": "Secondary Clothing",
+      "value": "Cyber Poncho"
+    },
+    {
+      "trait_type": "Primary Watch",
+      "value": "None"
+    },
+    {
+      "trait_type": "Secondary Watch",
+      "value": "Retro Digital Steel"
+    },
+    {
+      "trait_type": "Hand Interaction",
+      "value": "None"
+    },
+    {
+      "trait_type": "Mental Activity",
+      "value": "Pulsing Iris (Hypnotic)"
+    },
+    {
+      "trait_type": "Tier",
+      "value": "Common"
+    }
+  ]
+}

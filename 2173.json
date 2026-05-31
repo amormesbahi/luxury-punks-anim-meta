@@ -1,0 +1,85 @@
+{
+  "name": "Luxury Punks #2173",
+  "description": "A high-end collection of luxury cybernetic punks with metallic assets.",
+  "image": "https://raw.githubusercontent.com/amormesbahi/luxury-punks-anim/main/images/2173.svg",
+  "animation_url": "https://amormesbahi.github.io/luxury-punks-anim/html/2173.html",
+  "external_url": "https://amormesbahi.github.io/luxury-punks-anim/html/2173.html",
+  "attributes": [
+    {
+      "trait_type": "Primary Background",
+      "value": "Indigo Particles"
+    },
+    {
+      "trait_type": "Secondary Background",
+      "value": "Cyan Pulse"
+    },
+    {
+      "trait_type": "Skin Tone",
+      "value": "Natural Beige"
+    },
+    {
+      "trait_type": "Archetype Base",
+      "value": "Male Profile"
+    },
+    {
+      "trait_type": "Gender",
+      "value": "male"
+    },
+    {
+      "trait_type": "Headwear",
+      "value": "None"
+    },
+    {
+      "trait_type": "Eyewear",
+      "value": "None"
+    },
+    {
+      "trait_type": "Facial Hair",
+      "value": "Full Bushy Beard"
+    },
+    {
+      "trait_type": "Lip Color",
+      "value": "None"
+    },
+    {
+      "trait_type": "Earring Set",
+      "value": "None"
+    },
+    {
+      "trait_type": "Neckwear",
+      "value": "Pulsing Gold Tie"
+    },
+    {
+      "trait_type": "Mouth Accessory",
+      "value": "Sapphire Glass Shell"
+    },
+    {
+      "trait_type": "Primary Clothing",
+      "value": "None"
+    },
+    {
+      "trait_type": "Secondary Clothing",
+      "value": "Cyber Poncho"
+    },
+    {
+      "trait_type": "Primary Watch",
+      "value": "None"
+    },
+    {
+      "trait_type": "Secondary Watch",
+      "value": "Luxury Gold Watch"
+    },
+    {
+      "trait_type": "Hand Interaction",
+      "value": "None"
+    },
+    {
+      "trait_type": "Mental Activity",
+      "value": "Scanning Cyber Laser"
+    },
+    {
+      "trait_type": "Tier",
+      "value": "Rare"
+    }
+  ]
+}

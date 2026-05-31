@@ -1,0 +1,85 @@
+{
+  "name": "Legendary Punk #47",
+  "description": "A high-end collection of luxury cybernetic punks with metallic assets.",
+  "image": "https://raw.githubusercontent.com/amormesbahi/luxury-punks-anim/main/images/47.svg",
+  "animation_url": "https://amormesbahi.github.io/luxury-punks-anim/html/47.html",
+  "external_url": "https://amormesbahi.github.io/luxury-punks-anim/html/47.html",
+  "attributes": [
+    {
+      "trait_type": "Primary Background",
+      "value": "Copper Coil #48"
+    },
+    {
+      "trait_type": "Secondary Background",
+      "value": "Orange Pulse"
+    },
+    {
+      "trait_type": "Skin Tone",
+      "value": "Shadow Matter"
+    },
+    {
+      "trait_type": "Archetype Base",
+      "value": "Male Profile"
+    },
+    {
+      "trait_type": "Gender",
+      "value": "male"
+    },
+    {
+      "trait_type": "Headwear",
+      "value": "Legendary Spiky Hair"
+    },
+    {
+      "trait_type": "Eyewear",
+      "value": "LEGENDARY: Gold Laser Wing Frames"
+    },
+    {
+      "trait_type": "Facial Hair",
+      "value": "Full Bushy Beard"
+    },
+    {
+      "trait_type": "Lip Color",
+      "value": "None"
+    },
+    {
+      "trait_type": "Earring Set",
+      "value": "Diamond Chandelier"
+    },
+    {
+      "trait_type": "Neckwear",
+      "value": "Onyx Collar"
+    },
+    {
+      "trait_type": "Mouth Accessory",
+      "value": "Radiant Sun Breather (Animated)"
+    },
+    {
+      "trait_type": "Primary Clothing",
+      "value": "Camo Hoodie"
+    },
+    {
+      "trait_type": "Secondary Clothing",
+      "value": "Pinstripe Suit"
+    },
+    {
+      "trait_type": "Primary Watch",
+      "value": "LEGENDARY: Resolution"
+    },
+    {
+      "trait_type": "Secondary Watch",
+      "value": "Random Custom Watch"
+    },
+    {
+      "trait_type": "Hand Interaction",
+      "value": "Pointing Hand"
+    },
+    {
+      "trait_type": "Mental Activity",
+      "value": "Rapid Eye Twitch"
+    },
+    {
+      "trait_type": "Tier",
+      "value": "Legendary"
+    }
+  ]
+}

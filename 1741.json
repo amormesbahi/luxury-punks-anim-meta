@@ -1,0 +1,105 @@
+{
+  "name": "Luxury Punks #1741",
+  "description": "A high-end collection of luxury cybernetic punks with metallic assets.",
+  "image": "https://raw.githubusercontent.com/amormesbahi/luxury-punks-anim/main/images/1741.svg",
+  "animation_url": "https://amormesbahi.github.io/luxury-punks-anim/html/1741.html",
+  "external_url": "https://amormesbahi.github.io/luxury-punks-anim/html/1741.html",
+  "attributes": [
+    {
+      "trait_type": "Primary Background",
+      "value": "Slate Circuit"
+    },
+    {
+      "trait_type": "Secondary Background",
+      "value": "Amber Pulse"
+    },
+    {
+      "trait_type": "Skin Tone",
+      "value": "Warm Olive"
+    },
+    {
+      "trait_type": "Archetype Base",
+      "value": "Alien Profile"
+    },
+    {
+      "trait_type": "Gender",
+      "value": "male"
+    },
+    {
+      "trait_type": "Headwear",
+      "value": "Bandana Wrap"
+    },
+    {
+      "trait_type": "Eyewear",
+      "value": "Holographic Butterfly (Animated)"
+    },
+    {
+      "trait_type": "Facial Hair",
+      "value": "Full Bushy Beard"
+    },
+    {
+      "trait_type": "Lip Color",
+      "value": "None"
+    },
+    {
+      "trait_type": "Earring Set",
+      "value": "Onyx Spike"
+    },
+    {
+      "trait_type": "Neckwear",
+      "value": "Pearl Necklace"
+    },
+    {
+      "trait_type": "Mouth Accessory",
+      "value": "Carbon Fiber Mask"
+    },
+    {
+      "trait_type": "Primary Clothing",
+      "value": "Tuxedo"
+    },
+    {
+      "trait_type": "Secondary Clothing",
+      "value": "Raincoat"
+    },
+    {
+      "trait_type": "Primary Watch",
+      "value": "Royal Octagon"
+    },
+    {
+      "trait_type": "Secondary Watch",
+      "value": "Luxury Gold Watch"
+    },
+    {
+      "trait_type": "Hand Interaction",
+      "value": "Hand Shake"
+    },
+    {
+      "trait_type": "Mental Activity",
+      "value": "Pulsing Iris (Hypnotic)"
+    },
+    {
+      "trait_type": "Tier",
+      "value": "Common"
+    },
+    {
+      "trait_type": "Watch Case",
+      "value": "Octagon Royal"
+    },
+    {
+      "trait_type": "Watch Bezel",
+      "value": "Fluted"
+    },
+    {
+      "trait_type": "Watch Dial",
+      "value": "Carbon Fiber"
+    },
+    {
+      "trait_type": "Watch Metal",
+      "value": "Yellow Gold"
+    },
+    {
+      "trait_type": "Watch Face",
+      "value": "Ice Blue"
+    }
+  ]
+}

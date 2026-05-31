@@ -1,0 +1,105 @@
+{
+  "name": "Luxury Punks #903",
+  "description": "A high-end collection of luxury cybernetic punks with metallic assets.",
+  "image": "https://raw.githubusercontent.com/amormesbahi/luxury-punks-anim/main/images/903.svg",
+  "animation_url": "https://amormesbahi.github.io/luxury-punks-anim/html/903.html",
+  "external_url": "https://amormesbahi.github.io/luxury-punks-anim/html/903.html",
+  "attributes": [
+    {
+      "trait_type": "Primary Background",
+      "value": "Lime Circuit"
+    },
+    {
+      "trait_type": "Secondary Background",
+      "value": "Cyan Orbit"
+    },
+    {
+      "trait_type": "Skin Tone",
+      "value": "Natural Beige"
+    },
+    {
+      "trait_type": "Archetype Base",
+      "value": "Alien Profile"
+    },
+    {
+      "trait_type": "Gender",
+      "value": "male"
+    },
+    {
+      "trait_type": "Headwear",
+      "value": "Bio-luminescent Shifting"
+    },
+    {
+      "trait_type": "Eyewear",
+      "value": "Holographic Butterfly (Animated)"
+    },
+    {
+      "trait_type": "Facial Hair",
+      "value": "Gold Trim Beard"
+    },
+    {
+      "trait_type": "Lip Color",
+      "value": "None"
+    },
+    {
+      "trait_type": "Earring Set",
+      "value": "Diamond Stud"
+    },
+    {
+      "trait_type": "Neckwear",
+      "value": "Holographic Band"
+    },
+    {
+      "trait_type": "Mouth Accessory",
+      "value": "None"
+    },
+    {
+      "trait_type": "Primary Clothing",
+      "value": "Neon Windbreaker"
+    },
+    {
+      "trait_type": "Secondary Clothing",
+      "value": "Carbon Fiber Vest"
+    },
+    {
+      "trait_type": "Primary Watch",
+      "value": "Luxury Gold Watch"
+    },
+    {
+      "trait_type": "Secondary Watch",
+      "value": "Retro Digital Steel"
+    },
+    {
+      "trait_type": "Hand Interaction",
+      "value": "Peace Sign"
+    },
+    {
+      "trait_type": "Mental Activity",
+      "value": "Suspicious Squint"
+    },
+    {
+      "trait_type": "Tier",
+      "value": "Common"
+    },
+    {
+      "trait_type": "Watch Case",
+      "value": "Classic Round"
+    },
+    {
+      "trait_type": "Watch Bezel",
+      "value": "Celtic Knotwork"
+    },
+    {
+      "trait_type": "Watch Dial",
+      "value": "Chronograph"
+    },
+    {
+      "trait_type": "Watch Metal",
+      "value": "Yellow Gold"
+    },
+    {
+      "trait_type": "Watch Face",
+      "value": "Midnight Blue"
+    }
+  ]
+}

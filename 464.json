@@ -1,0 +1,85 @@
+{
+  "name": "Luxury Punks #464",
+  "description": "A high-end collection of luxury cybernetic punks with metallic assets.",
+  "image": "https://raw.githubusercontent.com/amormesbahi/luxury-punks-anim/main/images/464.svg",
+  "animation_url": "https://amormesbahi.github.io/luxury-punks-anim/html/464.html",
+  "external_url": "https://amormesbahi.github.io/luxury-punks-anim/html/464.html",
+  "attributes": [
+    {
+      "trait_type": "Primary Background",
+      "value": "Magenta Pulse"
+    },
+    {
+      "trait_type": "Secondary Background",
+      "value": "Slate Pulse"
+    },
+    {
+      "trait_type": "Skin Tone",
+      "value": "Holographic Iridescent"
+    },
+    {
+      "trait_type": "Archetype Base",
+      "value": "Alien Female Profile"
+    },
+    {
+      "trait_type": "Gender",
+      "value": "female"
+    },
+    {
+      "trait_type": "Headwear",
+      "value": "Bio-luminescent Leafs"
+    },
+    {
+      "trait_type": "Eyewear",
+      "value": "None"
+    },
+    {
+      "trait_type": "Facial Hair",
+      "value": "None"
+    },
+    {
+      "trait_type": "Lip Color",
+      "value": "None"
+    },
+    {
+      "trait_type": "Earring Set",
+      "value": "None"
+    },
+    {
+      "trait_type": "Neckwear",
+      "value": "Neon Sapphire Collar"
+    },
+    {
+      "trait_type": "Mouth Accessory",
+      "value": "Copper Steam Grille"
+    },
+    {
+      "trait_type": "Primary Clothing",
+      "value": "Nerdy Leather Prototype"
+    },
+    {
+      "trait_type": "Secondary Clothing",
+      "value": "Techwear Dress"
+    },
+    {
+      "trait_type": "Primary Watch",
+      "value": "None"
+    },
+    {
+      "trait_type": "Secondary Watch",
+      "value": "Retro Digital Steel"
+    },
+    {
+      "trait_type": "Hand Interaction",
+      "value": "None"
+    },
+    {
+      "trait_type": "Mental Activity",
+      "value": "Rapid Eye Twitch"
+    },
+    {
+      "trait_type": "Tier",
+      "value": "Rare"
+    }
+  ]
+}

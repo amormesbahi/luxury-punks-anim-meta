@@ -1,0 +1,105 @@
+{
+  "name": "Luxury Punks #140",
+  "description": "A high-end collection of luxury cybernetic punks with metallic assets.",
+  "image": "https://raw.githubusercontent.com/amormesbahi/luxury-punks-anim/main/images/140.svg",
+  "animation_url": "https://amormesbahi.github.io/luxury-punks-anim/html/140.html",
+  "external_url": "https://amormesbahi.github.io/luxury-punks-anim/html/140.html",
+  "attributes": [
+    {
+      "trait_type": "Primary Background",
+      "value": "Orange Grid"
+    },
+    {
+      "trait_type": "Secondary Background",
+      "value": "Cyan Glitch"
+    },
+    {
+      "trait_type": "Skin Tone",
+      "value": "Matte Slate"
+    },
+    {
+      "trait_type": "Archetype Base",
+      "value": "Male Profile"
+    },
+    {
+      "trait_type": "Gender",
+      "value": "male"
+    },
+    {
+      "trait_type": "Headwear",
+      "value": "None"
+    },
+    {
+      "trait_type": "Eyewear",
+      "value": "Standard Eye"
+    },
+    {
+      "trait_type": "Facial Hair",
+      "value": "Clean Shaven"
+    },
+    {
+      "trait_type": "Lip Color",
+      "value": "None"
+    },
+    {
+      "trait_type": "Earring Set",
+      "value": "Ruby Tear"
+    },
+    {
+      "trait_type": "Neckwear",
+      "value": "Pearl Necklace"
+    },
+    {
+      "trait_type": "Mouth Accessory",
+      "value": "Chrome Spike Mask"
+    },
+    {
+      "trait_type": "Primary Clothing",
+      "value": "Silk Shirt"
+    },
+    {
+      "trait_type": "Secondary Clothing",
+      "value": "Brick Domino Rust"
+    },
+    {
+      "trait_type": "Primary Watch",
+      "value": "Oyster Professional"
+    },
+    {
+      "trait_type": "Secondary Watch",
+      "value": "Royal Octagon"
+    },
+    {
+      "trait_type": "Hand Interaction",
+      "value": "Hand Shake"
+    },
+    {
+      "trait_type": "Mental Activity",
+      "value": "Pulsing Iris (Hypnotic)"
+    },
+    {
+      "trait_type": "Tier",
+      "value": "Common"
+    },
+    {
+      "trait_type": "Watch Case",
+      "value": "Gear Tourbillon"
+    },
+    {
+      "trait_type": "Watch Bezel",
+      "value": "Diver Base"
+    },
+    {
+      "trait_type": "Watch Dial",
+      "value": "Chronograph"
+    },
+    {
+      "trait_type": "Watch Metal",
+      "value": "Matte Black (PVD)"
+    },
+    {
+      "trait_type": "Watch Face",
+      "value": "Ice Blue"
+    }
+  ]
+}

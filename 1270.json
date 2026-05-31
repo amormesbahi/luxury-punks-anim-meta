@@ -1,0 +1,85 @@
+{
+  "name": "Luxury Punks #1270",
+  "description": "A high-end collection of luxury cybernetic punks with metallic assets.",
+  "image": "https://raw.githubusercontent.com/amormesbahi/luxury-punks-anim/main/images/1270.svg",
+  "animation_url": "https://amormesbahi.github.io/luxury-punks-anim/html/1270.html",
+  "external_url": "https://amormesbahi.github.io/luxury-punks-anim/html/1270.html",
+  "attributes": [
+    {
+      "trait_type": "Primary Background",
+      "value": "Lime Matrix"
+    },
+    {
+      "trait_type": "Secondary Background",
+      "value": "Indigo Matrix"
+    },
+    {
+      "trait_type": "Skin Tone",
+      "value": "Fair Light"
+    },
+    {
+      "trait_type": "Archetype Base",
+      "value": "Alien Profile"
+    },
+    {
+      "trait_type": "Gender",
+      "value": "male"
+    },
+    {
+      "trait_type": "Headwear",
+      "value": "Metallic Circles"
+    },
+    {
+      "trait_type": "Eyewear",
+      "value": "Platinum Half-Rim"
+    },
+    {
+      "trait_type": "Facial Hair",
+      "value": "Full Bushy Beard"
+    },
+    {
+      "trait_type": "Lip Color",
+      "value": "None"
+    },
+    {
+      "trait_type": "Earring Set",
+      "value": "Diamond Stud"
+    },
+    {
+      "trait_type": "Neckwear",
+      "value": "Cyber Scarf"
+    },
+    {
+      "trait_type": "Mouth Accessory",
+      "value": "None"
+    },
+    {
+      "trait_type": "Primary Clothing",
+      "value": "Neon Trench Coat"
+    },
+    {
+      "trait_type": "Secondary Clothing",
+      "value": "Glass Fiber White"
+    },
+    {
+      "trait_type": "Primary Watch",
+      "value": "None"
+    },
+    {
+      "trait_type": "Secondary Watch",
+      "value": "Random Custom Watch"
+    },
+    {
+      "trait_type": "Hand Interaction",
+      "value": "None"
+    },
+    {
+      "trait_type": "Mental Activity",
+      "value": "Pulsing Iris (Hypnotic)"
+    },
+    {
+      "trait_type": "Tier",
+      "value": "Rare"
+    }
+  ]
+}

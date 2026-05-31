@@ -1,0 +1,85 @@
+{
+  "name": "Luxury Punks #1877",
+  "description": "A high-end collection of luxury cybernetic punks with metallic assets.",
+  "image": "https://raw.githubusercontent.com/amormesbahi/luxury-punks-anim/main/images/1877.svg",
+  "animation_url": "https://amormesbahi.github.io/luxury-punks-anim/html/1877.html",
+  "external_url": "https://amormesbahi.github.io/luxury-punks-anim/html/1877.html",
+  "attributes": [
+    {
+      "trait_type": "Primary Background",
+      "value": "Rose Circuit"
+    },
+    {
+      "trait_type": "Secondary Background",
+      "value": "Magenta Glitch"
+    },
+    {
+      "trait_type": "Skin Tone",
+      "value": "Rich Brown"
+    },
+    {
+      "trait_type": "Archetype Base",
+      "value": "Male Profile"
+    },
+    {
+      "trait_type": "Gender",
+      "value": "male"
+    },
+    {
+      "trait_type": "Headwear",
+      "value": "None"
+    },
+    {
+      "trait_type": "Eyewear",
+      "value": "Diamond Encrusted Aviators"
+    },
+    {
+      "trait_type": "Facial Hair",
+      "value": "Gold Trim Beard"
+    },
+    {
+      "trait_type": "Lip Color",
+      "value": "None"
+    },
+    {
+      "trait_type": "Earring Set",
+      "value": "Diamond Chandelier"
+    },
+    {
+      "trait_type": "Neckwear",
+      "value": "Gold Thick Chain"
+    },
+    {
+      "trait_type": "Mouth Accessory",
+      "value": "Magenta Pulse Filter"
+    },
+    {
+      "trait_type": "Primary Clothing",
+      "value": "Leather Muscle Ocean"
+    },
+    {
+      "trait_type": "Secondary Clothing",
+      "value": "Brick Domino Toxic"
+    },
+    {
+      "trait_type": "Primary Watch",
+      "value": "None"
+    },
+    {
+      "trait_type": "Secondary Watch",
+      "value": "Royal Octagon"
+    },
+    {
+      "trait_type": "Hand Interaction",
+      "value": "None"
+    },
+    {
+      "trait_type": "Mental Activity",
+      "value": "Active Smoker & Blinking"
+    },
+    {
+      "trait_type": "Tier",
+      "value": "Common"
+    }
+  ]
+}

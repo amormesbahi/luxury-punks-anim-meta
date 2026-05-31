@@ -1,0 +1,85 @@
+{
+  "name": "The Phoenix Reborn (1/1)",
+  "description": "A high-end collection of luxury cybernetic punks with metallic assets.",
+  "image": "https://raw.githubusercontent.com/amormesbahi/luxury-punks-anim/main/images/10.svg",
+  "animation_url": "https://amormesbahi.github.io/luxury-punks-anim/html/10.html",
+  "external_url": "https://amormesbahi.github.io/luxury-punks-anim/html/10.html",
+  "attributes": [
+    {
+      "trait_type": "Primary Background",
+      "value": "Retro Wave #11"
+    },
+    {
+      "trait_type": "Secondary Background",
+      "value": "Lime Pulse"
+    },
+    {
+      "trait_type": "Skin Tone",
+      "value": "Eternal Flame"
+    },
+    {
+      "trait_type": "Archetype Base",
+      "value": "Alien Profile"
+    },
+    {
+      "trait_type": "Gender",
+      "value": "male"
+    },
+    {
+      "trait_type": "Headwear",
+      "value": "None"
+    },
+    {
+      "trait_type": "Eyewear",
+      "value": "None"
+    },
+    {
+      "trait_type": "Facial Hair",
+      "value": "None"
+    },
+    {
+      "trait_type": "Lip Color",
+      "value": "None"
+    },
+    {
+      "trait_type": "Earring Set",
+      "value": "None"
+    },
+    {
+      "trait_type": "Neckwear",
+      "value": "None"
+    },
+    {
+      "trait_type": "Mouth Accessory",
+      "value": "LEGENDARY: Spectral Phoenix Mask"
+    },
+    {
+      "trait_type": "Primary Clothing",
+      "value": "Bronze Chainmail"
+    },
+    {
+      "trait_type": "Secondary Clothing",
+      "value": "Winter Coat"
+    },
+    {
+      "trait_type": "Primary Watch",
+      "value": "LEGENDARY: Titan Forge"
+    },
+    {
+      "trait_type": "Secondary Watch",
+      "value": "Random Custom Watch"
+    },
+    {
+      "trait_type": "Hand Interaction",
+      "value": "Pointing Hand"
+    },
+    {
+      "trait_type": "Mental Activity",
+      "value": "Active Smoker & Blinking"
+    },
+    {
+      "trait_type": "Tier",
+      "value": "Legendary"
+    }
+  ]
+}

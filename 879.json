@@ -1,0 +1,85 @@
+{
+  "name": "Luxury Punks #879",
+  "description": "A high-end collection of luxury cybernetic punks with metallic assets.",
+  "image": "https://raw.githubusercontent.com/amormesbahi/luxury-punks-anim/main/images/879.svg",
+  "animation_url": "https://amormesbahi.github.io/luxury-punks-anim/html/879.html",
+  "external_url": "https://amormesbahi.github.io/luxury-punks-anim/html/879.html",
+  "attributes": [
+    {
+      "trait_type": "Primary Background",
+      "value": "Cyan Scanline"
+    },
+    {
+      "trait_type": "Secondary Background",
+      "value": "Orange Static"
+    },
+    {
+      "trait_type": "Skin Tone",
+      "value": "Glacier Blue"
+    },
+    {
+      "trait_type": "Archetype Base",
+      "value": "Heavy Ape Profile"
+    },
+    {
+      "trait_type": "Gender",
+      "value": "male"
+    },
+    {
+      "trait_type": "Headwear",
+      "value": "Silk Top Hat"
+    },
+    {
+      "trait_type": "Eyewear",
+      "value": "Rose Gold Cat-Eye"
+    },
+    {
+      "trait_type": "Facial Hair",
+      "value": "Gold Trim Beard"
+    },
+    {
+      "trait_type": "Lip Color",
+      "value": "None"
+    },
+    {
+      "trait_type": "Earring Set",
+      "value": "Emerald Stud"
+    },
+    {
+      "trait_type": "Neckwear",
+      "value": "Holographic Gold Collar"
+    },
+    {
+      "trait_type": "Mouth Accessory",
+      "value": "Opal Shimmer Shield"
+    },
+    {
+      "trait_type": "Primary Clothing",
+      "value": "Pinstripe Suit"
+    },
+    {
+      "trait_type": "Secondary Clothing",
+      "value": "Midnight Suit"
+    },
+    {
+      "trait_type": "Primary Watch",
+      "value": "None"
+    },
+    {
+      "trait_type": "Secondary Watch",
+      "value": "Random Custom Watch"
+    },
+    {
+      "trait_type": "Hand Interaction",
+      "value": "None"
+    },
+    {
+      "trait_type": "Mental Activity",
+      "value": "Rapid Eye Twitch"
+    },
+    {
+      "trait_type": "Tier",
+      "value": "Common"
+    }
+  ]
+}

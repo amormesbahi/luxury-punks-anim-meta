@@ -1,0 +1,105 @@
+{
+  "name": "Luxury Punks #1884",
+  "description": "A high-end collection of luxury cybernetic punks with metallic assets.",
+  "image": "https://raw.githubusercontent.com/amormesbahi/luxury-punks-anim/main/images/1884.svg",
+  "animation_url": "https://amormesbahi.github.io/luxury-punks-anim/html/1884.html",
+  "external_url": "https://amormesbahi.github.io/luxury-punks-anim/html/1884.html",
+  "attributes": [
+    {
+      "trait_type": "Primary Background",
+      "value": "Slate Pulse"
+    },
+    {
+      "trait_type": "Secondary Background",
+      "value": "Sky Wave"
+    },
+    {
+      "trait_type": "Skin Tone",
+      "value": "Bronze Human"
+    },
+    {
+      "trait_type": "Archetype Base",
+      "value": "Heavy Ape Profile"
+    },
+    {
+      "trait_type": "Gender",
+      "value": "male"
+    },
+    {
+      "trait_type": "Headwear",
+      "value": "Bandana Wrap"
+    },
+    {
+      "trait_type": "Eyewear",
+      "value": "None"
+    },
+    {
+      "trait_type": "Facial Hair",
+      "value": "Shadow Beard"
+    },
+    {
+      "trait_type": "Lip Color",
+      "value": "None"
+    },
+    {
+      "trait_type": "Earring Set",
+      "value": "None"
+    },
+    {
+      "trait_type": "Neckwear",
+      "value": "Silver Dogtags"
+    },
+    {
+      "trait_type": "Mouth Accessory",
+      "value": "Infinity Loop Filter (Animated)"
+    },
+    {
+      "trait_type": "Primary Clothing",
+      "value": "Camo Hoodie"
+    },
+    {
+      "trait_type": "Secondary Clothing",
+      "value": "Brick Domino Glitch"
+    },
+    {
+      "trait_type": "Primary Watch",
+      "value": "Retro Digital Steel"
+    },
+    {
+      "trait_type": "Secondary Watch",
+      "value": "Oyster Professional"
+    },
+    {
+      "trait_type": "Hand Interaction",
+      "value": "Hand Shake"
+    },
+    {
+      "trait_type": "Mental Activity",
+      "value": "Rapid Eye Twitch"
+    },
+    {
+      "trait_type": "Tier",
+      "value": "Common"
+    },
+    {
+      "trait_type": "Watch Case",
+      "value": "Square Tank"
+    },
+    {
+      "trait_type": "Watch Bezel",
+      "value": "Celtic Knotwork"
+    },
+    {
+      "trait_type": "Watch Dial",
+      "value": "Sunburst"
+    },
+    {
+      "trait_type": "Watch Metal",
+      "value": "Stainless Steel"
+    },
+    {
+      "trait_type": "Watch Face",
+      "value": "Snow White"
+    }
+  ]
+}

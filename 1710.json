@@ -1,0 +1,85 @@
+{
+  "name": "Luxury Punks #1710",
+  "description": "A high-end collection of luxury cybernetic punks with metallic assets.",
+  "image": "https://raw.githubusercontent.com/amormesbahi/luxury-punks-anim/main/images/1710.svg",
+  "animation_url": "https://amormesbahi.github.io/luxury-punks-anim/html/1710.html",
+  "external_url": "https://amormesbahi.github.io/luxury-punks-anim/html/1710.html",
+  "attributes": [
+    {
+      "trait_type": "Primary Background",
+      "value": "Indigo Pulse"
+    },
+    {
+      "trait_type": "Secondary Background",
+      "value": "Cyan Orbit"
+    },
+    {
+      "trait_type": "Skin Tone",
+      "value": "Rich Brown"
+    },
+    {
+      "trait_type": "Archetype Base",
+      "value": "Heavy Ape Profile"
+    },
+    {
+      "trait_type": "Gender",
+      "value": "male"
+    },
+    {
+      "trait_type": "Headwear",
+      "value": "None"
+    },
+    {
+      "trait_type": "Eyewear",
+      "value": "Plasma Edge Visor (Animated)"
+    },
+    {
+      "trait_type": "Facial Hair",
+      "value": "Gold Trim Beard"
+    },
+    {
+      "trait_type": "Lip Color",
+      "value": "None"
+    },
+    {
+      "trait_type": "Earring Set",
+      "value": "None"
+    },
+    {
+      "trait_type": "Neckwear",
+      "value": "Animated Cyber Scarf"
+    },
+    {
+      "trait_type": "Mouth Accessory",
+      "value": "Rainbow Pulse Mask (Animated)"
+    },
+    {
+      "trait_type": "Primary Clothing",
+      "value": "Midnight Suit"
+    },
+    {
+      "trait_type": "Secondary Clothing",
+      "value": "Velvet Suit"
+    },
+    {
+      "trait_type": "Primary Watch",
+      "value": "None"
+    },
+    {
+      "trait_type": "Secondary Watch",
+      "value": "Oyster Professional"
+    },
+    {
+      "trait_type": "Hand Interaction",
+      "value": "None"
+    },
+    {
+      "trait_type": "Mental Activity",
+      "value": "Static Punk"
+    },
+    {
+      "trait_type": "Tier",
+      "value": "Common"
+    }
+  ]
+}

@@ -1,0 +1,105 @@
+{
+  "name": "Luxury Punks #1597",
+  "description": "A high-end collection of luxury cybernetic punks with metallic assets.",
+  "image": "https://raw.githubusercontent.com/amormesbahi/luxury-punks-anim/main/images/1597.svg",
+  "animation_url": "https://amormesbahi.github.io/luxury-punks-anim/html/1597.html",
+  "external_url": "https://amormesbahi.github.io/luxury-punks-anim/html/1597.html",
+  "attributes": [
+    {
+      "trait_type": "Primary Background",
+      "value": "Indigo Matrix"
+    },
+    {
+      "trait_type": "Secondary Background",
+      "value": "Orange Grid"
+    },
+    {
+      "trait_type": "Skin Tone",
+      "value": "Natural Beige"
+    },
+    {
+      "trait_type": "Archetype Base",
+      "value": "Heavy Ape Profile"
+    },
+    {
+      "trait_type": "Gender",
+      "value": "male"
+    },
+    {
+      "trait_type": "Headwear",
+      "value": "Wild Spikes"
+    },
+    {
+      "trait_type": "Eyewear",
+      "value": "Luxury LED Cat-Eye (Animated)"
+    },
+    {
+      "trait_type": "Facial Hair",
+      "value": "Chinstrap"
+    },
+    {
+      "trait_type": "Lip Color",
+      "value": "None"
+    },
+    {
+      "trait_type": "Earring Set",
+      "value": "Diamond Chandelier"
+    },
+    {
+      "trait_type": "Neckwear",
+      "value": "Black Choker"
+    },
+    {
+      "trait_type": "Mouth Accessory",
+      "value": "LEGENDARY: Event Horizon Rayon"
+    },
+    {
+      "trait_type": "Primary Clothing",
+      "value": "Desert Poncho"
+    },
+    {
+      "trait_type": "Secondary Clothing",
+      "value": "Midnight Suit"
+    },
+    {
+      "trait_type": "Primary Watch",
+      "value": "Random Custom Watch"
+    },
+    {
+      "trait_type": "Secondary Watch",
+      "value": "Oyster Professional"
+    },
+    {
+      "trait_type": "Hand Interaction",
+      "value": "Peace Sign"
+    },
+    {
+      "trait_type": "Mental Activity",
+      "value": "Active Smoker & Blinking"
+    },
+    {
+      "trait_type": "Tier",
+      "value": "Rare"
+    },
+    {
+      "trait_type": "Watch Case",
+      "value": "Star Crown"
+    },
+    {
+      "trait_type": "Watch Bezel",
+      "value": "GMT Split"
+    },
+    {
+      "trait_type": "Watch Dial",
+      "value": "Sunburst"
+    },
+    {
+      "trait_type": "Watch Metal",
+      "value": "Yellow Gold"
+    },
+    {
+      "trait_type": "Watch Face",
+      "value": "Midnight Blue"
+    }
+  ]
+}

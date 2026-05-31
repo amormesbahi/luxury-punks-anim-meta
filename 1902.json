@@ -1,0 +1,85 @@
+{
+  "name": "Luxury Punks #1902",
+  "description": "A high-end collection of luxury cybernetic punks with metallic assets.",
+  "image": "https://raw.githubusercontent.com/amormesbahi/luxury-punks-anim/main/images/1902.svg",
+  "animation_url": "https://amormesbahi.github.io/luxury-punks-anim/html/1902.html",
+  "external_url": "https://amormesbahi.github.io/luxury-punks-anim/html/1902.html",
+  "attributes": [
+    {
+      "trait_type": "Primary Background",
+      "value": "Cyan Glitch"
+    },
+    {
+      "trait_type": "Secondary Background",
+      "value": "Cyan Circuit"
+    },
+    {
+      "trait_type": "Skin Tone",
+      "value": "LEGENDARY: Metallic Copper"
+    },
+    {
+      "trait_type": "Archetype Base",
+      "value": "Male Profile"
+    },
+    {
+      "trait_type": "Gender",
+      "value": "male"
+    },
+    {
+      "trait_type": "Headwear",
+      "value": "Crystal Live Spikes"
+    },
+    {
+      "trait_type": "Eyewear",
+      "value": "Standard Eye"
+    },
+    {
+      "trait_type": "Facial Hair",
+      "value": "Shadow Beard"
+    },
+    {
+      "trait_type": "Lip Color",
+      "value": "None"
+    },
+    {
+      "trait_type": "Earring Set",
+      "value": "Diamond Stud"
+    },
+    {
+      "trait_type": "Neckwear",
+      "value": "Onyx Collar"
+    },
+    {
+      "trait_type": "Mouth Accessory",
+      "value": "Sparkling Gem Veil (Animated)"
+    },
+    {
+      "trait_type": "Primary Clothing",
+      "value": "Leather Muscle Gold"
+    },
+    {
+      "trait_type": "Secondary Clothing",
+      "value": "Velvet Blazer"
+    },
+    {
+      "trait_type": "Primary Watch",
+      "value": "None"
+    },
+    {
+      "trait_type": "Secondary Watch",
+      "value": "Retro Digital Steel"
+    },
+    {
+      "trait_type": "Hand Interaction",
+      "value": "None"
+    },
+    {
+      "trait_type": "Mental Activity",
+      "value": "Active Smoker & Blinking"
+    },
+    {
+      "trait_type": "Tier",
+      "value": "Common"
+    }
+  ]
+}

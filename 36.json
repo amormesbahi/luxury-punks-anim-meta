@@ -1,0 +1,85 @@
+{
+  "name": "Legendary Punk #36",
+  "description": "A high-end collection of luxury cybernetic punks with metallic assets.",
+  "image": "https://raw.githubusercontent.com/amormesbahi/luxury-punks-anim/main/images/36.svg",
+  "animation_url": "https://amormesbahi.github.io/luxury-punks-anim/html/36.html",
+  "external_url": "https://amormesbahi.github.io/luxury-punks-anim/html/36.html",
+  "attributes": [
+    {
+      "trait_type": "Primary Background",
+      "value": "Ruby Red #37"
+    },
+    {
+      "trait_type": "Secondary Background",
+      "value": "Sky Scanline"
+    },
+    {
+      "trait_type": "Skin Tone",
+      "value": "Shadow Matter"
+    },
+    {
+      "trait_type": "Archetype Base",
+      "value": "Male Profile"
+    },
+    {
+      "trait_type": "Gender",
+      "value": "male"
+    },
+    {
+      "trait_type": "Headwear",
+      "value": "Medusa Cables"
+    },
+    {
+      "trait_type": "Eyewear",
+      "value": "LEGENDARY: Aurora Chrome Wraps"
+    },
+    {
+      "trait_type": "Facial Hair",
+      "value": "Clean Shaven"
+    },
+    {
+      "trait_type": "Lip Color",
+      "value": "None"
+    },
+    {
+      "trait_type": "Earring Set",
+      "value": "Gold Hoop"
+    },
+    {
+      "trait_type": "Neckwear",
+      "value": "Gold Medallion"
+    },
+    {
+      "trait_type": "Mouth Accessory",
+      "value": "Amber Rayon Shield"
+    },
+    {
+      "trait_type": "Primary Clothing",
+      "value": "Golden Hoodie"
+    },
+    {
+      "trait_type": "Secondary Clothing",
+      "value": "Leather Muscle Neon Cyan"
+    },
+    {
+      "trait_type": "Primary Watch",
+      "value": "LEGENDARY: Ghost Machine"
+    },
+    {
+      "trait_type": "Secondary Watch",
+      "value": "Random Custom Watch"
+    },
+    {
+      "trait_type": "Hand Interaction",
+      "value": "Thumb Up"
+    },
+    {
+      "trait_type": "Mental Activity",
+      "value": "Suspicious Squint"
+    },
+    {
+      "trait_type": "Tier",
+      "value": "Legendary"
+    }
+  ]
+}

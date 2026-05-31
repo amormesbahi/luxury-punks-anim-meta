@@ -1,0 +1,85 @@
+{
+  "name": "Luxury Punks #1742",
+  "description": "A high-end collection of luxury cybernetic punks with metallic assets.",
+  "image": "https://raw.githubusercontent.com/amormesbahi/luxury-punks-anim/main/images/1742.svg",
+  "animation_url": "https://amormesbahi.github.io/luxury-punks-anim/html/1742.html",
+  "external_url": "https://amormesbahi.github.io/luxury-punks-anim/html/1742.html",
+  "attributes": [
+    {
+      "trait_type": "Primary Background",
+      "value": "Indigo Glitch"
+    },
+    {
+      "trait_type": "Secondary Background",
+      "value": "Cyan Pulse"
+    },
+    {
+      "trait_type": "Skin Tone",
+      "value": "Rich Brown"
+    },
+    {
+      "trait_type": "Archetype Base",
+      "value": "Alien Female Profile"
+    },
+    {
+      "trait_type": "Gender",
+      "value": "female"
+    },
+    {
+      "trait_type": "Headwear",
+      "value": "Big Volume Afro"
+    },
+    {
+      "trait_type": "Eyewear",
+      "value": "Floating Star Monocle (Animated)"
+    },
+    {
+      "trait_type": "Facial Hair",
+      "value": "None"
+    },
+    {
+      "trait_type": "Lip Color",
+      "value": "Gold Plated Lips"
+    },
+    {
+      "trait_type": "Earring Set",
+      "value": "None"
+    },
+    {
+      "trait_type": "Neckwear",
+      "value": "Chrome Tech Choker"
+    },
+    {
+      "trait_type": "Mouth Accessory",
+      "value": "None"
+    },
+    {
+      "trait_type": "Primary Clothing",
+      "value": "Blossom Lily Pink"
+    },
+    {
+      "trait_type": "Secondary Clothing",
+      "value": "Cyber Corset"
+    },
+    {
+      "trait_type": "Primary Watch",
+      "value": "None"
+    },
+    {
+      "trait_type": "Secondary Watch",
+      "value": "Retro Digital Steel"
+    },
+    {
+      "trait_type": "Hand Interaction",
+      "value": "None"
+    },
+    {
+      "trait_type": "Mental Activity",
+      "value": "Rapid Eye Twitch"
+    },
+    {
+      "trait_type": "Tier",
+      "value": "Common"
+    }
+  ]
+}

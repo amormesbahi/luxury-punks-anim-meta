@@ -1,0 +1,85 @@
+{
+  "name": "Luxury Punks #727",
+  "description": "A high-end collection of luxury cybernetic punks with metallic assets.",
+  "image": "https://raw.githubusercontent.com/amormesbahi/luxury-punks-anim/main/images/727.svg",
+  "animation_url": "https://amormesbahi.github.io/luxury-punks-anim/html/727.html",
+  "external_url": "https://amormesbahi.github.io/luxury-punks-anim/html/727.html",
+  "attributes": [
+    {
+      "trait_type": "Primary Background",
+      "value": "Orange Matrix"
+    },
+    {
+      "trait_type": "Secondary Background",
+      "value": "Amber Particles"
+    },
+    {
+      "trait_type": "Skin Tone",
+      "value": "Natural Beige"
+    },
+    {
+      "trait_type": "Archetype Base",
+      "value": "Heavy Ape Profile"
+    },
+    {
+      "trait_type": "Gender",
+      "value": "male"
+    },
+    {
+      "trait_type": "Headwear",
+      "value": "Cyber Beanie"
+    },
+    {
+      "trait_type": "Eyewear",
+      "value": "Gold Butterfly Shades"
+    },
+    {
+      "trait_type": "Facial Hair",
+      "value": "Shadow Beard"
+    },
+    {
+      "trait_type": "Lip Color",
+      "value": "None"
+    },
+    {
+      "trait_type": "Earring Set",
+      "value": "None"
+    },
+    {
+      "trait_type": "Neckwear",
+      "value": "Holographic Obsidian Scarf"
+    },
+    {
+      "trait_type": "Mouth Accessory",
+      "value": "None"
+    },
+    {
+      "trait_type": "Primary Clothing",
+      "value": "Cyber Suit"
+    },
+    {
+      "trait_type": "Secondary Clothing",
+      "value": "Trench Coat"
+    },
+    {
+      "trait_type": "Primary Watch",
+      "value": "None"
+    },
+    {
+      "trait_type": "Secondary Watch",
+      "value": "Random Custom Watch"
+    },
+    {
+      "trait_type": "Hand Interaction",
+      "value": "None"
+    },
+    {
+      "trait_type": "Mental Activity",
+      "value": "Static Punk"
+    },
+    {
+      "trait_type": "Tier",
+      "value": "Rare"
+    }
+  ]
+}

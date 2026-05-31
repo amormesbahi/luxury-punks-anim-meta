@@ -1,0 +1,105 @@
+{
+  "name": "Luxury Punks #1487",
+  "description": "A high-end collection of luxury cybernetic punks with metallic assets.",
+  "image": "https://raw.githubusercontent.com/amormesbahi/luxury-punks-anim/main/images/1487.svg",
+  "animation_url": "https://amormesbahi.github.io/luxury-punks-anim/html/1487.html",
+  "external_url": "https://amormesbahi.github.io/luxury-punks-anim/html/1487.html",
+  "attributes": [
+    {
+      "trait_type": "Primary Background",
+      "value": "Slate Scanline"
+    },
+    {
+      "trait_type": "Secondary Background",
+      "value": "Magenta Particles"
+    },
+    {
+      "trait_type": "Skin Tone",
+      "value": "Warm Olive"
+    },
+    {
+      "trait_type": "Archetype Base",
+      "value": "Male Profile"
+    },
+    {
+      "trait_type": "Gender",
+      "value": "male"
+    },
+    {
+      "trait_type": "Headwear",
+      "value": "None"
+    },
+    {
+      "trait_type": "Eyewear",
+      "value": "None"
+    },
+    {
+      "trait_type": "Facial Hair",
+      "value": "Full Bushy Beard"
+    },
+    {
+      "trait_type": "Lip Color",
+      "value": "None"
+    },
+    {
+      "trait_type": "Earring Set",
+      "value": "Gold Hoop"
+    },
+    {
+      "trait_type": "Neckwear",
+      "value": "None"
+    },
+    {
+      "trait_type": "Mouth Accessory",
+      "value": "Cyber Heart Breather (Animated)"
+    },
+    {
+      "trait_type": "Primary Clothing",
+      "value": "Pinstripe Suit"
+    },
+    {
+      "trait_type": "Secondary Clothing",
+      "value": "Winter Coat"
+    },
+    {
+      "trait_type": "Primary Watch",
+      "value": "Random Custom Watch"
+    },
+    {
+      "trait_type": "Secondary Watch",
+      "value": "Cyber Holograph"
+    },
+    {
+      "trait_type": "Hand Interaction",
+      "value": "Peace Sign"
+    },
+    {
+      "trait_type": "Mental Activity",
+      "value": "Static Punk"
+    },
+    {
+      "trait_type": "Tier",
+      "value": "Common"
+    },
+    {
+      "trait_type": "Watch Case",
+      "value": "Cushion"
+    },
+    {
+      "trait_type": "Watch Bezel",
+      "value": "Smooth"
+    },
+    {
+      "trait_type": "Watch Dial",
+      "value": "Numerals"
+    },
+    {
+      "trait_type": "Watch Metal",
+      "value": "Stainless Steel"
+    },
+    {
+      "trait_type": "Watch Face",
+      "value": "Ice Blue"
+    }
+  ]
+}

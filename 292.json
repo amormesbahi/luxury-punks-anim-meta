@@ -1,0 +1,105 @@
+{
+  "name": "Luxury Punks #292",
+  "description": "A high-end collection of luxury cybernetic punks with metallic assets.",
+  "image": "https://raw.githubusercontent.com/amormesbahi/luxury-punks-anim/main/images/292.svg",
+  "animation_url": "https://amormesbahi.github.io/luxury-punks-anim/html/292.html",
+  "external_url": "https://amormesbahi.github.io/luxury-punks-anim/html/292.html",
+  "attributes": [
+    {
+      "trait_type": "Primary Background",
+      "value": "Sky Orbit"
+    },
+    {
+      "trait_type": "Secondary Background",
+      "value": "Sky Glitch"
+    },
+    {
+      "trait_type": "Skin Tone",
+      "value": "Glacier Blue"
+    },
+    {
+      "trait_type": "Archetype Base",
+      "value": "Heavy Ape Profile"
+    },
+    {
+      "trait_type": "Gender",
+      "value": "male"
+    },
+    {
+      "trait_type": "Headwear",
+      "value": "Digital Glitch Hair (Animated)"
+    },
+    {
+      "trait_type": "Eyewear",
+      "value": "Plasma Edge Visor (Animated)"
+    },
+    {
+      "trait_type": "Facial Hair",
+      "value": "Shadow Beard"
+    },
+    {
+      "trait_type": "Lip Color",
+      "value": "None"
+    },
+    {
+      "trait_type": "Earring Set",
+      "value": "Diamond Stud"
+    },
+    {
+      "trait_type": "Neckwear",
+      "value": "Neon Silver Choker"
+    },
+    {
+      "trait_type": "Mouth Accessory",
+      "value": "None"
+    },
+    {
+      "trait_type": "Primary Clothing",
+      "value": "Silk Robe"
+    },
+    {
+      "trait_type": "Secondary Clothing",
+      "value": "Neon Tank Top"
+    },
+    {
+      "trait_type": "Primary Watch",
+      "value": "Retro Digital Steel"
+    },
+    {
+      "trait_type": "Secondary Watch",
+      "value": "Royal Octagon"
+    },
+    {
+      "trait_type": "Hand Interaction",
+      "value": "Thumb Up"
+    },
+    {
+      "trait_type": "Mental Activity",
+      "value": "Suspicious Squint"
+    },
+    {
+      "trait_type": "Tier",
+      "value": "Common"
+    },
+    {
+      "trait_type": "Watch Case",
+      "value": "Square Tank"
+    },
+    {
+      "trait_type": "Watch Bezel",
+      "value": "Fluted"
+    },
+    {
+      "trait_type": "Watch Dial",
+      "value": "Carbon Fiber"
+    },
+    {
+      "trait_type": "Watch Metal",
+      "value": "Stainless Steel"
+    },
+    {
+      "trait_type": "Watch Face",
+      "value": "Snow White"
+    }
+  ]
+}

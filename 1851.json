@@ -1,0 +1,85 @@
+{
+  "name": "Luxury Punks #1851",
+  "description": "A high-end collection of luxury cybernetic punks with metallic assets.",
+  "image": "https://raw.githubusercontent.com/amormesbahi/luxury-punks-anim/main/images/1851.svg",
+  "animation_url": "https://amormesbahi.github.io/luxury-punks-anim/html/1851.html",
+  "external_url": "https://amormesbahi.github.io/luxury-punks-anim/html/1851.html",
+  "attributes": [
+    {
+      "trait_type": "Primary Background",
+      "value": "Magenta Glitch"
+    },
+    {
+      "trait_type": "Secondary Background",
+      "value": "Indigo Particles"
+    },
+    {
+      "trait_type": "Skin Tone",
+      "value": "Natural Beige"
+    },
+    {
+      "trait_type": "Archetype Base",
+      "value": "Male Profile"
+    },
+    {
+      "trait_type": "Gender",
+      "value": "male"
+    },
+    {
+      "trait_type": "Headwear",
+      "value": "Slicked Back Onyx"
+    },
+    {
+      "trait_type": "Eyewear",
+      "value": "Cyber Flame Wraps (Animated)"
+    },
+    {
+      "trait_type": "Facial Hair",
+      "value": "Full Bushy Beard"
+    },
+    {
+      "trait_type": "Lip Color",
+      "value": "None"
+    },
+    {
+      "trait_type": "Earring Set",
+      "value": "Ruby Tear"
+    },
+    {
+      "trait_type": "Neckwear",
+      "value": "None"
+    },
+    {
+      "trait_type": "Mouth Accessory",
+      "value": "None"
+    },
+    {
+      "trait_type": "Primary Clothing",
+      "value": "Brick Domino Matrix"
+    },
+    {
+      "trait_type": "Secondary Clothing",
+      "value": "Pinstripe Suit"
+    },
+    {
+      "trait_type": "Primary Watch",
+      "value": "None"
+    },
+    {
+      "trait_type": "Secondary Watch",
+      "value": "Luxury Gold Watch"
+    },
+    {
+      "trait_type": "Hand Interaction",
+      "value": "None"
+    },
+    {
+      "trait_type": "Mental Activity",
+      "value": "Pulsing Iris (Hypnotic)"
+    },
+    {
+      "trait_type": "Tier",
+      "value": "Common"
+    }
+  ]
+}

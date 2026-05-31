@@ -1,0 +1,105 @@
+{
+  "name": "Luxury Punks #1795",
+  "description": "A high-end collection of luxury cybernetic punks with metallic assets.",
+  "image": "https://raw.githubusercontent.com/amormesbahi/luxury-punks-anim/main/images/1795.svg",
+  "animation_url": "https://amormesbahi.github.io/luxury-punks-anim/html/1795.html",
+  "external_url": "https://amormesbahi.github.io/luxury-punks-anim/html/1795.html",
+  "attributes": [
+    {
+      "trait_type": "Primary Background",
+      "value": "Rose Scanline"
+    },
+    {
+      "trait_type": "Secondary Background",
+      "value": "Sky Grid"
+    },
+    {
+      "trait_type": "Skin Tone",
+      "value": "Deep Mocha"
+    },
+    {
+      "trait_type": "Archetype Base",
+      "value": "Sharp Angular Female"
+    },
+    {
+      "trait_type": "Gender",
+      "value": "female"
+    },
+    {
+      "trait_type": "Headwear",
+      "value": "Silver Cyber Bob"
+    },
+    {
+      "trait_type": "Eyewear",
+      "value": "Rose Gold Cat-Eye"
+    },
+    {
+      "trait_type": "Facial Hair",
+      "value": "None"
+    },
+    {
+      "trait_type": "Lip Color",
+      "value": "Dark Purple Lips"
+    },
+    {
+      "trait_type": "Earring Set",
+      "value": "Gold Hoop"
+    },
+    {
+      "trait_type": "Neckwear",
+      "value": "Gold Bitcoin Coin"
+    },
+    {
+      "trait_type": "Mouth Accessory",
+      "value": "Magenta Pulse Filter"
+    },
+    {
+      "trait_type": "Primary Clothing",
+      "value": "Leather Jacket"
+    },
+    {
+      "trait_type": "Secondary Clothing",
+      "value": "Flannel Shirt"
+    },
+    {
+      "trait_type": "Primary Watch",
+      "value": "Oyster Professional"
+    },
+    {
+      "trait_type": "Secondary Watch",
+      "value": "Random Custom Watch"
+    },
+    {
+      "trait_type": "Hand Interaction",
+      "value": "Hand Shake"
+    },
+    {
+      "trait_type": "Mental Activity",
+      "value": "Static Punk"
+    },
+    {
+      "trait_type": "Tier",
+      "value": "Common"
+    },
+    {
+      "trait_type": "Watch Case",
+      "value": "Procedural Unique"
+    },
+    {
+      "trait_type": "Watch Bezel",
+      "value": "Diver Base"
+    },
+    {
+      "trait_type": "Watch Dial",
+      "value": "Waffle (Tapisserie)"
+    },
+    {
+      "trait_type": "Watch Metal",
+      "value": "Rose Gold"
+    },
+    {
+      "trait_type": "Watch Face",
+      "value": "Ice Blue"
+    }
+  ]
+}

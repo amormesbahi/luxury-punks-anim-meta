@@ -1,0 +1,105 @@
+{
+  "name": "Luxury Punks #1433",
+  "description": "A high-end collection of luxury cybernetic punks with metallic assets.",
+  "image": "https://raw.githubusercontent.com/amormesbahi/luxury-punks-anim/main/images/1433.svg",
+  "animation_url": "https://amormesbahi.github.io/luxury-punks-anim/html/1433.html",
+  "external_url": "https://amormesbahi.github.io/luxury-punks-anim/html/1433.html",
+  "attributes": [
+    {
+      "trait_type": "Primary Background",
+      "value": "Amber Orbit"
+    },
+    {
+      "trait_type": "Secondary Background",
+      "value": "Cyan Matrix"
+    },
+    {
+      "trait_type": "Skin Tone",
+      "value": "Fair Light"
+    },
+    {
+      "trait_type": "Archetype Base",
+      "value": "Male Profile"
+    },
+    {
+      "trait_type": "Gender",
+      "value": "male"
+    },
+    {
+      "trait_type": "Headwear",
+      "value": "Cyber Beanie"
+    },
+    {
+      "trait_type": "Eyewear",
+      "value": "LEGENDARY: Color-Shift Infinity (Animated)"
+    },
+    {
+      "trait_type": "Facial Hair",
+      "value": "Clean Shaven"
+    },
+    {
+      "trait_type": "Lip Color",
+      "value": "None"
+    },
+    {
+      "trait_type": "Earring Set",
+      "value": "Ruby Tear"
+    },
+    {
+      "trait_type": "Neckwear",
+      "value": "Plasma Cyber Scarf"
+    },
+    {
+      "trait_type": "Mouth Accessory",
+      "value": "None"
+    },
+    {
+      "trait_type": "Primary Clothing",
+      "value": "None"
+    },
+    {
+      "trait_type": "Secondary Clothing",
+      "value": "Crimson Jacket"
+    },
+    {
+      "trait_type": "Primary Watch",
+      "value": "Oyster Professional"
+    },
+    {
+      "trait_type": "Secondary Watch",
+      "value": "Cyber Holograph"
+    },
+    {
+      "trait_type": "Hand Interaction",
+      "value": "Peace Sign"
+    },
+    {
+      "trait_type": "Mental Activity",
+      "value": "Static Punk"
+    },
+    {
+      "trait_type": "Tier",
+      "value": "Common"
+    },
+    {
+      "trait_type": "Watch Case",
+      "value": "Wave Edge"
+    },
+    {
+      "trait_type": "Watch Bezel",
+      "value": "Diver Base"
+    },
+    {
+      "trait_type": "Watch Dial",
+      "value": "Skeletal Engine"
+    },
+    {
+      "trait_type": "Watch Metal",
+      "value": "Vintage Bronze"
+    },
+    {
+      "trait_type": "Watch Face",
+      "value": "Champagne"
+    }
+  ]
+}

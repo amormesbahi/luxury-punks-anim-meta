@@ -1,0 +1,85 @@
+{
+  "name": "Legendary Punk #1749",
+  "description": "A high-end collection of luxury cybernetic punks with metallic assets.",
+  "image": "https://raw.githubusercontent.com/amormesbahi/luxury-punks-anim/main/images/1749.svg",
+  "animation_url": "https://amormesbahi.github.io/luxury-punks-anim/html/1749.html",
+  "external_url": "https://amormesbahi.github.io/luxury-punks-anim/html/1749.html",
+  "attributes": [
+    {
+      "trait_type": "Primary Background",
+      "value": "Wallet #100"
+    },
+    {
+      "trait_type": "Secondary Background",
+      "value": "Slate Matrix"
+    },
+    {
+      "trait_type": "Skin Tone",
+      "value": "Neon Skeleton"
+    },
+    {
+      "trait_type": "Archetype Base",
+      "value": "Male Profile"
+    },
+    {
+      "trait_type": "Gender",
+      "value": "male"
+    },
+    {
+      "trait_type": "Headwear",
+      "value": "Legendary Spiky Hair"
+    },
+    {
+      "trait_type": "Eyewear",
+      "value": "None"
+    },
+    {
+      "trait_type": "Facial Hair",
+      "value": "Full Bushy Beard"
+    },
+    {
+      "trait_type": "Lip Color",
+      "value": "None"
+    },
+    {
+      "trait_type": "Earring Set",
+      "value": "Diamond Stud"
+    },
+    {
+      "trait_type": "Neckwear",
+      "value": "Holographic Ruby Rope"
+    },
+    {
+      "trait_type": "Mouth Accessory",
+      "value": "Lime Glow Guard"
+    },
+    {
+      "trait_type": "Primary Clothing",
+      "value": "Spiked Leather Jacket"
+    },
+    {
+      "trait_type": "Secondary Clothing",
+      "value": "None"
+    },
+    {
+      "trait_type": "Primary Watch",
+      "value": "LEGENDARY: Vector Point"
+    },
+    {
+      "trait_type": "Secondary Watch",
+      "value": "Retro Digital Steel"
+    },
+    {
+      "trait_type": "Hand Interaction",
+      "value": "Hand Shake"
+    },
+    {
+      "trait_type": "Mental Activity",
+      "value": "Pulsing Iris (Hypnotic)"
+    },
+    {
+      "trait_type": "Tier",
+      "value": "Legendary"
+    }
+  ]
+}

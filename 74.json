@@ -1,0 +1,105 @@
+{
+  "name": "Luxury Punks #74",
+  "description": "A high-end collection of luxury cybernetic punks with metallic assets.",
+  "image": "https://raw.githubusercontent.com/amormesbahi/luxury-punks-anim/main/images/74.svg",
+  "animation_url": "https://amormesbahi.github.io/luxury-punks-anim/html/74.html",
+  "external_url": "https://amormesbahi.github.io/luxury-punks-anim/html/74.html",
+  "attributes": [
+    {
+      "trait_type": "Primary Background",
+      "value": "Amber Grid"
+    },
+    {
+      "trait_type": "Secondary Background",
+      "value": "Orange Orbit"
+    },
+    {
+      "trait_type": "Skin Tone",
+      "value": "Natural Beige"
+    },
+    {
+      "trait_type": "Archetype Base",
+      "value": "Male Profile"
+    },
+    {
+      "trait_type": "Gender",
+      "value": "male"
+    },
+    {
+      "trait_type": "Headwear",
+      "value": "Rainbow Live Spikes"
+    },
+    {
+      "trait_type": "Eyewear",
+      "value": "None"
+    },
+    {
+      "trait_type": "Facial Hair",
+      "value": "Clean Shaven"
+    },
+    {
+      "trait_type": "Lip Color",
+      "value": "None"
+    },
+    {
+      "trait_type": "Earring Set",
+      "value": "Diamond Stud"
+    },
+    {
+      "trait_type": "Neckwear",
+      "value": "Glitch Chrome Scarf"
+    },
+    {
+      "trait_type": "Mouth Accessory",
+      "value": "LEGENDARY: Plasma Overlord Shield (Animated)"
+    },
+    {
+      "trait_type": "Primary Clothing",
+      "value": "Glass Fiber Moonlight"
+    },
+    {
+      "trait_type": "Secondary Clothing",
+      "value": "Camo Hoodie"
+    },
+    {
+      "trait_type": "Primary Watch",
+      "value": "Luxury Gold Watch"
+    },
+    {
+      "trait_type": "Secondary Watch",
+      "value": "Royal Octagon"
+    },
+    {
+      "trait_type": "Hand Interaction",
+      "value": "Hand Shake"
+    },
+    {
+      "trait_type": "Mental Activity",
+      "value": "Static Punk"
+    },
+    {
+      "trait_type": "Tier",
+      "value": "Common"
+    },
+    {
+      "trait_type": "Watch Case",
+      "value": "Classic Round"
+    },
+    {
+      "trait_type": "Watch Bezel",
+      "value": "GMT Split"
+    },
+    {
+      "trait_type": "Watch Dial",
+      "value": "Honeycomb"
+    },
+    {
+      "trait_type": "Watch Metal",
+      "value": "Yellow Gold"
+    },
+    {
+      "trait_type": "Watch Face",
+      "value": "Midnight Blue"
+    }
+  ]
+}

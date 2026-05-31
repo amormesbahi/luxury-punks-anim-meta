@@ -1,0 +1,85 @@
+{
+  "name": "Luxury Punks #1978",
+  "description": "A high-end collection of luxury cybernetic punks with metallic assets.",
+  "image": "https://raw.githubusercontent.com/amormesbahi/luxury-punks-anim/main/images/1978.svg",
+  "animation_url": "https://amormesbahi.github.io/luxury-punks-anim/html/1978.html",
+  "external_url": "https://amormesbahi.github.io/luxury-punks-anim/html/1978.html",
+  "attributes": [
+    {
+      "trait_type": "Primary Background",
+      "value": "Lime Grid"
+    },
+    {
+      "trait_type": "Secondary Background",
+      "value": "Rose Particles"
+    },
+    {
+      "trait_type": "Skin Tone",
+      "value": "Deep Mocha"
+    },
+    {
+      "trait_type": "Archetype Base",
+      "value": "Male Profile"
+    },
+    {
+      "trait_type": "Gender",
+      "value": "male"
+    },
+    {
+      "trait_type": "Headwear",
+      "value": "Holographic Live Spikes"
+    },
+    {
+      "trait_type": "Eyewear",
+      "value": "Plasma Edge Visor (Animated)"
+    },
+    {
+      "trait_type": "Facial Hair",
+      "value": "Chinstrap"
+    },
+    {
+      "trait_type": "Lip Color",
+      "value": "None"
+    },
+    {
+      "trait_type": "Earring Set",
+      "value": "Emerald Stud"
+    },
+    {
+      "trait_type": "Neckwear",
+      "value": "Neon Chrome Chain"
+    },
+    {
+      "trait_type": "Mouth Accessory",
+      "value": "LEGENDARY: Singularity Core (Animated)"
+    },
+    {
+      "trait_type": "Primary Clothing",
+      "value": "Silk Shirt"
+    },
+    {
+      "trait_type": "Secondary Clothing",
+      "value": "Stealth Suit"
+    },
+    {
+      "trait_type": "Primary Watch",
+      "value": "None"
+    },
+    {
+      "trait_type": "Secondary Watch",
+      "value": "Luxury Gold Watch"
+    },
+    {
+      "trait_type": "Hand Interaction",
+      "value": "None"
+    },
+    {
+      "trait_type": "Mental Activity",
+      "value": "Scanning Cyber Laser"
+    },
+    {
+      "trait_type": "Tier",
+      "value": "Rare"
+    }
+  ]
+}

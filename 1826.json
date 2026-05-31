@@ -1,0 +1,105 @@
+{
+  "name": "Luxury Punks #1826",
+  "description": "A high-end collection of luxury cybernetic punks with metallic assets.",
+  "image": "https://raw.githubusercontent.com/amormesbahi/luxury-punks-anim/main/images/1826.svg",
+  "animation_url": "https://amormesbahi.github.io/luxury-punks-anim/html/1826.html",
+  "external_url": "https://amormesbahi.github.io/luxury-punks-anim/html/1826.html",
+  "attributes": [
+    {
+      "trait_type": "Primary Background",
+      "value": "Cyan Orbit"
+    },
+    {
+      "trait_type": "Secondary Background",
+      "value": "Slate Glitch"
+    },
+    {
+      "trait_type": "Skin Tone",
+      "value": "Warm Olive"
+    },
+    {
+      "trait_type": "Archetype Base",
+      "value": "Sharp Angular Female"
+    },
+    {
+      "trait_type": "Gender",
+      "value": "female"
+    },
+    {
+      "trait_type": "Headwear",
+      "value": "Silver Cyber Bob"
+    },
+    {
+      "trait_type": "Eyewear",
+      "value": "None"
+    },
+    {
+      "trait_type": "Facial Hair",
+      "value": "None"
+    },
+    {
+      "trait_type": "Lip Color",
+      "value": "None"
+    },
+    {
+      "trait_type": "Earring Set",
+      "value": "Neon Ring"
+    },
+    {
+      "trait_type": "Neckwear",
+      "value": "Copper Industrial Link"
+    },
+    {
+      "trait_type": "Mouth Accessory",
+      "value": "Crystal Orbit Mask (Animated)"
+    },
+    {
+      "trait_type": "Primary Clothing",
+      "value": "Diamond Dress"
+    },
+    {
+      "trait_type": "Secondary Clothing",
+      "value": "Lace Dress"
+    },
+    {
+      "trait_type": "Primary Watch",
+      "value": "Random Custom Watch"
+    },
+    {
+      "trait_type": "Secondary Watch",
+      "value": "Luxury Gold Watch"
+    },
+    {
+      "trait_type": "Hand Interaction",
+      "value": "Pointing Hand"
+    },
+    {
+      "trait_type": "Mental Activity",
+      "value": "Pulsing Iris (Hypnotic)"
+    },
+    {
+      "trait_type": "Tier",
+      "value": "Common"
+    },
+    {
+      "trait_type": "Watch Case",
+      "value": "Classic Round"
+    },
+    {
+      "trait_type": "Watch Bezel",
+      "value": "Diamond Encrusted"
+    },
+    {
+      "trait_type": "Watch Dial",
+      "value": "Waffle (Tapisserie)"
+    },
+    {
+      "trait_type": "Watch Metal",
+      "value": "Matte Black (PVD)"
+    },
+    {
+      "trait_type": "Watch Face",
+      "value": "Snow White"
+    }
+  ]
+}

@@ -1,0 +1,105 @@
+{
+  "name": "Luxury Punks #524",
+  "description": "A high-end collection of luxury cybernetic punks with metallic assets.",
+  "image": "https://raw.githubusercontent.com/amormesbahi/luxury-punks-anim/main/images/524.svg",
+  "animation_url": "https://amormesbahi.github.io/luxury-punks-anim/html/524.html",
+  "external_url": "https://amormesbahi.github.io/luxury-punks-anim/html/524.html",
+  "attributes": [
+    {
+      "trait_type": "Primary Background",
+      "value": "Sky Scanline"
+    },
+    {
+      "trait_type": "Secondary Background",
+      "value": "Magenta Glitch"
+    },
+    {
+      "trait_type": "Skin Tone",
+      "value": "Natural Beige"
+    },
+    {
+      "trait_type": "Archetype Base",
+      "value": "Sharp Angular Female"
+    },
+    {
+      "trait_type": "Gender",
+      "value": "female"
+    },
+    {
+      "trait_type": "Headwear",
+      "value": "Messy Cyber Bob"
+    },
+    {
+      "trait_type": "Eyewear",
+      "value": "None"
+    },
+    {
+      "trait_type": "Facial Hair",
+      "value": "None"
+    },
+    {
+      "trait_type": "Lip Color",
+      "value": "Neon Cyan Lips"
+    },
+    {
+      "trait_type": "Earring Set",
+      "value": "Gold Hoop"
+    },
+    {
+      "trait_type": "Neckwear",
+      "value": "Glitch Silver Disc"
+    },
+    {
+      "trait_type": "Mouth Accessory",
+      "value": "Titanium Mesh Cover"
+    },
+    {
+      "trait_type": "Primary Clothing",
+      "value": "Winter Coat"
+    },
+    {
+      "trait_type": "Secondary Clothing",
+      "value": "Diamond Dress"
+    },
+    {
+      "trait_type": "Primary Watch",
+      "value": "Random Custom Watch"
+    },
+    {
+      "trait_type": "Secondary Watch",
+      "value": "Oyster Professional"
+    },
+    {
+      "trait_type": "Hand Interaction",
+      "value": "Pointing Hand"
+    },
+    {
+      "trait_type": "Mental Activity",
+      "value": "Active Smoker & Blinking"
+    },
+    {
+      "trait_type": "Tier",
+      "value": "Common"
+    },
+    {
+      "trait_type": "Watch Case",
+      "value": "Sunburst Rays"
+    },
+    {
+      "trait_type": "Watch Bezel",
+      "value": "Greek Key (Geometric)"
+    },
+    {
+      "trait_type": "Watch Dial",
+      "value": "Skeletal Engine"
+    },
+    {
+      "trait_type": "Watch Metal",
+      "value": "Vintage Bronze"
+    },
+    {
+      "trait_type": "Watch Face",
+      "value": "Salmon"
+    }
+  ]
+}

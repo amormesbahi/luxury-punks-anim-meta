@@ -1,0 +1,85 @@
+{
+  "name": "Luxury Punks #1679",
+  "description": "A high-end collection of luxury cybernetic punks with metallic assets.",
+  "image": "https://raw.githubusercontent.com/amormesbahi/luxury-punks-anim/main/images/1679.svg",
+  "animation_url": "https://amormesbahi.github.io/luxury-punks-anim/html/1679.html",
+  "external_url": "https://amormesbahi.github.io/luxury-punks-anim/html/1679.html",
+  "attributes": [
+    {
+      "trait_type": "Primary Background",
+      "value": "Cyan Circuit"
+    },
+    {
+      "trait_type": "Secondary Background",
+      "value": "Indigo Circuit"
+    },
+    {
+      "trait_type": "Skin Tone",
+      "value": "LEGENDARY: Metallic Titanium"
+    },
+    {
+      "trait_type": "Archetype Base",
+      "value": "Alien Female Profile"
+    },
+    {
+      "trait_type": "Gender",
+      "value": "female"
+    },
+    {
+      "trait_type": "Headwear",
+      "value": "Crystal Leafs"
+    },
+    {
+      "trait_type": "Eyewear",
+      "value": "None"
+    },
+    {
+      "trait_type": "Facial Hair",
+      "value": "None"
+    },
+    {
+      "trait_type": "Lip Color",
+      "value": "None"
+    },
+    {
+      "trait_type": "Earring Set",
+      "value": "Gold Hoop"
+    },
+    {
+      "trait_type": "Neckwear",
+      "value": "Ancient Jade Disc"
+    },
+    {
+      "trait_type": "Mouth Accessory",
+      "value": "None"
+    },
+    {
+      "trait_type": "Primary Clothing",
+      "value": "None"
+    },
+    {
+      "trait_type": "Secondary Clothing",
+      "value": "Wavy Ships Arctic"
+    },
+    {
+      "trait_type": "Primary Watch",
+      "value": "None"
+    },
+    {
+      "trait_type": "Secondary Watch",
+      "value": "Retro Digital Steel"
+    },
+    {
+      "trait_type": "Hand Interaction",
+      "value": "None"
+    },
+    {
+      "trait_type": "Mental Activity",
+      "value": "Static Punk"
+    },
+    {
+      "trait_type": "Tier",
+      "value": "Common"
+    }
+  ]
+}

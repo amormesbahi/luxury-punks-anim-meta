@@ -1,0 +1,85 @@
+{
+  "name": "Luxury Punks #968",
+  "description": "A high-end collection of luxury cybernetic punks with metallic assets.",
+  "image": "https://raw.githubusercontent.com/amormesbahi/luxury-punks-anim/main/images/968.svg",
+  "animation_url": "https://amormesbahi.github.io/luxury-punks-anim/html/968.html",
+  "external_url": "https://amormesbahi.github.io/luxury-punks-anim/html/968.html",
+  "attributes": [
+    {
+      "trait_type": "Primary Background",
+      "value": "Sky Circuit"
+    },
+    {
+      "trait_type": "Secondary Background",
+      "value": "Orange Particles"
+    },
+    {
+      "trait_type": "Skin Tone",
+      "value": "Natural Beige"
+    },
+    {
+      "trait_type": "Archetype Base",
+      "value": "Alien Profile"
+    },
+    {
+      "trait_type": "Gender",
+      "value": "male"
+    },
+    {
+      "trait_type": "Headwear",
+      "value": "Blond Afro"
+    },
+    {
+      "trait_type": "Eyewear",
+      "value": "Diamond Encrusted Aviators"
+    },
+    {
+      "trait_type": "Facial Hair",
+      "value": "Shadow Beard"
+    },
+    {
+      "trait_type": "Lip Color",
+      "value": "None"
+    },
+    {
+      "trait_type": "Earring Set",
+      "value": "Ruby Tear"
+    },
+    {
+      "trait_type": "Neckwear",
+      "value": "Pulsing Sapphire Rope"
+    },
+    {
+      "trait_type": "Mouth Accessory",
+      "value": "None"
+    },
+    {
+      "trait_type": "Primary Clothing",
+      "value": "Neon Hoodie"
+    },
+    {
+      "trait_type": "Secondary Clothing",
+      "value": "Holographic Jacket"
+    },
+    {
+      "trait_type": "Primary Watch",
+      "value": "None"
+    },
+    {
+      "trait_type": "Secondary Watch",
+      "value": "Luxury Gold Watch"
+    },
+    {
+      "trait_type": "Hand Interaction",
+      "value": "None"
+    },
+    {
+      "trait_type": "Mental Activity",
+      "value": "Active Smoker & Blinking"
+    },
+    {
+      "trait_type": "Tier",
+      "value": "Common"
+    }
+  ]
+}

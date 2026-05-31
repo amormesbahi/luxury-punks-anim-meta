@@ -1,0 +1,85 @@
+{
+  "name": "Luxury Punks #306",
+  "description": "A high-end collection of luxury cybernetic punks with metallic assets.",
+  "image": "https://raw.githubusercontent.com/amormesbahi/luxury-punks-anim/main/images/306.svg",
+  "animation_url": "https://amormesbahi.github.io/luxury-punks-anim/html/306.html",
+  "external_url": "https://amormesbahi.github.io/luxury-punks-anim/html/306.html",
+  "attributes": [
+    {
+      "trait_type": "Primary Background",
+      "value": "Amber Glitch"
+    },
+    {
+      "trait_type": "Secondary Background",
+      "value": "Indigo Grid"
+    },
+    {
+      "trait_type": "Skin Tone",
+      "value": "Deep Mocha"
+    },
+    {
+      "trait_type": "Archetype Base",
+      "value": "Soft Female Profile"
+    },
+    {
+      "trait_type": "Gender",
+      "value": "female"
+    },
+    {
+      "trait_type": "Headwear",
+      "value": "Side Ponytail"
+    },
+    {
+      "trait_type": "Eyewear",
+      "value": "Holographic Butterfly (Animated)"
+    },
+    {
+      "trait_type": "Facial Hair",
+      "value": "None"
+    },
+    {
+      "trait_type": "Lip Color",
+      "value": "None"
+    },
+    {
+      "trait_type": "Earring Set",
+      "value": "None"
+    },
+    {
+      "trait_type": "Neckwear",
+      "value": "None"
+    },
+    {
+      "trait_type": "Mouth Accessory",
+      "value": "Platinum Punk Shield"
+    },
+    {
+      "trait_type": "Primary Clothing",
+      "value": "Bronze Kimono"
+    },
+    {
+      "trait_type": "Secondary Clothing",
+      "value": "Puffer Vest"
+    },
+    {
+      "trait_type": "Primary Watch",
+      "value": "None"
+    },
+    {
+      "trait_type": "Secondary Watch",
+      "value": "Retro Digital Steel"
+    },
+    {
+      "trait_type": "Hand Interaction",
+      "value": "None"
+    },
+    {
+      "trait_type": "Mental Activity",
+      "value": "Scanning Cyber Laser"
+    },
+    {
+      "trait_type": "Tier",
+      "value": "Rare"
+    }
+  ]
+}

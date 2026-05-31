@@ -1,0 +1,85 @@
+{
+  "name": "Luxury Punks #1290",
+  "description": "A high-end collection of luxury cybernetic punks with metallic assets.",
+  "image": "https://raw.githubusercontent.com/amormesbahi/luxury-punks-anim/main/images/1290.svg",
+  "animation_url": "https://amormesbahi.github.io/luxury-punks-anim/html/1290.html",
+  "external_url": "https://amormesbahi.github.io/luxury-punks-anim/html/1290.html",
+  "attributes": [
+    {
+      "trait_type": "Primary Background",
+      "value": "Slate Pulse"
+    },
+    {
+      "trait_type": "Secondary Background",
+      "value": "Magenta Wave"
+    },
+    {
+      "trait_type": "Skin Tone",
+      "value": "Pale Steel"
+    },
+    {
+      "trait_type": "Archetype Base",
+      "value": "Male Profile"
+    },
+    {
+      "trait_type": "Gender",
+      "value": "male"
+    },
+    {
+      "trait_type": "Headwear",
+      "value": "None"
+    },
+    {
+      "trait_type": "Eyewear",
+      "value": "Rainbow Prism Shades (Animated)"
+    },
+    {
+      "trait_type": "Facial Hair",
+      "value": "Chinstrap"
+    },
+    {
+      "trait_type": "Lip Color",
+      "value": "None"
+    },
+    {
+      "trait_type": "Earring Set",
+      "value": "Ruby Tear"
+    },
+    {
+      "trait_type": "Neckwear",
+      "value": "Animated Quantum Chain"
+    },
+    {
+      "trait_type": "Mouth Accessory",
+      "value": "None"
+    },
+    {
+      "trait_type": "Primary Clothing",
+      "value": "Camo Hoodie"
+    },
+    {
+      "trait_type": "Secondary Clothing",
+      "value": "Leather Muscle Ocean"
+    },
+    {
+      "trait_type": "Primary Watch",
+      "value": "None"
+    },
+    {
+      "trait_type": "Secondary Watch",
+      "value": "Cyber Holograph"
+    },
+    {
+      "trait_type": "Hand Interaction",
+      "value": "None"
+    },
+    {
+      "trait_type": "Mental Activity",
+      "value": "Suspicious Squint"
+    },
+    {
+      "trait_type": "Tier",
+      "value": "Common"
+    }
+  ]
+}

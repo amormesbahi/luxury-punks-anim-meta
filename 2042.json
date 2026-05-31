@@ -1,0 +1,85 @@
+{
+  "name": "Luxury Punks #2042",
+  "description": "A high-end collection of luxury cybernetic punks with metallic assets.",
+  "image": "https://raw.githubusercontent.com/amormesbahi/luxury-punks-anim/main/images/2042.svg",
+  "animation_url": "https://amormesbahi.github.io/luxury-punks-anim/html/2042.html",
+  "external_url": "https://amormesbahi.github.io/luxury-punks-anim/html/2042.html",
+  "attributes": [
+    {
+      "trait_type": "Primary Background",
+      "value": "Violet Matrix"
+    },
+    {
+      "trait_type": "Secondary Background",
+      "value": "Magenta Circuit"
+    },
+    {
+      "trait_type": "Skin Tone",
+      "value": "Rich Brown"
+    },
+    {
+      "trait_type": "Archetype Base",
+      "value": "Sharp Angular Female"
+    },
+    {
+      "trait_type": "Gender",
+      "value": "female"
+    },
+    {
+      "trait_type": "Headwear",
+      "value": "Quantum Buzzcut (Animated)"
+    },
+    {
+      "trait_type": "Eyewear",
+      "value": "Floating Star Monocle (Animated)"
+    },
+    {
+      "trait_type": "Facial Hair",
+      "value": "None"
+    },
+    {
+      "trait_type": "Lip Color",
+      "value": "Ruby Red Lips"
+    },
+    {
+      "trait_type": "Earring Set",
+      "value": "None"
+    },
+    {
+      "trait_type": "Neckwear",
+      "value": "Pearl Necklace"
+    },
+    {
+      "trait_type": "Mouth Accessory",
+      "value": "None"
+    },
+    {
+      "trait_type": "Primary Clothing",
+      "value": "Winter Coat"
+    },
+    {
+      "trait_type": "Secondary Clothing",
+      "value": "Velvet Top"
+    },
+    {
+      "trait_type": "Primary Watch",
+      "value": "None"
+    },
+    {
+      "trait_type": "Secondary Watch",
+      "value": "Luxury Gold Watch"
+    },
+    {
+      "trait_type": "Hand Interaction",
+      "value": "None"
+    },
+    {
+      "trait_type": "Mental Activity",
+      "value": "Pulsing Iris (Hypnotic)"
+    },
+    {
+      "trait_type": "Tier",
+      "value": "Rare"
+    }
+  ]
+}

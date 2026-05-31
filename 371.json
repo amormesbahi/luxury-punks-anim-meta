@@ -1,0 +1,105 @@
+{
+  "name": "Luxury Punks #371",
+  "description": "A high-end collection of luxury cybernetic punks with metallic assets.",
+  "image": "https://raw.githubusercontent.com/amormesbahi/luxury-punks-anim/main/images/371.svg",
+  "animation_url": "https://amormesbahi.github.io/luxury-punks-anim/html/371.html",
+  "external_url": "https://amormesbahi.github.io/luxury-punks-anim/html/371.html",
+  "attributes": [
+    {
+      "trait_type": "Primary Background",
+      "value": "Cyan Grid"
+    },
+    {
+      "trait_type": "Secondary Background",
+      "value": "Indigo Matrix"
+    },
+    {
+      "trait_type": "Skin Tone",
+      "value": "Fair Light"
+    },
+    {
+      "trait_type": "Archetype Base",
+      "value": "Alien Profile"
+    },
+    {
+      "trait_type": "Gender",
+      "value": "male"
+    },
+    {
+      "trait_type": "Headwear",
+      "value": "Neon Live Spikes"
+    },
+    {
+      "trait_type": "Eyewear",
+      "value": "None"
+    },
+    {
+      "trait_type": "Facial Hair",
+      "value": "Full Bushy Beard"
+    },
+    {
+      "trait_type": "Lip Color",
+      "value": "None"
+    },
+    {
+      "trait_type": "Earring Set",
+      "value": "Gold Hoop"
+    },
+    {
+      "trait_type": "Neckwear",
+      "value": "Shemagh Wrap"
+    },
+    {
+      "trait_type": "Mouth Accessory",
+      "value": "None"
+    },
+    {
+      "trait_type": "Primary Clothing",
+      "value": "Neon Trench Coat"
+    },
+    {
+      "trait_type": "Secondary Clothing",
+      "value": "None"
+    },
+    {
+      "trait_type": "Primary Watch",
+      "value": "Royal Octagon"
+    },
+    {
+      "trait_type": "Secondary Watch",
+      "value": "Random Custom Watch"
+    },
+    {
+      "trait_type": "Hand Interaction",
+      "value": "Thumb Up"
+    },
+    {
+      "trait_type": "Mental Activity",
+      "value": "Pulsing Iris (Hypnotic)"
+    },
+    {
+      "trait_type": "Tier",
+      "value": "Common"
+    },
+    {
+      "trait_type": "Watch Case",
+      "value": "Octagon Royal"
+    },
+    {
+      "trait_type": "Watch Bezel",
+      "value": "Fluted"
+    },
+    {
+      "trait_type": "Watch Dial",
+      "value": "Sunburst"
+    },
+    {
+      "trait_type": "Watch Metal",
+      "value": "Matte Black (PVD)"
+    },
+    {
+      "trait_type": "Watch Face",
+      "value": "Salmon"
+    }
+  ]
+}

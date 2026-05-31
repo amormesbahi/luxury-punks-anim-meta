@@ -1,0 +1,85 @@
+{
+  "name": "Luxury Punks #1157",
+  "description": "A high-end collection of luxury cybernetic punks with metallic assets.",
+  "image": "https://raw.githubusercontent.com/amormesbahi/luxury-punks-anim/main/images/1157.svg",
+  "animation_url": "https://amormesbahi.github.io/luxury-punks-anim/html/1157.html",
+  "external_url": "https://amormesbahi.github.io/luxury-punks-anim/html/1157.html",
+  "attributes": [
+    {
+      "trait_type": "Primary Background",
+      "value": "Cyan Scanline"
+    },
+    {
+      "trait_type": "Secondary Background",
+      "value": "Lime Grid"
+    },
+    {
+      "trait_type": "Skin Tone",
+      "value": "Bronze Human"
+    },
+    {
+      "trait_type": "Archetype Base",
+      "value": "Alien Female Profile"
+    },
+    {
+      "trait_type": "Gender",
+      "value": "female"
+    },
+    {
+      "trait_type": "Headwear",
+      "value": "Neon Fade (Animated)"
+    },
+    {
+      "trait_type": "Eyewear",
+      "value": "Plasma Edge Visor (Animated)"
+    },
+    {
+      "trait_type": "Facial Hair",
+      "value": "None"
+    },
+    {
+      "trait_type": "Lip Color",
+      "value": "None"
+    },
+    {
+      "trait_type": "Earring Set",
+      "value": "None"
+    },
+    {
+      "trait_type": "Neckwear",
+      "value": "Silver Dogtags"
+    },
+    {
+      "trait_type": "Mouth Accessory",
+      "value": "Sapphire Glass Shell"
+    },
+    {
+      "trait_type": "Primary Clothing",
+      "value": "Bio-Suit"
+    },
+    {
+      "trait_type": "Secondary Clothing",
+      "value": "Cyber Robe"
+    },
+    {
+      "trait_type": "Primary Watch",
+      "value": "None"
+    },
+    {
+      "trait_type": "Secondary Watch",
+      "value": "Retro Digital Steel"
+    },
+    {
+      "trait_type": "Hand Interaction",
+      "value": "None"
+    },
+    {
+      "trait_type": "Mental Activity",
+      "value": "Suspicious Squint"
+    },
+    {
+      "trait_type": "Tier",
+      "value": "Common"
+    }
+  ]
+}

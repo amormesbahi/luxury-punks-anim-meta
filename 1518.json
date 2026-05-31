@@ -1,0 +1,85 @@
+{
+  "name": "Luxury Punks #1518",
+  "description": "A high-end collection of luxury cybernetic punks with metallic assets.",
+  "image": "https://raw.githubusercontent.com/amormesbahi/luxury-punks-anim/main/images/1518.svg",
+  "animation_url": "https://amormesbahi.github.io/luxury-punks-anim/html/1518.html",
+  "external_url": "https://amormesbahi.github.io/luxury-punks-anim/html/1518.html",
+  "attributes": [
+    {
+      "trait_type": "Primary Background",
+      "value": "Orange Matrix"
+    },
+    {
+      "trait_type": "Secondary Background",
+      "value": "Amber Glitch"
+    },
+    {
+      "trait_type": "Skin Tone",
+      "value": "LEGENDARY: Cosmic Void"
+    },
+    {
+      "trait_type": "Archetype Base",
+      "value": "Sharp Angular Female"
+    },
+    {
+      "trait_type": "Gender",
+      "value": "female"
+    },
+    {
+      "trait_type": "Headwear",
+      "value": "Quantum Blooming Flowers"
+    },
+    {
+      "trait_type": "Eyewear",
+      "value": "None"
+    },
+    {
+      "trait_type": "Facial Hair",
+      "value": "None"
+    },
+    {
+      "trait_type": "Lip Color",
+      "value": "Ruby Red Lips"
+    },
+    {
+      "trait_type": "Earring Set",
+      "value": "None"
+    },
+    {
+      "trait_type": "Neckwear",
+      "value": "Plasma Carbon Chain"
+    },
+    {
+      "trait_type": "Mouth Accessory",
+      "value": "None"
+    },
+    {
+      "trait_type": "Primary Clothing",
+      "value": "Camo Jacket"
+    },
+    {
+      "trait_type": "Secondary Clothing",
+      "value": "Holographic Crop Top"
+    },
+    {
+      "trait_type": "Primary Watch",
+      "value": "None"
+    },
+    {
+      "trait_type": "Secondary Watch",
+      "value": "Retro Digital Steel"
+    },
+    {
+      "trait_type": "Hand Interaction",
+      "value": "None"
+    },
+    {
+      "trait_type": "Mental Activity",
+      "value": "Scanning Cyber Laser"
+    },
+    {
+      "trait_type": "Tier",
+      "value": "Rare"
+    }
+  ]
+}

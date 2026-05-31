@@ -1,0 +1,85 @@
+{
+  "name": "Legendary Punk #46",
+  "description": "A high-end collection of luxury cybernetic punks with metallic assets.",
+  "image": "https://raw.githubusercontent.com/amormesbahi/luxury-punks-anim/main/images/46.svg",
+  "animation_url": "https://amormesbahi.github.io/luxury-punks-anim/html/46.html",
+  "external_url": "https://amormesbahi.github.io/luxury-punks-anim/html/46.html",
+  "attributes": [
+    {
+      "trait_type": "Primary Background",
+      "value": "Rust & Iron #47"
+    },
+    {
+      "trait_type": "Secondary Background",
+      "value": "Magenta Pulse"
+    },
+    {
+      "trait_type": "Skin Tone",
+      "value": "Neon Skeleton"
+    },
+    {
+      "trait_type": "Archetype Base",
+      "value": "Soft Female Profile"
+    },
+    {
+      "trait_type": "Gender",
+      "value": "female"
+    },
+    {
+      "trait_type": "Headwear",
+      "value": "Digital Horns"
+    },
+    {
+      "trait_type": "Eyewear",
+      "value": "None"
+    },
+    {
+      "trait_type": "Facial Hair",
+      "value": "None"
+    },
+    {
+      "trait_type": "Lip Color",
+      "value": "Ruby Red Lips"
+    },
+    {
+      "trait_type": "Earring Set",
+      "value": "Ruby Tear"
+    },
+    {
+      "trait_type": "Neckwear",
+      "value": "Holographic Cyber Blade"
+    },
+    {
+      "trait_type": "Mouth Accessory",
+      "value": "Iridescent Crystal Veil"
+    },
+    {
+      "trait_type": "Primary Clothing",
+      "value": "Cybernetic Suit"
+    },
+    {
+      "trait_type": "Secondary Clothing",
+      "value": "Tactical Vest"
+    },
+    {
+      "trait_type": "Primary Watch",
+      "value": "LEGENDARY: Pixel Perfect"
+    },
+    {
+      "trait_type": "Secondary Watch",
+      "value": "Royal Octagon"
+    },
+    {
+      "trait_type": "Hand Interaction",
+      "value": "Thumb Up"
+    },
+    {
+      "trait_type": "Mental Activity",
+      "value": "Active Smoker & Blinking"
+    },
+    {
+      "trait_type": "Tier",
+      "value": "Legendary"
+    }
+  ]
+}

@@ -1,0 +1,105 @@
+{
+  "name": "Luxury Punks #76",
+  "description": "A high-end collection of luxury cybernetic punks with metallic assets.",
+  "image": "https://raw.githubusercontent.com/amormesbahi/luxury-punks-anim/main/images/76.svg",
+  "animation_url": "https://amormesbahi.github.io/luxury-punks-anim/html/76.html",
+  "external_url": "https://amormesbahi.github.io/luxury-punks-anim/html/76.html",
+  "attributes": [
+    {
+      "trait_type": "Primary Background",
+      "value": "Orange Grid"
+    },
+    {
+      "trait_type": "Secondary Background",
+      "value": "Sky Orbit"
+    },
+    {
+      "trait_type": "Skin Tone",
+      "value": "Zombie PVD"
+    },
+    {
+      "trait_type": "Archetype Base",
+      "value": "Sharp Angular Female"
+    },
+    {
+      "trait_type": "Gender",
+      "value": "female"
+    },
+    {
+      "trait_type": "Headwear",
+      "value": "Toxic Leafs"
+    },
+    {
+      "trait_type": "Eyewear",
+      "value": "Floating Star Monocle (Animated)"
+    },
+    {
+      "trait_type": "Facial Hair",
+      "value": "None"
+    },
+    {
+      "trait_type": "Lip Color",
+      "value": "None"
+    },
+    {
+      "trait_type": "Earring Set",
+      "value": "Neon Ring"
+    },
+    {
+      "trait_type": "Neckwear",
+      "value": "Gold Thick Chain"
+    },
+    {
+      "trait_type": "Mouth Accessory",
+      "value": "None"
+    },
+    {
+      "trait_type": "Primary Clothing",
+      "value": "Flannel Shirt"
+    },
+    {
+      "trait_type": "Secondary Clothing",
+      "value": "Raincoat"
+    },
+    {
+      "trait_type": "Primary Watch",
+      "value": "Oyster Professional"
+    },
+    {
+      "trait_type": "Secondary Watch",
+      "value": "Luxury Gold Watch"
+    },
+    {
+      "trait_type": "Hand Interaction",
+      "value": "Thumb Up"
+    },
+    {
+      "trait_type": "Mental Activity",
+      "value": "Suspicious Squint"
+    },
+    {
+      "trait_type": "Tier",
+      "value": "Rare"
+    },
+    {
+      "trait_type": "Watch Case",
+      "value": "Oval Elegant"
+    },
+    {
+      "trait_type": "Watch Bezel",
+      "value": "Diver Base"
+    },
+    {
+      "trait_type": "Watch Dial",
+      "value": "Carbon Fiber"
+    },
+    {
+      "trait_type": "Watch Metal",
+      "value": "Yellow Gold"
+    },
+    {
+      "trait_type": "Watch Face",
+      "value": "Snow White"
+    }
+  ]
+}

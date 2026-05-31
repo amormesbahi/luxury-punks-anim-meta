@@ -1,0 +1,85 @@
+{
+  "name": "Luxury Punks #2041",
+  "description": "A high-end collection of luxury cybernetic punks with metallic assets.",
+  "image": "https://raw.githubusercontent.com/amormesbahi/luxury-punks-anim/main/images/2041.svg",
+  "animation_url": "https://amormesbahi.github.io/luxury-punks-anim/html/2041.html",
+  "external_url": "https://amormesbahi.github.io/luxury-punks-anim/html/2041.html",
+  "attributes": [
+    {
+      "trait_type": "Primary Background",
+      "value": "Sky Matrix"
+    },
+    {
+      "trait_type": "Secondary Background",
+      "value": "Rose Circuit"
+    },
+    {
+      "trait_type": "Skin Tone",
+      "value": "LEGENDARY: Liquid Gold"
+    },
+    {
+      "trait_type": "Archetype Base",
+      "value": "Male Profile"
+    },
+    {
+      "trait_type": "Gender",
+      "value": "male"
+    },
+    {
+      "trait_type": "Headwear",
+      "value": "Top Knot Samurai"
+    },
+    {
+      "trait_type": "Eyewear",
+      "value": "None"
+    },
+    {
+      "trait_type": "Facial Hair",
+      "value": "Full Bushy Beard"
+    },
+    {
+      "trait_type": "Lip Color",
+      "value": "None"
+    },
+    {
+      "trait_type": "Earring Set",
+      "value": "Diamond Stud"
+    },
+    {
+      "trait_type": "Neckwear",
+      "value": "Silk Necktie"
+    },
+    {
+      "trait_type": "Mouth Accessory",
+      "value": "None"
+    },
+    {
+      "trait_type": "Primary Clothing",
+      "value": "Glass Fiber Emerald"
+    },
+    {
+      "trait_type": "Secondary Clothing",
+      "value": "Leather Jacket"
+    },
+    {
+      "trait_type": "Primary Watch",
+      "value": "None"
+    },
+    {
+      "trait_type": "Secondary Watch",
+      "value": "Cyber Holograph"
+    },
+    {
+      "trait_type": "Hand Interaction",
+      "value": "None"
+    },
+    {
+      "trait_type": "Mental Activity",
+      "value": "Suspicious Squint"
+    },
+    {
+      "trait_type": "Tier",
+      "value": "Rare"
+    }
+  ]
+}

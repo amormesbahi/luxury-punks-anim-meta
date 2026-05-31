@@ -1,0 +1,85 @@
+{
+  "name": "Luxury Punks #947",
+  "description": "A high-end collection of luxury cybernetic punks with metallic assets.",
+  "image": "https://raw.githubusercontent.com/amormesbahi/luxury-punks-anim/main/images/947.svg",
+  "animation_url": "https://amormesbahi.github.io/luxury-punks-anim/html/947.html",
+  "external_url": "https://amormesbahi.github.io/luxury-punks-anim/html/947.html",
+  "attributes": [
+    {
+      "trait_type": "Primary Background",
+      "value": "Indigo Glitch"
+    },
+    {
+      "trait_type": "Secondary Background",
+      "value": "Amber Static"
+    },
+    {
+      "trait_type": "Skin Tone",
+      "value": "LEGENDARY: Neon Plasma"
+    },
+    {
+      "trait_type": "Archetype Base",
+      "value": "Sharp Angular Female"
+    },
+    {
+      "trait_type": "Gender",
+      "value": "female"
+    },
+    {
+      "trait_type": "Headwear",
+      "value": "Ethereal Blooming Flowers"
+    },
+    {
+      "trait_type": "Eyewear",
+      "value": "None"
+    },
+    {
+      "trait_type": "Facial Hair",
+      "value": "None"
+    },
+    {
+      "trait_type": "Lip Color",
+      "value": "Ruby Red Lips"
+    },
+    {
+      "trait_type": "Earring Set",
+      "value": "Gold Hoop"
+    },
+    {
+      "trait_type": "Neckwear",
+      "value": "Bio-Luminescent Cord"
+    },
+    {
+      "trait_type": "Mouth Accessory",
+      "value": "None"
+    },
+    {
+      "trait_type": "Primary Clothing",
+      "value": "Mecha Armor"
+    },
+    {
+      "trait_type": "Secondary Clothing",
+      "value": "Blossom Lily Obsidian"
+    },
+    {
+      "trait_type": "Primary Watch",
+      "value": "None"
+    },
+    {
+      "trait_type": "Secondary Watch",
+      "value": "Luxury Gold Watch"
+    },
+    {
+      "trait_type": "Hand Interaction",
+      "value": "None"
+    },
+    {
+      "trait_type": "Mental Activity",
+      "value": "Static Punk"
+    },
+    {
+      "trait_type": "Tier",
+      "value": "Common"
+    }
+  ]
+}

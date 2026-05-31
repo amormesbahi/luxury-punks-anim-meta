@@ -1,0 +1,105 @@
+{
+  "name": "Luxury Punks #1063",
+  "description": "A high-end collection of luxury cybernetic punks with metallic assets.",
+  "image": "https://raw.githubusercontent.com/amormesbahi/luxury-punks-anim/main/images/1063.svg",
+  "animation_url": "https://amormesbahi.github.io/luxury-punks-anim/html/1063.html",
+  "external_url": "https://amormesbahi.github.io/luxury-punks-anim/html/1063.html",
+  "attributes": [
+    {
+      "trait_type": "Primary Background",
+      "value": "Sky Pulse"
+    },
+    {
+      "trait_type": "Secondary Background",
+      "value": "Orange Orbit"
+    },
+    {
+      "trait_type": "Skin Tone",
+      "value": "Rich Brown"
+    },
+    {
+      "trait_type": "Archetype Base",
+      "value": "Male Profile"
+    },
+    {
+      "trait_type": "Gender",
+      "value": "male"
+    },
+    {
+      "trait_type": "Headwear",
+      "value": "Holographic Blooming Flowers"
+    },
+    {
+      "trait_type": "Eyewear",
+      "value": "None"
+    },
+    {
+      "trait_type": "Facial Hair",
+      "value": "Full Bushy Beard"
+    },
+    {
+      "trait_type": "Lip Color",
+      "value": "None"
+    },
+    {
+      "trait_type": "Earring Set",
+      "value": "Onyx Spike"
+    },
+    {
+      "trait_type": "Neckwear",
+      "value": "Plasma Chrome Blade"
+    },
+    {
+      "trait_type": "Mouth Accessory",
+      "value": "Chrome Spike Mask"
+    },
+    {
+      "trait_type": "Primary Clothing",
+      "value": "Neon Windbreaker"
+    },
+    {
+      "trait_type": "Secondary Clothing",
+      "value": "Desert Poncho"
+    },
+    {
+      "trait_type": "Primary Watch",
+      "value": "Royal Octagon"
+    },
+    {
+      "trait_type": "Secondary Watch",
+      "value": "Oyster Professional"
+    },
+    {
+      "trait_type": "Hand Interaction",
+      "value": "Thumb Up"
+    },
+    {
+      "trait_type": "Mental Activity",
+      "value": "Scanning Cyber Laser"
+    },
+    {
+      "trait_type": "Tier",
+      "value": "Rare"
+    },
+    {
+      "trait_type": "Watch Case",
+      "value": "Octagon Royal"
+    },
+    {
+      "trait_type": "Watch Bezel",
+      "value": "Fluted"
+    },
+    {
+      "trait_type": "Watch Dial",
+      "value": "Honeycomb"
+    },
+    {
+      "trait_type": "Watch Metal",
+      "value": "Stainless Steel"
+    },
+    {
+      "trait_type": "Watch Face",
+      "value": "Midnight Blue"
+    }
+  ]
+}

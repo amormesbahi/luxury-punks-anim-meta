@@ -1,0 +1,85 @@
+{
+  "name": "Legendary Punk #1655",
+  "description": "A high-end collection of luxury cybernetic punks with metallic assets.",
+  "image": "https://raw.githubusercontent.com/amormesbahi/luxury-punks-anim/main/images/1655.svg",
+  "animation_url": "https://amormesbahi.github.io/luxury-punks-anim/html/1655.html",
+  "external_url": "https://amormesbahi.github.io/luxury-punks-anim/html/1655.html",
+  "attributes": [
+    {
+      "trait_type": "Primary Background",
+      "value": "Crimson Eclipse #6"
+    },
+    {
+      "trait_type": "Secondary Background",
+      "value": "Amber Pulse"
+    },
+    {
+      "trait_type": "Skin Tone",
+      "value": "Neon Skeleton"
+    },
+    {
+      "trait_type": "Archetype Base",
+      "value": "Alien Profile"
+    },
+    {
+      "trait_type": "Gender",
+      "value": "male"
+    },
+    {
+      "trait_type": "Headwear",
+      "value": "LEGENDARY: Live Bio-Spikes"
+    },
+    {
+      "trait_type": "Eyewear",
+      "value": "None"
+    },
+    {
+      "trait_type": "Facial Hair",
+      "value": "Full Bushy Beard"
+    },
+    {
+      "trait_type": "Lip Color",
+      "value": "None"
+    },
+    {
+      "trait_type": "Earring Set",
+      "value": "Ruby Tear"
+    },
+    {
+      "trait_type": "Neckwear",
+      "value": "Silver Ball Chain"
+    },
+    {
+      "trait_type": "Mouth Accessory",
+      "value": "Glitch Diamond Shield (Animated)"
+    },
+    {
+      "trait_type": "Primary Clothing",
+      "value": "Velvet Suit"
+    },
+    {
+      "trait_type": "Secondary Clothing",
+      "value": "White Tuxedo"
+    },
+    {
+      "trait_type": "Primary Watch",
+      "value": "LEGENDARY: Obsidian Sun"
+    },
+    {
+      "trait_type": "Secondary Watch",
+      "value": "Luxury Gold Watch"
+    },
+    {
+      "trait_type": "Hand Interaction",
+      "value": "Thumb Up"
+    },
+    {
+      "trait_type": "Mental Activity",
+      "value": "Rapid Eye Twitch"
+    },
+    {
+      "trait_type": "Tier",
+      "value": "Legendary"
+    }
+  ]
+}

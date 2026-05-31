@@ -1,0 +1,105 @@
+{
+  "name": "Luxury Punks #2214",
+  "description": "A high-end collection of luxury cybernetic punks with metallic assets.",
+  "image": "https://raw.githubusercontent.com/amormesbahi/luxury-punks-anim/main/images/2214.svg",
+  "animation_url": "https://amormesbahi.github.io/luxury-punks-anim/html/2214.html",
+  "external_url": "https://amormesbahi.github.io/luxury-punks-anim/html/2214.html",
+  "attributes": [
+    {
+      "trait_type": "Primary Background",
+      "value": "Lime Particles"
+    },
+    {
+      "trait_type": "Secondary Background",
+      "value": "Amber Circuit"
+    },
+    {
+      "trait_type": "Skin Tone",
+      "value": "Obsidian"
+    },
+    {
+      "trait_type": "Archetype Base",
+      "value": "Heavy Ape Profile"
+    },
+    {
+      "trait_type": "Gender",
+      "value": "male"
+    },
+    {
+      "trait_type": "Headwear",
+      "value": "Gold Snapback"
+    },
+    {
+      "trait_type": "Eyewear",
+      "value": "None"
+    },
+    {
+      "trait_type": "Facial Hair",
+      "value": "Shadow Beard"
+    },
+    {
+      "trait_type": "Lip Color",
+      "value": "None"
+    },
+    {
+      "trait_type": "Earring Set",
+      "value": "Onyx Spike"
+    },
+    {
+      "trait_type": "Neckwear",
+      "value": "None"
+    },
+    {
+      "trait_type": "Mouth Accessory",
+      "value": "Amber Rayon Shield"
+    },
+    {
+      "trait_type": "Primary Clothing",
+      "value": "Leather Jacket"
+    },
+    {
+      "trait_type": "Secondary Clothing",
+      "value": "Leather Muscle Chrome"
+    },
+    {
+      "trait_type": "Primary Watch",
+      "value": "Luxury Gold Watch"
+    },
+    {
+      "trait_type": "Secondary Watch",
+      "value": "Royal Octagon"
+    },
+    {
+      "trait_type": "Hand Interaction",
+      "value": "Thumb Up"
+    },
+    {
+      "trait_type": "Mental Activity",
+      "value": "Rapid Eye Twitch"
+    },
+    {
+      "trait_type": "Tier",
+      "value": "Common"
+    },
+    {
+      "trait_type": "Watch Case",
+      "value": "Classic Round"
+    },
+    {
+      "trait_type": "Watch Bezel",
+      "value": "Smooth"
+    },
+    {
+      "trait_type": "Watch Dial",
+      "value": "Numerals"
+    },
+    {
+      "trait_type": "Watch Metal",
+      "value": "Yellow Gold"
+    },
+    {
+      "trait_type": "Watch Face",
+      "value": "Midnight Blue"
+    }
+  ]
+}

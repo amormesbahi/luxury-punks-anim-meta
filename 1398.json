@@ -1,0 +1,85 @@
+{
+  "name": "Luxury Punks #1398",
+  "description": "A high-end collection of luxury cybernetic punks with metallic assets.",
+  "image": "https://raw.githubusercontent.com/amormesbahi/luxury-punks-anim/main/images/1398.svg",
+  "animation_url": "https://amormesbahi.github.io/luxury-punks-anim/html/1398.html",
+  "external_url": "https://amormesbahi.github.io/luxury-punks-anim/html/1398.html",
+  "attributes": [
+    {
+      "trait_type": "Primary Background",
+      "value": "Cyan Pulse"
+    },
+    {
+      "trait_type": "Secondary Background",
+      "value": "Lime Wave"
+    },
+    {
+      "trait_type": "Skin Tone",
+      "value": "Ape Gold"
+    },
+    {
+      "trait_type": "Archetype Base",
+      "value": "Alien Female Profile"
+    },
+    {
+      "trait_type": "Gender",
+      "value": "female"
+    },
+    {
+      "trait_type": "Headwear",
+      "value": "Quantum Buzzcut (Animated)"
+    },
+    {
+      "trait_type": "Eyewear",
+      "value": "None"
+    },
+    {
+      "trait_type": "Facial Hair",
+      "value": "None"
+    },
+    {
+      "trait_type": "Lip Color",
+      "value": "Dark Purple Lips"
+    },
+    {
+      "trait_type": "Earring Set",
+      "value": "Neon Ring"
+    },
+    {
+      "trait_type": "Neckwear",
+      "value": "Silver Dogtags"
+    },
+    {
+      "trait_type": "Mouth Accessory",
+      "value": "None"
+    },
+    {
+      "trait_type": "Primary Clothing",
+      "value": "Lace Dress"
+    },
+    {
+      "trait_type": "Secondary Clothing",
+      "value": "Nerdy Leather White"
+    },
+    {
+      "trait_type": "Primary Watch",
+      "value": "None"
+    },
+    {
+      "trait_type": "Secondary Watch",
+      "value": "Royal Octagon"
+    },
+    {
+      "trait_type": "Hand Interaction",
+      "value": "None"
+    },
+    {
+      "trait_type": "Mental Activity",
+      "value": "Scanning Cyber Laser"
+    },
+    {
+      "trait_type": "Tier",
+      "value": "Rare"
+    }
+  ]
+}

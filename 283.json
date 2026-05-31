@@ -1,0 +1,85 @@
+{
+  "name": "Luxury Punks #283",
+  "description": "A high-end collection of luxury cybernetic punks with metallic assets.",
+  "image": "https://raw.githubusercontent.com/amormesbahi/luxury-punks-anim/main/images/283.svg",
+  "animation_url": "https://amormesbahi.github.io/luxury-punks-anim/html/283.html",
+  "external_url": "https://amormesbahi.github.io/luxury-punks-anim/html/283.html",
+  "attributes": [
+    {
+      "trait_type": "Primary Background",
+      "value": "Indigo Scanline"
+    },
+    {
+      "trait_type": "Secondary Background",
+      "value": "Slate Static"
+    },
+    {
+      "trait_type": "Skin Tone",
+      "value": "Zombie PVD"
+    },
+    {
+      "trait_type": "Archetype Base",
+      "value": "Soft Female Profile"
+    },
+    {
+      "trait_type": "Gender",
+      "value": "female"
+    },
+    {
+      "trait_type": "Headwear",
+      "value": "Neon Leafs"
+    },
+    {
+      "trait_type": "Eyewear",
+      "value": "None"
+    },
+    {
+      "trait_type": "Facial Hair",
+      "value": "None"
+    },
+    {
+      "trait_type": "Lip Color",
+      "value": "Ruby Red Lips"
+    },
+    {
+      "trait_type": "Earring Set",
+      "value": "Gold Hoop"
+    },
+    {
+      "trait_type": "Neckwear",
+      "value": "Neon Cyber Tie"
+    },
+    {
+      "trait_type": "Mouth Accessory",
+      "value": "None"
+    },
+    {
+      "trait_type": "Primary Clothing",
+      "value": "Red Leather Jacket"
+    },
+    {
+      "trait_type": "Secondary Clothing",
+      "value": "Nerdy Leather Glitch"
+    },
+    {
+      "trait_type": "Primary Watch",
+      "value": "None"
+    },
+    {
+      "trait_type": "Secondary Watch",
+      "value": "Luxury Gold Watch"
+    },
+    {
+      "trait_type": "Hand Interaction",
+      "value": "None"
+    },
+    {
+      "trait_type": "Mental Activity",
+      "value": "Pulsing Iris (Hypnotic)"
+    },
+    {
+      "trait_type": "Tier",
+      "value": "Rare"
+    }
+  ]
+}

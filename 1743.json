@@ -1,0 +1,85 @@
+{
+  "name": "Luxury Punks #1743",
+  "description": "A high-end collection of luxury cybernetic punks with metallic assets.",
+  "image": "https://raw.githubusercontent.com/amormesbahi/luxury-punks-anim/main/images/1743.svg",
+  "animation_url": "https://amormesbahi.github.io/luxury-punks-anim/html/1743.html",
+  "external_url": "https://amormesbahi.github.io/luxury-punks-anim/html/1743.html",
+  "attributes": [
+    {
+      "trait_type": "Primary Background",
+      "value": "Magenta Scanline"
+    },
+    {
+      "trait_type": "Secondary Background",
+      "value": "Amber Matrix"
+    },
+    {
+      "trait_type": "Skin Tone",
+      "value": "Rich Brown"
+    },
+    {
+      "trait_type": "Archetype Base",
+      "value": "Male Profile"
+    },
+    {
+      "trait_type": "Gender",
+      "value": "male"
+    },
+    {
+      "trait_type": "Headwear",
+      "value": "Slicked Back Onyx"
+    },
+    {
+      "trait_type": "Eyewear",
+      "value": "Pulsing Diamond Rounds (Animated)"
+    },
+    {
+      "trait_type": "Facial Hair",
+      "value": "Full Bushy Beard"
+    },
+    {
+      "trait_type": "Lip Color",
+      "value": "None"
+    },
+    {
+      "trait_type": "Earring Set",
+      "value": "Onyx Spike"
+    },
+    {
+      "trait_type": "Neckwear",
+      "value": "Glitch Silver Disc"
+    },
+    {
+      "trait_type": "Mouth Accessory",
+      "value": "Silver Luxury Veil"
+    },
+    {
+      "trait_type": "Primary Clothing",
+      "value": "None"
+    },
+    {
+      "trait_type": "Secondary Clothing",
+      "value": "Silver Armor"
+    },
+    {
+      "trait_type": "Primary Watch",
+      "value": "None"
+    },
+    {
+      "trait_type": "Secondary Watch",
+      "value": "Oyster Professional"
+    },
+    {
+      "trait_type": "Hand Interaction",
+      "value": "None"
+    },
+    {
+      "trait_type": "Mental Activity",
+      "value": "Pulsing Iris (Hypnotic)"
+    },
+    {
+      "trait_type": "Tier",
+      "value": "Common"
+    }
+  ]
+}

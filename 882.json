@@ -1,0 +1,85 @@
+{
+  "name": "Luxury Punks #882",
+  "description": "A high-end collection of luxury cybernetic punks with metallic assets.",
+  "image": "https://raw.githubusercontent.com/amormesbahi/luxury-punks-anim/main/images/882.svg",
+  "animation_url": "https://amormesbahi.github.io/luxury-punks-anim/html/882.html",
+  "external_url": "https://amormesbahi.github.io/luxury-punks-anim/html/882.html",
+  "attributes": [
+    {
+      "trait_type": "Primary Background",
+      "value": "Sky Matrix"
+    },
+    {
+      "trait_type": "Secondary Background",
+      "value": "Cyan Particles"
+    },
+    {
+      "trait_type": "Skin Tone",
+      "value": "Fair Light"
+    },
+    {
+      "trait_type": "Archetype Base",
+      "value": "Heavy Ape Profile"
+    },
+    {
+      "trait_type": "Gender",
+      "value": "male"
+    },
+    {
+      "trait_type": "Headwear",
+      "value": "None"
+    },
+    {
+      "trait_type": "Eyewear",
+      "value": "None"
+    },
+    {
+      "trait_type": "Facial Hair",
+      "value": "Clean Shaven"
+    },
+    {
+      "trait_type": "Lip Color",
+      "value": "None"
+    },
+    {
+      "trait_type": "Earring Set",
+      "value": "None"
+    },
+    {
+      "trait_type": "Neckwear",
+      "value": "Triple Stack Gold"
+    },
+    {
+      "trait_type": "Mouth Accessory",
+      "value": "Ruby X-Rayon Filter"
+    },
+    {
+      "trait_type": "Primary Clothing",
+      "value": "Silk Shirt"
+    },
+    {
+      "trait_type": "Secondary Clothing",
+      "value": "Punk Vest"
+    },
+    {
+      "trait_type": "Primary Watch",
+      "value": "None"
+    },
+    {
+      "trait_type": "Secondary Watch",
+      "value": "Cyber Holograph"
+    },
+    {
+      "trait_type": "Hand Interaction",
+      "value": "None"
+    },
+    {
+      "trait_type": "Mental Activity",
+      "value": "Scanning Cyber Laser"
+    },
+    {
+      "trait_type": "Tier",
+      "value": "Rare"
+    }
+  ]
+}

@@ -1,0 +1,85 @@
+{
+  "name": "Luxury Punks #1645",
+  "description": "A high-end collection of luxury cybernetic punks with metallic assets.",
+  "image": "https://raw.githubusercontent.com/amormesbahi/luxury-punks-anim/main/images/1645.svg",
+  "animation_url": "https://amormesbahi.github.io/luxury-punks-anim/html/1645.html",
+  "external_url": "https://amormesbahi.github.io/luxury-punks-anim/html/1645.html",
+  "attributes": [
+    {
+      "trait_type": "Primary Background",
+      "value": "Orange Particles"
+    },
+    {
+      "trait_type": "Secondary Background",
+      "value": "Sky Matrix"
+    },
+    {
+      "trait_type": "Skin Tone",
+      "value": "Matte Slate"
+    },
+    {
+      "trait_type": "Archetype Base",
+      "value": "Male Profile"
+    },
+    {
+      "trait_type": "Gender",
+      "value": "male"
+    },
+    {
+      "trait_type": "Headwear",
+      "value": "Bleached Blond Spikes"
+    },
+    {
+      "trait_type": "Eyewear",
+      "value": "None"
+    },
+    {
+      "trait_type": "Facial Hair",
+      "value": "Gold Trim Beard"
+    },
+    {
+      "trait_type": "Lip Color",
+      "value": "None"
+    },
+    {
+      "trait_type": "Earring Set",
+      "value": "Gold Hoop"
+    },
+    {
+      "trait_type": "Neckwear",
+      "value": "Shemagh Wrap"
+    },
+    {
+      "trait_type": "Mouth Accessory",
+      "value": "Shifting Color Shell (Animated)"
+    },
+    {
+      "trait_type": "Primary Clothing",
+      "value": "Brick Domino Rainbow"
+    },
+    {
+      "trait_type": "Secondary Clothing",
+      "value": "Glass Fiber Moonlight"
+    },
+    {
+      "trait_type": "Primary Watch",
+      "value": "None"
+    },
+    {
+      "trait_type": "Secondary Watch",
+      "value": "Luxury Gold Watch"
+    },
+    {
+      "trait_type": "Hand Interaction",
+      "value": "None"
+    },
+    {
+      "trait_type": "Mental Activity",
+      "value": "Active Smoker & Blinking"
+    },
+    {
+      "trait_type": "Tier",
+      "value": "Common"
+    }
+  ]
+}

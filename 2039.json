@@ -1,0 +1,85 @@
+{
+  "name": "Luxury Punks #2039",
+  "description": "A high-end collection of luxury cybernetic punks with metallic assets.",
+  "image": "https://raw.githubusercontent.com/amormesbahi/luxury-punks-anim/main/images/2039.svg",
+  "animation_url": "https://amormesbahi.github.io/luxury-punks-anim/html/2039.html",
+  "external_url": "https://amormesbahi.github.io/luxury-punks-anim/html/2039.html",
+  "attributes": [
+    {
+      "trait_type": "Primary Background",
+      "value": "Amber Matrix"
+    },
+    {
+      "trait_type": "Secondary Background",
+      "value": "Lime Particles"
+    },
+    {
+      "trait_type": "Skin Tone",
+      "value": "LEGENDARY: Metallic Silver"
+    },
+    {
+      "trait_type": "Archetype Base",
+      "value": "Male Profile"
+    },
+    {
+      "trait_type": "Gender",
+      "value": "male"
+    },
+    {
+      "trait_type": "Headwear",
+      "value": "Plasma Leafs"
+    },
+    {
+      "trait_type": "Eyewear",
+      "value": "None"
+    },
+    {
+      "trait_type": "Facial Hair",
+      "value": "Clean Shaven"
+    },
+    {
+      "trait_type": "Lip Color",
+      "value": "None"
+    },
+    {
+      "trait_type": "Earring Set",
+      "value": "None"
+    },
+    {
+      "trait_type": "Neckwear",
+      "value": "Rose Gold Rope"
+    },
+    {
+      "trait_type": "Mouth Accessory",
+      "value": "Opal Shimmer Shield"
+    },
+    {
+      "trait_type": "Primary Clothing",
+      "value": "Bio-Suit"
+    },
+    {
+      "trait_type": "Secondary Clothing",
+      "value": "Hazard Suit"
+    },
+    {
+      "trait_type": "Primary Watch",
+      "value": "None"
+    },
+    {
+      "trait_type": "Secondary Watch",
+      "value": "Oyster Professional"
+    },
+    {
+      "trait_type": "Hand Interaction",
+      "value": "None"
+    },
+    {
+      "trait_type": "Mental Activity",
+      "value": "Pulsing Iris (Hypnotic)"
+    },
+    {
+      "trait_type": "Tier",
+      "value": "Rare"
+    }
+  ]
+}

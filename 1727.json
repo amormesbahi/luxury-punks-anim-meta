@@ -1,0 +1,85 @@
+{
+  "name": "Luxury Punks #1727",
+  "description": "A high-end collection of luxury cybernetic punks with metallic assets.",
+  "image": "https://raw.githubusercontent.com/amormesbahi/luxury-punks-anim/main/images/1727.svg",
+  "animation_url": "https://amormesbahi.github.io/luxury-punks-anim/html/1727.html",
+  "external_url": "https://amormesbahi.github.io/luxury-punks-anim/html/1727.html",
+  "attributes": [
+    {
+      "trait_type": "Primary Background",
+      "value": "Magenta Circuit"
+    },
+    {
+      "trait_type": "Secondary Background",
+      "value": "Lime Static"
+    },
+    {
+      "trait_type": "Skin Tone",
+      "value": "Pale Steel"
+    },
+    {
+      "trait_type": "Archetype Base",
+      "value": "Alien Female Profile"
+    },
+    {
+      "trait_type": "Gender",
+      "value": "female"
+    },
+    {
+      "trait_type": "Headwear",
+      "value": "LEGENDARY: Neon Serpentine Waves"
+    },
+    {
+      "trait_type": "Eyewear",
+      "value": "Pulsing Diamond Rounds (Animated)"
+    },
+    {
+      "trait_type": "Facial Hair",
+      "value": "None"
+    },
+    {
+      "trait_type": "Lip Color",
+      "value": "Neon Cyan Lips"
+    },
+    {
+      "trait_type": "Earring Set",
+      "value": "None"
+    },
+    {
+      "trait_type": "Neckwear",
+      "value": "None"
+    },
+    {
+      "trait_type": "Mouth Accessory",
+      "value": "Chrome Spike Mask"
+    },
+    {
+      "trait_type": "Primary Clothing",
+      "value": "Nerdy Leather Tech"
+    },
+    {
+      "trait_type": "Secondary Clothing",
+      "value": "Nerdy Leather Neon"
+    },
+    {
+      "trait_type": "Primary Watch",
+      "value": "None"
+    },
+    {
+      "trait_type": "Secondary Watch",
+      "value": "Retro Digital Steel"
+    },
+    {
+      "trait_type": "Hand Interaction",
+      "value": "None"
+    },
+    {
+      "trait_type": "Mental Activity",
+      "value": "Active Smoker & Blinking"
+    },
+    {
+      "trait_type": "Tier",
+      "value": "Common"
+    }
+  ]
+}

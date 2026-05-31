@@ -1,0 +1,105 @@
+{
+  "name": "Luxury Punks #1077",
+  "description": "A high-end collection of luxury cybernetic punks with metallic assets.",
+  "image": "https://raw.githubusercontent.com/amormesbahi/luxury-punks-anim/main/images/1077.svg",
+  "animation_url": "https://amormesbahi.github.io/luxury-punks-anim/html/1077.html",
+  "external_url": "https://amormesbahi.github.io/luxury-punks-anim/html/1077.html",
+  "attributes": [
+    {
+      "trait_type": "Primary Background",
+      "value": "Indigo Wave"
+    },
+    {
+      "trait_type": "Secondary Background",
+      "value": "Cyan Matrix"
+    },
+    {
+      "trait_type": "Skin Tone",
+      "value": "Deep Mocha"
+    },
+    {
+      "trait_type": "Archetype Base",
+      "value": "Heavy Ape Profile"
+    },
+    {
+      "trait_type": "Gender",
+      "value": "male"
+    },
+    {
+      "trait_type": "Headwear",
+      "value": "Obsidian Leafs"
+    },
+    {
+      "trait_type": "Eyewear",
+      "value": "Chrome Heart Frames"
+    },
+    {
+      "trait_type": "Facial Hair",
+      "value": "Shadow Beard"
+    },
+    {
+      "trait_type": "Lip Color",
+      "value": "None"
+    },
+    {
+      "trait_type": "Earring Set",
+      "value": "None"
+    },
+    {
+      "trait_type": "Neckwear",
+      "value": "Rose Gold Rope"
+    },
+    {
+      "trait_type": "Mouth Accessory",
+      "value": "Sapphire Glass Shell"
+    },
+    {
+      "trait_type": "Primary Clothing",
+      "value": "Techwear Jacket"
+    },
+    {
+      "trait_type": "Secondary Clothing",
+      "value": "Velvet Suit"
+    },
+    {
+      "trait_type": "Primary Watch",
+      "value": "Luxury Gold Watch"
+    },
+    {
+      "trait_type": "Secondary Watch",
+      "value": "Cyber Holograph"
+    },
+    {
+      "trait_type": "Hand Interaction",
+      "value": "Peace Sign"
+    },
+    {
+      "trait_type": "Mental Activity",
+      "value": "Static Punk"
+    },
+    {
+      "trait_type": "Tier",
+      "value": "Common"
+    },
+    {
+      "trait_type": "Watch Case",
+      "value": "Classic Round"
+    },
+    {
+      "trait_type": "Watch Bezel",
+      "value": "Smooth"
+    },
+    {
+      "trait_type": "Watch Dial",
+      "value": "Sunburst"
+    },
+    {
+      "trait_type": "Watch Metal",
+      "value": "Yellow Gold"
+    },
+    {
+      "trait_type": "Watch Face",
+      "value": "Midnight Blue"
+    }
+  ]
+}

@@ -1,0 +1,85 @@
+{
+  "name": "Luxury Punks #1229",
+  "description": "A high-end collection of luxury cybernetic punks with metallic assets.",
+  "image": "https://raw.githubusercontent.com/amormesbahi/luxury-punks-anim/main/images/1229.svg",
+  "animation_url": "https://amormesbahi.github.io/luxury-punks-anim/html/1229.html",
+  "external_url": "https://amormesbahi.github.io/luxury-punks-anim/html/1229.html",
+  "attributes": [
+    {
+      "trait_type": "Primary Background",
+      "value": "Violet Wave"
+    },
+    {
+      "trait_type": "Secondary Background",
+      "value": "Magenta Glitch"
+    },
+    {
+      "trait_type": "Skin Tone",
+      "value": "LEGENDARY: Neon Plasma"
+    },
+    {
+      "trait_type": "Archetype Base",
+      "value": "Male Profile"
+    },
+    {
+      "trait_type": "Gender",
+      "value": "male"
+    },
+    {
+      "trait_type": "Headwear",
+      "value": "Commanders Beret"
+    },
+    {
+      "trait_type": "Eyewear",
+      "value": "Diamond Encrusted Aviators"
+    },
+    {
+      "trait_type": "Facial Hair",
+      "value": "Chinstrap"
+    },
+    {
+      "trait_type": "Lip Color",
+      "value": "None"
+    },
+    {
+      "trait_type": "Earring Set",
+      "value": "Neon Ring"
+    },
+    {
+      "trait_type": "Neckwear",
+      "value": "Spiked Leather Choker"
+    },
+    {
+      "trait_type": "Mouth Accessory",
+      "value": "Shifting Color Shell (Animated)"
+    },
+    {
+      "trait_type": "Primary Clothing",
+      "value": "Holographic Jacket"
+    },
+    {
+      "trait_type": "Secondary Clothing",
+      "value": "Leather Muscle Chrome"
+    },
+    {
+      "trait_type": "Primary Watch",
+      "value": "None"
+    },
+    {
+      "trait_type": "Secondary Watch",
+      "value": "Retro Digital Steel"
+    },
+    {
+      "trait_type": "Hand Interaction",
+      "value": "None"
+    },
+    {
+      "trait_type": "Mental Activity",
+      "value": "Active Smoker & Blinking"
+    },
+    {
+      "trait_type": "Tier",
+      "value": "Common"
+    }
+  ]
+}

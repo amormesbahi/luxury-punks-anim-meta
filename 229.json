@@ -1,0 +1,105 @@
+{
+  "name": "Luxury Punks #229",
+  "description": "A high-end collection of luxury cybernetic punks with metallic assets.",
+  "image": "https://raw.githubusercontent.com/amormesbahi/luxury-punks-anim/main/images/229.svg",
+  "animation_url": "https://amormesbahi.github.io/luxury-punks-anim/html/229.html",
+  "external_url": "https://amormesbahi.github.io/luxury-punks-anim/html/229.html",
+  "attributes": [
+    {
+      "trait_type": "Primary Background",
+      "value": "Magenta Grid"
+    },
+    {
+      "trait_type": "Secondary Background",
+      "value": "Amber Pulse"
+    },
+    {
+      "trait_type": "Skin Tone",
+      "value": "Fair Light"
+    },
+    {
+      "trait_type": "Archetype Base",
+      "value": "Male Profile"
+    },
+    {
+      "trait_type": "Gender",
+      "value": "male"
+    },
+    {
+      "trait_type": "Headwear",
+      "value": "Toxic Circles"
+    },
+    {
+      "trait_type": "Eyewear",
+      "value": "None"
+    },
+    {
+      "trait_type": "Facial Hair",
+      "value": "Clean Shaven"
+    },
+    {
+      "trait_type": "Lip Color",
+      "value": "None"
+    },
+    {
+      "trait_type": "Earring Set",
+      "value": "Diamond Stud"
+    },
+    {
+      "trait_type": "Neckwear",
+      "value": "Animated Quantum Chain"
+    },
+    {
+      "trait_type": "Mouth Accessory",
+      "value": "Titanium Mesh Cover"
+    },
+    {
+      "trait_type": "Primary Clothing",
+      "value": "Flannel Jacket"
+    },
+    {
+      "trait_type": "Secondary Clothing",
+      "value": "None"
+    },
+    {
+      "trait_type": "Primary Watch",
+      "value": "Oyster Professional"
+    },
+    {
+      "trait_type": "Secondary Watch",
+      "value": "Luxury Gold Watch"
+    },
+    {
+      "trait_type": "Hand Interaction",
+      "value": "Pointing Hand"
+    },
+    {
+      "trait_type": "Mental Activity",
+      "value": "Static Punk"
+    },
+    {
+      "trait_type": "Tier",
+      "value": "Common"
+    },
+    {
+      "trait_type": "Watch Case",
+      "value": "Cushion"
+    },
+    {
+      "trait_type": "Watch Bezel",
+      "value": "Diver Base"
+    },
+    {
+      "trait_type": "Watch Dial",
+      "value": "Waffle (Tapisserie)"
+    },
+    {
+      "trait_type": "Watch Metal",
+      "value": "Vintage Bronze"
+    },
+    {
+      "trait_type": "Watch Face",
+      "value": "Ice Blue"
+    }
+  ]
+}

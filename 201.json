@@ -1,0 +1,85 @@
+{
+  "name": "Luxury Punks #201",
+  "description": "A high-end collection of luxury cybernetic punks with metallic assets.",
+  "image": "https://raw.githubusercontent.com/amormesbahi/luxury-punks-anim/main/images/201.svg",
+  "animation_url": "https://amormesbahi.github.io/luxury-punks-anim/html/201.html",
+  "external_url": "https://amormesbahi.github.io/luxury-punks-anim/html/201.html",
+  "attributes": [
+    {
+      "trait_type": "Primary Background",
+      "value": "Orange Wave"
+    },
+    {
+      "trait_type": "Secondary Background",
+      "value": "Sky Particles"
+    },
+    {
+      "trait_type": "Skin Tone",
+      "value": "Deep Mocha"
+    },
+    {
+      "trait_type": "Archetype Base",
+      "value": "Alien Profile"
+    },
+    {
+      "trait_type": "Gender",
+      "value": "male"
+    },
+    {
+      "trait_type": "Headwear",
+      "value": "Forward Cap"
+    },
+    {
+      "trait_type": "Eyewear",
+      "value": "None"
+    },
+    {
+      "trait_type": "Facial Hair",
+      "value": "Full Bushy Beard"
+    },
+    {
+      "trait_type": "Lip Color",
+      "value": "None"
+    },
+    {
+      "trait_type": "Earring Set",
+      "value": "Emerald Stud"
+    },
+    {
+      "trait_type": "Neckwear",
+      "value": "Pulsing Crystal Locket"
+    },
+    {
+      "trait_type": "Mouth Accessory",
+      "value": "Diamond Studded Respirator"
+    },
+    {
+      "trait_type": "Primary Clothing",
+      "value": "Neon Hoodie"
+    },
+    {
+      "trait_type": "Secondary Clothing",
+      "value": "Silk Robe"
+    },
+    {
+      "trait_type": "Primary Watch",
+      "value": "None"
+    },
+    {
+      "trait_type": "Secondary Watch",
+      "value": "Oyster Professional"
+    },
+    {
+      "trait_type": "Hand Interaction",
+      "value": "None"
+    },
+    {
+      "trait_type": "Mental Activity",
+      "value": "Rapid Eye Twitch"
+    },
+    {
+      "trait_type": "Tier",
+      "value": "Common"
+    }
+  ]
+}

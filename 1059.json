@@ -1,0 +1,105 @@
+{
+  "name": "Luxury Punks #1059",
+  "description": "A high-end collection of luxury cybernetic punks with metallic assets.",
+  "image": "https://raw.githubusercontent.com/amormesbahi/luxury-punks-anim/main/images/1059.svg",
+  "animation_url": "https://amormesbahi.github.io/luxury-punks-anim/html/1059.html",
+  "external_url": "https://amormesbahi.github.io/luxury-punks-anim/html/1059.html",
+  "attributes": [
+    {
+      "trait_type": "Primary Background",
+      "value": "Rose Scanline"
+    },
+    {
+      "trait_type": "Secondary Background",
+      "value": "Sky Glitch"
+    },
+    {
+      "trait_type": "Skin Tone",
+      "value": "LEGENDARY: Neon Plasma"
+    },
+    {
+      "trait_type": "Archetype Base",
+      "value": "Male Profile"
+    },
+    {
+      "trait_type": "Gender",
+      "value": "male"
+    },
+    {
+      "trait_type": "Headwear",
+      "value": "Silk Top Hat"
+    },
+    {
+      "trait_type": "Eyewear",
+      "value": "Onyx Round Frames"
+    },
+    {
+      "trait_type": "Facial Hair",
+      "value": "Full Bushy Beard"
+    },
+    {
+      "trait_type": "Lip Color",
+      "value": "None"
+    },
+    {
+      "trait_type": "Earring Set",
+      "value": "None"
+    },
+    {
+      "trait_type": "Neckwear",
+      "value": "Carbon Fiber Chain"
+    },
+    {
+      "trait_type": "Mouth Accessory",
+      "value": "None"
+    },
+    {
+      "trait_type": "Primary Clothing",
+      "value": "White Tuxedo"
+    },
+    {
+      "trait_type": "Secondary Clothing",
+      "value": "Silk Robe"
+    },
+    {
+      "trait_type": "Primary Watch",
+      "value": "Oyster Professional"
+    },
+    {
+      "trait_type": "Secondary Watch",
+      "value": "Retro Digital Steel"
+    },
+    {
+      "trait_type": "Hand Interaction",
+      "value": "Pointing Hand"
+    },
+    {
+      "trait_type": "Mental Activity",
+      "value": "Suspicious Squint"
+    },
+    {
+      "trait_type": "Tier",
+      "value": "Common"
+    },
+    {
+      "trait_type": "Watch Case",
+      "value": "Arch Cathedral"
+    },
+    {
+      "trait_type": "Watch Bezel",
+      "value": "Diver Base"
+    },
+    {
+      "trait_type": "Watch Dial",
+      "value": "Skeletal Engine"
+    },
+    {
+      "trait_type": "Watch Metal",
+      "value": "Matte Black (PVD)"
+    },
+    {
+      "trait_type": "Watch Face",
+      "value": "Ice Blue"
+    }
+  ]
+}

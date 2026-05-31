@@ -1,0 +1,105 @@
+{
+  "name": "Luxury Punks #1918",
+  "description": "A high-end collection of luxury cybernetic punks with metallic assets.",
+  "image": "https://raw.githubusercontent.com/amormesbahi/luxury-punks-anim/main/images/1918.svg",
+  "animation_url": "https://amormesbahi.github.io/luxury-punks-anim/html/1918.html",
+  "external_url": "https://amormesbahi.github.io/luxury-punks-anim/html/1918.html",
+  "attributes": [
+    {
+      "trait_type": "Primary Background",
+      "value": "Slate Grid"
+    },
+    {
+      "trait_type": "Secondary Background",
+      "value": "Cyan Matrix"
+    },
+    {
+      "trait_type": "Skin Tone",
+      "value": "Warm Olive"
+    },
+    {
+      "trait_type": "Archetype Base",
+      "value": "Sharp Angular Female"
+    },
+    {
+      "trait_type": "Gender",
+      "value": "female"
+    },
+    {
+      "trait_type": "Headwear",
+      "value": "Messy Cyber Bob"
+    },
+    {
+      "trait_type": "Eyewear",
+      "value": "Ruby Studded Wayfarers"
+    },
+    {
+      "trait_type": "Facial Hair",
+      "value": "None"
+    },
+    {
+      "trait_type": "Lip Color",
+      "value": "None"
+    },
+    {
+      "trait_type": "Earring Set",
+      "value": "Diamond Stud"
+    },
+    {
+      "trait_type": "Neckwear",
+      "value": "Diamond Tennis Chain"
+    },
+    {
+      "trait_type": "Mouth Accessory",
+      "value": "Amber Rayon Shield"
+    },
+    {
+      "trait_type": "Primary Clothing",
+      "value": "Leather Jacket"
+    },
+    {
+      "trait_type": "Secondary Clothing",
+      "value": "Nerdy Leather Obsidian"
+    },
+    {
+      "trait_type": "Primary Watch",
+      "value": "Luxury Gold Watch"
+    },
+    {
+      "trait_type": "Secondary Watch",
+      "value": "Random Custom Watch"
+    },
+    {
+      "trait_type": "Hand Interaction",
+      "value": "Thumb Up"
+    },
+    {
+      "trait_type": "Mental Activity",
+      "value": "Pulsing Iris (Hypnotic)"
+    },
+    {
+      "trait_type": "Tier",
+      "value": "Common"
+    },
+    {
+      "trait_type": "Watch Case",
+      "value": "Classic Round"
+    },
+    {
+      "trait_type": "Watch Bezel",
+      "value": "Diamond Encrusted"
+    },
+    {
+      "trait_type": "Watch Dial",
+      "value": "Numerals"
+    },
+    {
+      "trait_type": "Watch Metal",
+      "value": "Yellow Gold"
+    },
+    {
+      "trait_type": "Watch Face",
+      "value": "Midnight Blue"
+    }
+  ]
+}

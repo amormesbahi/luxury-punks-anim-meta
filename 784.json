@@ -1,0 +1,85 @@
+{
+  "name": "Luxury Punks #784",
+  "description": "A high-end collection of luxury cybernetic punks with metallic assets.",
+  "image": "https://raw.githubusercontent.com/amormesbahi/luxury-punks-anim/main/images/784.svg",
+  "animation_url": "https://amormesbahi.github.io/luxury-punks-anim/html/784.html",
+  "external_url": "https://amormesbahi.github.io/luxury-punks-anim/html/784.html",
+  "attributes": [
+    {
+      "trait_type": "Primary Background",
+      "value": "Slate Static"
+    },
+    {
+      "trait_type": "Secondary Background",
+      "value": "Cyan Static"
+    },
+    {
+      "trait_type": "Skin Tone",
+      "value": "Matte Slate"
+    },
+    {
+      "trait_type": "Archetype Base",
+      "value": "Sharp Angular Female"
+    },
+    {
+      "trait_type": "Gender",
+      "value": "female"
+    },
+    {
+      "trait_type": "Headwear",
+      "value": "Galactic Curls"
+    },
+    {
+      "trait_type": "Eyewear",
+      "value": "None"
+    },
+    {
+      "trait_type": "Facial Hair",
+      "value": "None"
+    },
+    {
+      "trait_type": "Lip Color",
+      "value": "Dark Purple Lips"
+    },
+    {
+      "trait_type": "Earring Set",
+      "value": "None"
+    },
+    {
+      "trait_type": "Neckwear",
+      "value": "Pearl Necklace"
+    },
+    {
+      "trait_type": "Mouth Accessory",
+      "value": "None"
+    },
+    {
+      "trait_type": "Primary Clothing",
+      "value": "Cyber Robe"
+    },
+    {
+      "trait_type": "Secondary Clothing",
+      "value": "Puffer Vest"
+    },
+    {
+      "trait_type": "Primary Watch",
+      "value": "None"
+    },
+    {
+      "trait_type": "Secondary Watch",
+      "value": "Luxury Gold Watch"
+    },
+    {
+      "trait_type": "Hand Interaction",
+      "value": "None"
+    },
+    {
+      "trait_type": "Mental Activity",
+      "value": "Scanning Cyber Laser"
+    },
+    {
+      "trait_type": "Tier",
+      "value": "Rare"
+    }
+  ]
+}

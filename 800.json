@@ -1,0 +1,105 @@
+{
+  "name": "Luxury Punks #800",
+  "description": "A high-end collection of luxury cybernetic punks with metallic assets.",
+  "image": "https://raw.githubusercontent.com/amormesbahi/luxury-punks-anim/main/images/800.svg",
+  "animation_url": "https://amormesbahi.github.io/luxury-punks-anim/html/800.html",
+  "external_url": "https://amormesbahi.github.io/luxury-punks-anim/html/800.html",
+  "attributes": [
+    {
+      "trait_type": "Primary Background",
+      "value": "Indigo Scanline"
+    },
+    {
+      "trait_type": "Secondary Background",
+      "value": "Orange Static"
+    },
+    {
+      "trait_type": "Skin Tone",
+      "value": "Warm Olive"
+    },
+    {
+      "trait_type": "Archetype Base",
+      "value": "Sharp Angular Female"
+    },
+    {
+      "trait_type": "Gender",
+      "value": "female"
+    },
+    {
+      "trait_type": "Headwear",
+      "value": "Quantum Buzzcut (Animated)"
+    },
+    {
+      "trait_type": "Eyewear",
+      "value": "Standard Eye"
+    },
+    {
+      "trait_type": "Facial Hair",
+      "value": "None"
+    },
+    {
+      "trait_type": "Lip Color",
+      "value": "Diamond Studded Lips"
+    },
+    {
+      "trait_type": "Earring Set",
+      "value": "None"
+    },
+    {
+      "trait_type": "Neckwear",
+      "value": "Silver Dogtags"
+    },
+    {
+      "trait_type": "Mouth Accessory",
+      "value": "LEGENDARY: Plasma Overlord Shield (Animated)"
+    },
+    {
+      "trait_type": "Primary Clothing",
+      "value": "Nerdy Leather Rainbow"
+    },
+    {
+      "trait_type": "Secondary Clothing",
+      "value": "None"
+    },
+    {
+      "trait_type": "Primary Watch",
+      "value": "Oyster Professional"
+    },
+    {
+      "trait_type": "Secondary Watch",
+      "value": "Royal Octagon"
+    },
+    {
+      "trait_type": "Hand Interaction",
+      "value": "Pointing Hand"
+    },
+    {
+      "trait_type": "Mental Activity",
+      "value": "Static Punk"
+    },
+    {
+      "trait_type": "Tier",
+      "value": "Common"
+    },
+    {
+      "trait_type": "Watch Case",
+      "value": "Square Tank"
+    },
+    {
+      "trait_type": "Watch Bezel",
+      "value": "Diver Base"
+    },
+    {
+      "trait_type": "Watch Dial",
+      "value": "Sunburst"
+    },
+    {
+      "trait_type": "Watch Metal",
+      "value": "Brushed Titanium"
+    },
+    {
+      "trait_type": "Watch Face",
+      "value": "Champagne"
+    }
+  ]
+}

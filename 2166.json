@@ -1,0 +1,85 @@
+{
+  "name": "Luxury Punks #2166",
+  "description": "A high-end collection of luxury cybernetic punks with metallic assets.",
+  "image": "https://raw.githubusercontent.com/amormesbahi/luxury-punks-anim/main/images/2166.svg",
+  "animation_url": "https://amormesbahi.github.io/luxury-punks-anim/html/2166.html",
+  "external_url": "https://amormesbahi.github.io/luxury-punks-anim/html/2166.html",
+  "attributes": [
+    {
+      "trait_type": "Primary Background",
+      "value": "Amber Pulse"
+    },
+    {
+      "trait_type": "Secondary Background",
+      "value": "Sky Pulse"
+    },
+    {
+      "trait_type": "Skin Tone",
+      "value": "Ape Gold"
+    },
+    {
+      "trait_type": "Archetype Base",
+      "value": "Heavy Ape Profile"
+    },
+    {
+      "trait_type": "Gender",
+      "value": "male"
+    },
+    {
+      "trait_type": "Headwear",
+      "value": "Digital Glitch Hair (Animated)"
+    },
+    {
+      "trait_type": "Eyewear",
+      "value": "None"
+    },
+    {
+      "trait_type": "Facial Hair",
+      "value": "Clean Shaven"
+    },
+    {
+      "trait_type": "Lip Color",
+      "value": "None"
+    },
+    {
+      "trait_type": "Earring Set",
+      "value": "Diamond Chandelier"
+    },
+    {
+      "trait_type": "Neckwear",
+      "value": "Black Choker"
+    },
+    {
+      "trait_type": "Mouth Accessory",
+      "value": "LEGENDARY: God-Mode Omega Mask"
+    },
+    {
+      "trait_type": "Primary Clothing",
+      "value": "Cyber Poncho"
+    },
+    {
+      "trait_type": "Secondary Clothing",
+      "value": "Leather Muscle Toxic"
+    },
+    {
+      "trait_type": "Primary Watch",
+      "value": "None"
+    },
+    {
+      "trait_type": "Secondary Watch",
+      "value": "Random Custom Watch"
+    },
+    {
+      "trait_type": "Hand Interaction",
+      "value": "None"
+    },
+    {
+      "trait_type": "Mental Activity",
+      "value": "Active Smoker & Blinking"
+    },
+    {
+      "trait_type": "Tier",
+      "value": "Common"
+    }
+  ]
+}

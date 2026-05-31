@@ -1,0 +1,85 @@
+{
+  "name": "Luxury Punks #2218",
+  "description": "A high-end collection of luxury cybernetic punks with metallic assets.",
+  "image": "https://raw.githubusercontent.com/amormesbahi/luxury-punks-anim/main/images/2218.svg",
+  "animation_url": "https://amormesbahi.github.io/luxury-punks-anim/html/2218.html",
+  "external_url": "https://amormesbahi.github.io/luxury-punks-anim/html/2218.html",
+  "attributes": [
+    {
+      "trait_type": "Primary Background",
+      "value": "Lime Grid"
+    },
+    {
+      "trait_type": "Secondary Background",
+      "value": "Amber Matrix"
+    },
+    {
+      "trait_type": "Skin Tone",
+      "value": "LEGENDARY: Neon Plasma"
+    },
+    {
+      "trait_type": "Archetype Base",
+      "value": "Sharp Angular Female"
+    },
+    {
+      "trait_type": "Gender",
+      "value": "female"
+    },
+    {
+      "trait_type": "Headwear",
+      "value": "None"
+    },
+    {
+      "trait_type": "Eyewear",
+      "value": "Standard Eye"
+    },
+    {
+      "trait_type": "Facial Hair",
+      "value": "None"
+    },
+    {
+      "trait_type": "Lip Color",
+      "value": "None"
+    },
+    {
+      "trait_type": "Earring Set",
+      "value": "Neon Ring"
+    },
+    {
+      "trait_type": "Neckwear",
+      "value": "Neon Crystal Link"
+    },
+    {
+      "trait_type": "Mouth Accessory",
+      "value": "Marble Luxury Respirator"
+    },
+    {
+      "trait_type": "Primary Clothing",
+      "value": "Puffer Vest"
+    },
+    {
+      "trait_type": "Secondary Clothing",
+      "value": "Denim Jacket"
+    },
+    {
+      "trait_type": "Primary Watch",
+      "value": "None"
+    },
+    {
+      "trait_type": "Secondary Watch",
+      "value": "Retro Digital Steel"
+    },
+    {
+      "trait_type": "Hand Interaction",
+      "value": "None"
+    },
+    {
+      "trait_type": "Mental Activity",
+      "value": "Scanning Cyber Laser"
+    },
+    {
+      "trait_type": "Tier",
+      "value": "Rare"
+    }
+  ]
+}

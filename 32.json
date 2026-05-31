@@ -1,0 +1,85 @@
+{
+  "name": "Legendary Punk #32",
+  "description": "A high-end collection of luxury cybernetic punks with metallic assets.",
+  "image": "https://raw.githubusercontent.com/amormesbahi/luxury-punks-anim/main/images/32.svg",
+  "animation_url": "https://amormesbahi.github.io/luxury-punks-anim/html/32.html",
+  "external_url": "https://amormesbahi.github.io/luxury-punks-anim/html/32.html",
+  "attributes": [
+    {
+      "trait_type": "Primary Background",
+      "value": "Solar Flare #33"
+    },
+    {
+      "trait_type": "Secondary Background",
+      "value": "Magenta Circuit"
+    },
+    {
+      "trait_type": "Skin Tone",
+      "value": "Neon Skeleton"
+    },
+    {
+      "trait_type": "Archetype Base",
+      "value": "Heavy Ape Profile"
+    },
+    {
+      "trait_type": "Gender",
+      "value": "male"
+    },
+    {
+      "trait_type": "Headwear",
+      "value": "LEGENDARY: Blooming Crystal Flowers"
+    },
+    {
+      "trait_type": "Eyewear",
+      "value": "LEGENDARY: Spectral Ghost View (Animated)"
+    },
+    {
+      "trait_type": "Facial Hair",
+      "value": "Chinstrap"
+    },
+    {
+      "trait_type": "Lip Color",
+      "value": "None"
+    },
+    {
+      "trait_type": "Earring Set",
+      "value": "Diamond Stud"
+    },
+    {
+      "trait_type": "Neckwear",
+      "value": "None"
+    },
+    {
+      "trait_type": "Mouth Accessory",
+      "value": "None"
+    },
+    {
+      "trait_type": "Primary Clothing",
+      "value": "Cyber Poncho"
+    },
+    {
+      "trait_type": "Secondary Clothing",
+      "value": "Brick Domino Slate"
+    },
+    {
+      "trait_type": "Primary Watch",
+      "value": "LEGENDARY: Glitch Ghost"
+    },
+    {
+      "trait_type": "Secondary Watch",
+      "value": "Luxury Gold Watch"
+    },
+    {
+      "trait_type": "Hand Interaction",
+      "value": "Thumb Up"
+    },
+    {
+      "trait_type": "Mental Activity",
+      "value": "Scanning Cyber Laser"
+    },
+    {
+      "trait_type": "Tier",
+      "value": "Legendary"
+    }
+  ]
+}

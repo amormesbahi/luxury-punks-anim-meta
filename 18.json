@@ -1,0 +1,85 @@
+{
+  "name": "Legendary Punk #18",
+  "description": "A high-end collection of luxury cybernetic punks with metallic assets.",
+  "image": "https://raw.githubusercontent.com/amormesbahi/luxury-punks-anim/main/images/18.svg",
+  "animation_url": "https://amormesbahi.github.io/luxury-punks-anim/html/18.html",
+  "external_url": "https://amormesbahi.github.io/luxury-punks-anim/html/18.html",
+  "attributes": [
+    {
+      "trait_type": "Primary Background",
+      "value": "Ice Shield #19"
+    },
+    {
+      "trait_type": "Secondary Background",
+      "value": "Orange Pulse"
+    },
+    {
+      "trait_type": "Skin Tone",
+      "value": "Emerald Dragon"
+    },
+    {
+      "trait_type": "Archetype Base",
+      "value": "Soft Female Profile"
+    },
+    {
+      "trait_type": "Gender",
+      "value": "female"
+    },
+    {
+      "trait_type": "Headwear",
+      "value": "Digital Horns"
+    },
+    {
+      "trait_type": "Eyewear",
+      "value": "None"
+    },
+    {
+      "trait_type": "Facial Hair",
+      "value": "None"
+    },
+    {
+      "trait_type": "Lip Color",
+      "value": "Dark Purple Lips"
+    },
+    {
+      "trait_type": "Earring Set",
+      "value": "None"
+    },
+    {
+      "trait_type": "Neckwear",
+      "value": "Holographic Diamond Tie"
+    },
+    {
+      "trait_type": "Mouth Accessory",
+      "value": "Lime Glow Guard"
+    },
+    {
+      "trait_type": "Primary Clothing",
+      "value": "Neon Dress"
+    },
+    {
+      "trait_type": "Secondary Clothing",
+      "value": "Nerdy Leather Rainbow"
+    },
+    {
+      "trait_type": "Primary Watch",
+      "value": "LEGENDARY: Dark Matter"
+    },
+    {
+      "trait_type": "Secondary Watch",
+      "value": "Random Custom Watch"
+    },
+    {
+      "trait_type": "Hand Interaction",
+      "value": "Hand Shake"
+    },
+    {
+      "trait_type": "Mental Activity",
+      "value": "Active Smoker & Blinking"
+    },
+    {
+      "trait_type": "Tier",
+      "value": "Legendary"
+    }
+  ]
+}

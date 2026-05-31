@@ -1,0 +1,85 @@
+{
+  "name": "Legendary Punk #802",
+  "description": "A high-end collection of luxury cybernetic punks with metallic assets.",
+  "image": "https://raw.githubusercontent.com/amormesbahi/luxury-punks-anim/main/images/802.svg",
+  "animation_url": "https://amormesbahi.github.io/luxury-punks-anim/html/802.html",
+  "external_url": "https://amormesbahi.github.io/luxury-punks-anim/html/802.html",
+  "attributes": [
+    {
+      "trait_type": "Primary Background",
+      "value": "Solar Flare #33"
+    },
+    {
+      "trait_type": "Secondary Background",
+      "value": "Amber Static"
+    },
+    {
+      "trait_type": "Skin Tone",
+      "value": "Shadow Matter"
+    },
+    {
+      "trait_type": "Archetype Base",
+      "value": "Male Profile"
+    },
+    {
+      "trait_type": "Gender",
+      "value": "male"
+    },
+    {
+      "trait_type": "Headwear",
+      "value": "Solar Crown"
+    },
+    {
+      "trait_type": "Eyewear",
+      "value": "None"
+    },
+    {
+      "trait_type": "Facial Hair",
+      "value": "Shadow Beard"
+    },
+    {
+      "trait_type": "Lip Color",
+      "value": "None"
+    },
+    {
+      "trait_type": "Earring Set",
+      "value": "None"
+    },
+    {
+      "trait_type": "Neckwear",
+      "value": "Ancient Jade Disc"
+    },
+    {
+      "trait_type": "Mouth Accessory",
+      "value": "None"
+    },
+    {
+      "trait_type": "Primary Clothing",
+      "value": "None"
+    },
+    {
+      "trait_type": "Secondary Clothing",
+      "value": "Velvet Suit"
+    },
+    {
+      "trait_type": "Primary Watch",
+      "value": "LEGENDARY: Glitch Ghost"
+    },
+    {
+      "trait_type": "Secondary Watch",
+      "value": "Royal Octagon"
+    },
+    {
+      "trait_type": "Hand Interaction",
+      "value": "Hand Shake"
+    },
+    {
+      "trait_type": "Mental Activity",
+      "value": "Active Smoker & Blinking"
+    },
+    {
+      "trait_type": "Tier",
+      "value": "Legendary"
+    }
+  ]
+}

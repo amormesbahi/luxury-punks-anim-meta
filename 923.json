@@ -1,0 +1,85 @@
+{
+  "name": "Luxury Punks #923",
+  "description": "A high-end collection of luxury cybernetic punks with metallic assets.",
+  "image": "https://raw.githubusercontent.com/amormesbahi/luxury-punks-anim/main/images/923.svg",
+  "animation_url": "https://amormesbahi.github.io/luxury-punks-anim/html/923.html",
+  "external_url": "https://amormesbahi.github.io/luxury-punks-anim/html/923.html",
+  "attributes": [
+    {
+      "trait_type": "Primary Background",
+      "value": "Orange Glitch"
+    },
+    {
+      "trait_type": "Secondary Background",
+      "value": "Cyan Particles"
+    },
+    {
+      "trait_type": "Skin Tone",
+      "value": "Natural Beige"
+    },
+    {
+      "trait_type": "Archetype Base",
+      "value": "Alien Profile"
+    },
+    {
+      "trait_type": "Gender",
+      "value": "male"
+    },
+    {
+      "trait_type": "Headwear",
+      "value": "None"
+    },
+    {
+      "trait_type": "Eyewear",
+      "value": "LEGENDARY: Rainbow Crystal Visor"
+    },
+    {
+      "trait_type": "Facial Hair",
+      "value": "Clean Shaven"
+    },
+    {
+      "trait_type": "Lip Color",
+      "value": "None"
+    },
+    {
+      "trait_type": "Earring Set",
+      "value": "Diamond Chandelier"
+    },
+    {
+      "trait_type": "Neckwear",
+      "value": "Triple Stack Gold"
+    },
+    {
+      "trait_type": "Mouth Accessory",
+      "value": "Marble Luxury Respirator"
+    },
+    {
+      "trait_type": "Primary Clothing",
+      "value": "Brick Domino Blue"
+    },
+    {
+      "trait_type": "Secondary Clothing",
+      "value": "Leather Muscle Sky"
+    },
+    {
+      "trait_type": "Primary Watch",
+      "value": "None"
+    },
+    {
+      "trait_type": "Secondary Watch",
+      "value": "Retro Digital Steel"
+    },
+    {
+      "trait_type": "Hand Interaction",
+      "value": "None"
+    },
+    {
+      "trait_type": "Mental Activity",
+      "value": "Active Smoker & Blinking"
+    },
+    {
+      "trait_type": "Tier",
+      "value": "Common"
+    }
+  ]
+}

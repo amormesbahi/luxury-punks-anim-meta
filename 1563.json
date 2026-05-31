@@ -1,0 +1,105 @@
+{
+  "name": "Luxury Punks #1563",
+  "description": "A high-end collection of luxury cybernetic punks with metallic assets.",
+  "image": "https://raw.githubusercontent.com/amormesbahi/luxury-punks-anim/main/images/1563.svg",
+  "animation_url": "https://amormesbahi.github.io/luxury-punks-anim/html/1563.html",
+  "external_url": "https://amormesbahi.github.io/luxury-punks-anim/html/1563.html",
+  "attributes": [
+    {
+      "trait_type": "Primary Background",
+      "value": "Magenta Scanline"
+    },
+    {
+      "trait_type": "Secondary Background",
+      "value": "Violet Orbit"
+    },
+    {
+      "trait_type": "Skin Tone",
+      "value": "Fair Light"
+    },
+    {
+      "trait_type": "Archetype Base",
+      "value": "Alien Profile"
+    },
+    {
+      "trait_type": "Gender",
+      "value": "male"
+    },
+    {
+      "trait_type": "Headwear",
+      "value": "Bleached Blond Spikes"
+    },
+    {
+      "trait_type": "Eyewear",
+      "value": "None"
+    },
+    {
+      "trait_type": "Facial Hair",
+      "value": "Full Bushy Beard"
+    },
+    {
+      "trait_type": "Lip Color",
+      "value": "None"
+    },
+    {
+      "trait_type": "Earring Set",
+      "value": "Diamond Stud"
+    },
+    {
+      "trait_type": "Neckwear",
+      "value": "Animated Silver Collar"
+    },
+    {
+      "trait_type": "Mouth Accessory",
+      "value": "None"
+    },
+    {
+      "trait_type": "Primary Clothing",
+      "value": "Desert Poncho"
+    },
+    {
+      "trait_type": "Secondary Clothing",
+      "value": "Techwear Jacket"
+    },
+    {
+      "trait_type": "Primary Watch",
+      "value": "Random Custom Watch"
+    },
+    {
+      "trait_type": "Secondary Watch",
+      "value": "Luxury Gold Watch"
+    },
+    {
+      "trait_type": "Hand Interaction",
+      "value": "Pointing Hand"
+    },
+    {
+      "trait_type": "Mental Activity",
+      "value": "Active Smoker & Blinking"
+    },
+    {
+      "trait_type": "Tier",
+      "value": "Common"
+    },
+    {
+      "trait_type": "Watch Case",
+      "value": "Tonneau Barrel"
+    },
+    {
+      "trait_type": "Watch Bezel",
+      "value": "Engraved Floral"
+    },
+    {
+      "trait_type": "Watch Dial",
+      "value": "Minimal"
+    },
+    {
+      "trait_type": "Watch Metal",
+      "value": "Brushed Titanium"
+    },
+    {
+      "trait_type": "Watch Face",
+      "value": "Champagne"
+    }
+  ]
+}

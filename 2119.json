@@ -1,0 +1,105 @@
+{
+  "name": "Luxury Punks #2119",
+  "description": "A high-end collection of luxury cybernetic punks with metallic assets.",
+  "image": "https://raw.githubusercontent.com/amormesbahi/luxury-punks-anim/main/images/2119.svg",
+  "animation_url": "https://amormesbahi.github.io/luxury-punks-anim/html/2119.html",
+  "external_url": "https://amormesbahi.github.io/luxury-punks-anim/html/2119.html",
+  "attributes": [
+    {
+      "trait_type": "Primary Background",
+      "value": "Amber Glitch"
+    },
+    {
+      "trait_type": "Secondary Background",
+      "value": "Sky Grid"
+    },
+    {
+      "trait_type": "Skin Tone",
+      "value": "LEGENDARY: Metallic Bronze"
+    },
+    {
+      "trait_type": "Archetype Base",
+      "value": "Soft Female Profile"
+    },
+    {
+      "trait_type": "Gender",
+      "value": "female"
+    },
+    {
+      "trait_type": "Headwear",
+      "value": "None"
+    },
+    {
+      "trait_type": "Eyewear",
+      "value": "LEGENDARY: Cyber Dragon Gaze (Animated)"
+    },
+    {
+      "trait_type": "Facial Hair",
+      "value": "None"
+    },
+    {
+      "trait_type": "Lip Color",
+      "value": "Dark Purple Lips"
+    },
+    {
+      "trait_type": "Earring Set",
+      "value": "Emerald Stud"
+    },
+    {
+      "trait_type": "Neckwear",
+      "value": "Floating Chrome Band"
+    },
+    {
+      "trait_type": "Mouth Accessory",
+      "value": "Lime Glow Guard"
+    },
+    {
+      "trait_type": "Primary Clothing",
+      "value": "Diamond Corset"
+    },
+    {
+      "trait_type": "Secondary Clothing",
+      "value": "Nerdy Leather Chrome"
+    },
+    {
+      "trait_type": "Primary Watch",
+      "value": "Cyber Holograph"
+    },
+    {
+      "trait_type": "Secondary Watch",
+      "value": "Luxury Gold Watch"
+    },
+    {
+      "trait_type": "Hand Interaction",
+      "value": "Pointing Hand"
+    },
+    {
+      "trait_type": "Mental Activity",
+      "value": "Rapid Eye Twitch"
+    },
+    {
+      "trait_type": "Tier",
+      "value": "Common"
+    },
+    {
+      "trait_type": "Watch Case",
+      "value": "Scallop Shell"
+    },
+    {
+      "trait_type": "Watch Bezel",
+      "value": "Diamond Encrusted"
+    },
+    {
+      "trait_type": "Watch Dial",
+      "value": "Waffle (Tapisserie)"
+    },
+    {
+      "trait_type": "Watch Metal",
+      "value": "Rose Gold"
+    },
+    {
+      "trait_type": "Watch Face",
+      "value": "Burgundy"
+    }
+  ]
+}

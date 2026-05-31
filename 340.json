@@ -1,0 +1,105 @@
+{
+  "name": "Luxury Punks #340",
+  "description": "A high-end collection of luxury cybernetic punks with metallic assets.",
+  "image": "https://raw.githubusercontent.com/amormesbahi/luxury-punks-anim/main/images/340.svg",
+  "animation_url": "https://amormesbahi.github.io/luxury-punks-anim/html/340.html",
+  "external_url": "https://amormesbahi.github.io/luxury-punks-anim/html/340.html",
+  "attributes": [
+    {
+      "trait_type": "Primary Background",
+      "value": "Lime Glitch"
+    },
+    {
+      "trait_type": "Secondary Background",
+      "value": "Slate Pulse"
+    },
+    {
+      "trait_type": "Skin Tone",
+      "value": "Warm Olive"
+    },
+    {
+      "trait_type": "Archetype Base",
+      "value": "Soft Female Profile"
+    },
+    {
+      "trait_type": "Gender",
+      "value": "female"
+    },
+    {
+      "trait_type": "Headwear",
+      "value": "Magenta Pigtails"
+    },
+    {
+      "trait_type": "Eyewear",
+      "value": "None"
+    },
+    {
+      "trait_type": "Facial Hair",
+      "value": "None"
+    },
+    {
+      "trait_type": "Lip Color",
+      "value": "Ruby Red Lips"
+    },
+    {
+      "trait_type": "Earring Set",
+      "value": "Diamond Stud"
+    },
+    {
+      "trait_type": "Neckwear",
+      "value": "Dual Tone Twist"
+    },
+    {
+      "trait_type": "Mouth Accessory",
+      "value": "Rose Gold Cyber Mask"
+    },
+    {
+      "trait_type": "Primary Clothing",
+      "value": "Cyber Poncho"
+    },
+    {
+      "trait_type": "Secondary Clothing",
+      "value": "Cybernetic Suit"
+    },
+    {
+      "trait_type": "Primary Watch",
+      "value": "Royal Octagon"
+    },
+    {
+      "trait_type": "Secondary Watch",
+      "value": "Retro Digital Steel"
+    },
+    {
+      "trait_type": "Hand Interaction",
+      "value": "Pointing Hand"
+    },
+    {
+      "trait_type": "Mental Activity",
+      "value": "Rapid Eye Twitch"
+    },
+    {
+      "trait_type": "Tier",
+      "value": "Common"
+    },
+    {
+      "trait_type": "Watch Case",
+      "value": "Octagon Royal"
+    },
+    {
+      "trait_type": "Watch Bezel",
+      "value": "Fluted"
+    },
+    {
+      "trait_type": "Watch Dial",
+      "value": "Numerals"
+    },
+    {
+      "trait_type": "Watch Metal",
+      "value": "Stainless Steel"
+    },
+    {
+      "trait_type": "Watch Face",
+      "value": "Onyx Black"
+    }
+  ]
+}

@@ -1,0 +1,85 @@
+{
+  "name": "Legendary Punk #1011",
+  "description": "A high-end collection of luxury cybernetic punks with metallic assets.",
+  "image": "https://raw.githubusercontent.com/amormesbahi/luxury-punks-anim/main/images/1011.svg",
+  "animation_url": "https://amormesbahi.github.io/luxury-punks-anim/html/1011.html",
+  "external_url": "https://amormesbahi.github.io/luxury-punks-anim/html/1011.html",
+  "attributes": [
+    {
+      "trait_type": "Primary Background",
+      "value": "Static Noise #22"
+    },
+    {
+      "trait_type": "Secondary Background",
+      "value": "Magenta Pulse"
+    },
+    {
+      "trait_type": "Skin Tone",
+      "value": "Shadow Matter"
+    },
+    {
+      "trait_type": "Archetype Base",
+      "value": "Alien Profile"
+    },
+    {
+      "trait_type": "Gender",
+      "value": "male"
+    },
+    {
+      "trait_type": "Headwear",
+      "value": "Medusa Cables"
+    },
+    {
+      "trait_type": "Eyewear",
+      "value": "None"
+    },
+    {
+      "trait_type": "Facial Hair",
+      "value": "Clean Shaven"
+    },
+    {
+      "trait_type": "Lip Color",
+      "value": "None"
+    },
+    {
+      "trait_type": "Earring Set",
+      "value": "Ruby Tear"
+    },
+    {
+      "trait_type": "Neckwear",
+      "value": "Pearl Necklace"
+    },
+    {
+      "trait_type": "Mouth Accessory",
+      "value": "None"
+    },
+    {
+      "trait_type": "Primary Clothing",
+      "value": "Glass Fiber Moonlight"
+    },
+    {
+      "trait_type": "Secondary Clothing",
+      "value": "Crimson Jacket"
+    },
+    {
+      "trait_type": "Primary Watch",
+      "value": "LEGENDARY: Fusion Heart"
+    },
+    {
+      "trait_type": "Secondary Watch",
+      "value": "Oyster Professional"
+    },
+    {
+      "trait_type": "Hand Interaction",
+      "value": "Thumb Up"
+    },
+    {
+      "trait_type": "Mental Activity",
+      "value": "Active Smoker & Blinking"
+    },
+    {
+      "trait_type": "Tier",
+      "value": "Legendary"
+    }
+  ]
+}

@@ -1,0 +1,85 @@
+{
+  "name": "Luxury Punks #420",
+  "description": "A high-end collection of luxury cybernetic punks with metallic assets.",
+  "image": "https://raw.githubusercontent.com/amormesbahi/luxury-punks-anim/main/images/420.svg",
+  "animation_url": "https://amormesbahi.github.io/luxury-punks-anim/html/420.html",
+  "external_url": "https://amormesbahi.github.io/luxury-punks-anim/html/420.html",
+  "attributes": [
+    {
+      "trait_type": "Primary Background",
+      "value": "Rose Scanline"
+    },
+    {
+      "trait_type": "Secondary Background",
+      "value": "Cyan Wave"
+    },
+    {
+      "trait_type": "Skin Tone",
+      "value": "Alien Indigo"
+    },
+    {
+      "trait_type": "Archetype Base",
+      "value": "Sharp Angular Female"
+    },
+    {
+      "trait_type": "Gender",
+      "value": "female"
+    },
+    {
+      "trait_type": "Headwear",
+      "value": "Side Ponytail"
+    },
+    {
+      "trait_type": "Eyewear",
+      "value": "Pearl Browline Glasses"
+    },
+    {
+      "trait_type": "Facial Hair",
+      "value": "None"
+    },
+    {
+      "trait_type": "Lip Color",
+      "value": "None"
+    },
+    {
+      "trait_type": "Earring Set",
+      "value": "Emerald Stud"
+    },
+    {
+      "trait_type": "Neckwear",
+      "value": "Plasma Diamond Chain"
+    },
+    {
+      "trait_type": "Mouth Accessory",
+      "value": "None"
+    },
+    {
+      "trait_type": "Primary Clothing",
+      "value": "White Dress"
+    },
+    {
+      "trait_type": "Secondary Clothing",
+      "value": "Tactical Vest"
+    },
+    {
+      "trait_type": "Primary Watch",
+      "value": "None"
+    },
+    {
+      "trait_type": "Secondary Watch",
+      "value": "Random Custom Watch"
+    },
+    {
+      "trait_type": "Hand Interaction",
+      "value": "None"
+    },
+    {
+      "trait_type": "Mental Activity",
+      "value": "Scanning Cyber Laser"
+    },
+    {
+      "trait_type": "Tier",
+      "value": "Rare"
+    }
+  ]
+}

@@ -1,0 +1,85 @@
+{
+  "name": "Luxury Punks #1828",
+  "description": "A high-end collection of luxury cybernetic punks with metallic assets.",
+  "image": "https://raw.githubusercontent.com/amormesbahi/luxury-punks-anim/main/images/1828.svg",
+  "animation_url": "https://amormesbahi.github.io/luxury-punks-anim/html/1828.html",
+  "external_url": "https://amormesbahi.github.io/luxury-punks-anim/html/1828.html",
+  "attributes": [
+    {
+      "trait_type": "Primary Background",
+      "value": "Magenta Static"
+    },
+    {
+      "trait_type": "Secondary Background",
+      "value": "Rose Matrix"
+    },
+    {
+      "trait_type": "Skin Tone",
+      "value": "Pale Steel"
+    },
+    {
+      "trait_type": "Archetype Base",
+      "value": "Alien Female Profile"
+    },
+    {
+      "trait_type": "Gender",
+      "value": "female"
+    },
+    {
+      "trait_type": "Headwear",
+      "value": "Half-Shaved Undercut"
+    },
+    {
+      "trait_type": "Eyewear",
+      "value": "Sapphire Shield Visor"
+    },
+    {
+      "trait_type": "Facial Hair",
+      "value": "None"
+    },
+    {
+      "trait_type": "Lip Color",
+      "value": "Dark Purple Lips"
+    },
+    {
+      "trait_type": "Earring Set",
+      "value": "Ruby Tear"
+    },
+    {
+      "trait_type": "Neckwear",
+      "value": "Floating Onyx Chain"
+    },
+    {
+      "trait_type": "Mouth Accessory",
+      "value": "None"
+    },
+    {
+      "trait_type": "Primary Clothing",
+      "value": "Bronze Kimono"
+    },
+    {
+      "trait_type": "Secondary Clothing",
+      "value": "Shadow Cloak"
+    },
+    {
+      "trait_type": "Primary Watch",
+      "value": "None"
+    },
+    {
+      "trait_type": "Secondary Watch",
+      "value": "Oyster Professional"
+    },
+    {
+      "trait_type": "Hand Interaction",
+      "value": "None"
+    },
+    {
+      "trait_type": "Mental Activity",
+      "value": "Active Smoker & Blinking"
+    },
+    {
+      "trait_type": "Tier",
+      "value": "Common"
+    }
+  ]
+}

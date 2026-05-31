@@ -1,0 +1,85 @@
+{
+  "name": "Luxury Punks #510",
+  "description": "A high-end collection of luxury cybernetic punks with metallic assets.",
+  "image": "https://raw.githubusercontent.com/amormesbahi/luxury-punks-anim/main/images/510.svg",
+  "animation_url": "https://amormesbahi.github.io/luxury-punks-anim/html/510.html",
+  "external_url": "https://amormesbahi.github.io/luxury-punks-anim/html/510.html",
+  "attributes": [
+    {
+      "trait_type": "Primary Background",
+      "value": "Slate Wave"
+    },
+    {
+      "trait_type": "Secondary Background",
+      "value": "Slate Circuit"
+    },
+    {
+      "trait_type": "Skin Tone",
+      "value": "Zombie PVD"
+    },
+    {
+      "trait_type": "Archetype Base",
+      "value": "Sharp Angular Female"
+    },
+    {
+      "trait_type": "Gender",
+      "value": "female"
+    },
+    {
+      "trait_type": "Headwear",
+      "value": "None"
+    },
+    {
+      "trait_type": "Eyewear",
+      "value": "Gold Heartbeat Frames (Animated)"
+    },
+    {
+      "trait_type": "Facial Hair",
+      "value": "None"
+    },
+    {
+      "trait_type": "Lip Color",
+      "value": "Gold Plated Lips"
+    },
+    {
+      "trait_type": "Earring Set",
+      "value": "Gold Hoop"
+    },
+    {
+      "trait_type": "Neckwear",
+      "value": "Plasma Chrome Blade"
+    },
+    {
+      "trait_type": "Mouth Accessory",
+      "value": "Amethyst Gem Guard"
+    },
+    {
+      "trait_type": "Primary Clothing",
+      "value": "Blossom Lily White"
+    },
+    {
+      "trait_type": "Secondary Clothing",
+      "value": "Diamond Corset"
+    },
+    {
+      "trait_type": "Primary Watch",
+      "value": "None"
+    },
+    {
+      "trait_type": "Secondary Watch",
+      "value": "Cyber Holograph"
+    },
+    {
+      "trait_type": "Hand Interaction",
+      "value": "None"
+    },
+    {
+      "trait_type": "Mental Activity",
+      "value": "Active Smoker & Blinking"
+    },
+    {
+      "trait_type": "Tier",
+      "value": "Rare"
+    }
+  ]
+}

@@ -1,0 +1,85 @@
+{
+  "name": "Luxury Punks #1929",
+  "description": "A high-end collection of luxury cybernetic punks with metallic assets.",
+  "image": "https://raw.githubusercontent.com/amormesbahi/luxury-punks-anim/main/images/1929.svg",
+  "animation_url": "https://amormesbahi.github.io/luxury-punks-anim/html/1929.html",
+  "external_url": "https://amormesbahi.github.io/luxury-punks-anim/html/1929.html",
+  "attributes": [
+    {
+      "trait_type": "Primary Background",
+      "value": "Orange Circuit"
+    },
+    {
+      "trait_type": "Secondary Background",
+      "value": "Violet Orbit"
+    },
+    {
+      "trait_type": "Skin Tone",
+      "value": "Pale Steel"
+    },
+    {
+      "trait_type": "Archetype Base",
+      "value": "Sharp Angular Female"
+    },
+    {
+      "trait_type": "Gender",
+      "value": "female"
+    },
+    {
+      "trait_type": "Headwear",
+      "value": "None"
+    },
+    {
+      "trait_type": "Eyewear",
+      "value": "Standard Eye"
+    },
+    {
+      "trait_type": "Facial Hair",
+      "value": "None"
+    },
+    {
+      "trait_type": "Lip Color",
+      "value": "Dark Purple Lips"
+    },
+    {
+      "trait_type": "Earring Set",
+      "value": "Gold Hoop"
+    },
+    {
+      "trait_type": "Neckwear",
+      "value": "Floating Chrome Band"
+    },
+    {
+      "trait_type": "Mouth Accessory",
+      "value": "None"
+    },
+    {
+      "trait_type": "Primary Clothing",
+      "value": "Raincoat"
+    },
+    {
+      "trait_type": "Secondary Clothing",
+      "value": "Nerdy Leather Classic"
+    },
+    {
+      "trait_type": "Primary Watch",
+      "value": "None"
+    },
+    {
+      "trait_type": "Secondary Watch",
+      "value": "Royal Octagon"
+    },
+    {
+      "trait_type": "Hand Interaction",
+      "value": "None"
+    },
+    {
+      "trait_type": "Mental Activity",
+      "value": "Active Smoker & Blinking"
+    },
+    {
+      "trait_type": "Tier",
+      "value": "Common"
+    }
+  ]
+}

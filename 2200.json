@@ -1,0 +1,85 @@
+{
+  "name": "Legendary Punk #2200",
+  "description": "A high-end collection of luxury cybernetic punks with metallic assets.",
+  "image": "https://raw.githubusercontent.com/amormesbahi/luxury-punks-anim/main/images/2200.svg",
+  "animation_url": "https://amormesbahi.github.io/luxury-punks-anim/html/2200.html",
+  "external_url": "https://amormesbahi.github.io/luxury-punks-anim/html/2200.html",
+  "attributes": [
+    {
+      "trait_type": "Primary Background",
+      "value": "Nebula Flare #1"
+    },
+    {
+      "trait_type": "Secondary Background",
+      "value": "Cyan Wave"
+    },
+    {
+      "trait_type": "Skin Tone",
+      "value": "Cosmic Galaxy"
+    },
+    {
+      "trait_type": "Archetype Base",
+      "value": "Sharp Angular Female"
+    },
+    {
+      "trait_type": "Gender",
+      "value": "female"
+    },
+    {
+      "trait_type": "Headwear",
+      "value": "Legendary Spiky Hair"
+    },
+    {
+      "trait_type": "Eyewear",
+      "value": "LEGENDARY: Galactic Orbit Lens (Animated)"
+    },
+    {
+      "trait_type": "Facial Hair",
+      "value": "None"
+    },
+    {
+      "trait_type": "Lip Color",
+      "value": "Ruby Red Lips"
+    },
+    {
+      "trait_type": "Earring Set",
+      "value": "Gold Hoop"
+    },
+    {
+      "trait_type": "Neckwear",
+      "value": "Glitch Silver Scarf"
+    },
+    {
+      "trait_type": "Mouth Accessory",
+      "value": "None"
+    },
+    {
+      "trait_type": "Primary Clothing",
+      "value": "Denim Jacket"
+    },
+    {
+      "trait_type": "Secondary Clothing",
+      "value": "Trench Coat"
+    },
+    {
+      "trait_type": "Primary Watch",
+      "value": "LEGENDARY: Zenith Tourbillon"
+    },
+    {
+      "trait_type": "Secondary Watch",
+      "value": "Luxury Gold Watch"
+    },
+    {
+      "trait_type": "Hand Interaction",
+      "value": "Thumb Up"
+    },
+    {
+      "trait_type": "Mental Activity",
+      "value": "Scanning Cyber Laser"
+    },
+    {
+      "trait_type": "Tier",
+      "value": "Legendary"
+    }
+  ]
+}

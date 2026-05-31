@@ -1,0 +1,105 @@
+{
+  "name": "Luxury Punks #204",
+  "description": "A high-end collection of luxury cybernetic punks with metallic assets.",
+  "image": "https://raw.githubusercontent.com/amormesbahi/luxury-punks-anim/main/images/204.svg",
+  "animation_url": "https://amormesbahi.github.io/luxury-punks-anim/html/204.html",
+  "external_url": "https://amormesbahi.github.io/luxury-punks-anim/html/204.html",
+  "attributes": [
+    {
+      "trait_type": "Primary Background",
+      "value": "Sky Wave"
+    },
+    {
+      "trait_type": "Secondary Background",
+      "value": "Rose Pulse"
+    },
+    {
+      "trait_type": "Skin Tone",
+      "value": "LEGENDARY: Neon Plasma"
+    },
+    {
+      "trait_type": "Archetype Base",
+      "value": "Sharp Angular Female"
+    },
+    {
+      "trait_type": "Gender",
+      "value": "female"
+    },
+    {
+      "trait_type": "Headwear",
+      "value": "Messy Cyber Bob"
+    },
+    {
+      "trait_type": "Eyewear",
+      "value": "None"
+    },
+    {
+      "trait_type": "Facial Hair",
+      "value": "None"
+    },
+    {
+      "trait_type": "Lip Color",
+      "value": "None"
+    },
+    {
+      "trait_type": "Earring Set",
+      "value": "Diamond Chandelier"
+    },
+    {
+      "trait_type": "Neckwear",
+      "value": "Pulsing Cyber Croissant"
+    },
+    {
+      "trait_type": "Mouth Accessory",
+      "value": "Copper Steam Grille"
+    },
+    {
+      "trait_type": "Primary Clothing",
+      "value": "None"
+    },
+    {
+      "trait_type": "Secondary Clothing",
+      "value": "White Dress"
+    },
+    {
+      "trait_type": "Primary Watch",
+      "value": "Retro Digital Steel"
+    },
+    {
+      "trait_type": "Secondary Watch",
+      "value": "Luxury Gold Watch"
+    },
+    {
+      "trait_type": "Hand Interaction",
+      "value": "Thumb Up"
+    },
+    {
+      "trait_type": "Mental Activity",
+      "value": "Static Punk"
+    },
+    {
+      "trait_type": "Tier",
+      "value": "Common"
+    },
+    {
+      "trait_type": "Watch Case",
+      "value": "Square Tank"
+    },
+    {
+      "trait_type": "Watch Bezel",
+      "value": "Diamond Encrusted"
+    },
+    {
+      "trait_type": "Watch Dial",
+      "value": "Waffle (Tapisserie)"
+    },
+    {
+      "trait_type": "Watch Metal",
+      "value": "Stainless Steel"
+    },
+    {
+      "trait_type": "Watch Face",
+      "value": "Snow White"
+    }
+  ]
+}

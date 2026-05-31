@@ -1,0 +1,85 @@
+{
+  "name": "Legendary Punk #33",
+  "description": "A high-end collection of luxury cybernetic punks with metallic assets.",
+  "image": "https://raw.githubusercontent.com/amormesbahi/luxury-punks-anim/main/images/33.svg",
+  "animation_url": "https://amormesbahi.github.io/luxury-punks-anim/html/33.html",
+  "external_url": "https://amormesbahi.github.io/luxury-punks-anim/html/33.html",
+  "attributes": [
+    {
+      "trait_type": "Primary Background",
+      "value": "Carbon Fiber #34"
+    },
+    {
+      "trait_type": "Secondary Background",
+      "value": "Magenta Particles"
+    },
+    {
+      "trait_type": "Skin Tone",
+      "value": "Neon Skeleton"
+    },
+    {
+      "trait_type": "Archetype Base",
+      "value": "Heavy Ape Profile"
+    },
+    {
+      "trait_type": "Gender",
+      "value": "male"
+    },
+    {
+      "trait_type": "Headwear",
+      "value": "Legendary Spiky Hair"
+    },
+    {
+      "trait_type": "Eyewear",
+      "value": "LEGENDARY: Aurora Chrome Wraps"
+    },
+    {
+      "trait_type": "Facial Hair",
+      "value": "Clean Shaven"
+    },
+    {
+      "trait_type": "Lip Color",
+      "value": "None"
+    },
+    {
+      "trait_type": "Earring Set",
+      "value": "Gold Hoop"
+    },
+    {
+      "trait_type": "Neckwear",
+      "value": "Gold Thick Chain"
+    },
+    {
+      "trait_type": "Mouth Accessory",
+      "value": "None"
+    },
+    {
+      "trait_type": "Primary Clothing",
+      "value": "Hazard Suit"
+    },
+    {
+      "trait_type": "Secondary Clothing",
+      "value": "Flannel Jacket"
+    },
+    {
+      "trait_type": "Primary Watch",
+      "value": "LEGENDARY: Phantom Link"
+    },
+    {
+      "trait_type": "Secondary Watch",
+      "value": "Retro Digital Steel"
+    },
+    {
+      "trait_type": "Hand Interaction",
+      "value": "Hand Shake"
+    },
+    {
+      "trait_type": "Mental Activity",
+      "value": "Active Smoker & Blinking"
+    },
+    {
+      "trait_type": "Tier",
+      "value": "Legendary"
+    }
+  ]
+}

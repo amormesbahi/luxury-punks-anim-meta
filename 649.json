@@ -1,0 +1,85 @@
+{
+  "name": "Luxury Punks #649",
+  "description": "A high-end collection of luxury cybernetic punks with metallic assets.",
+  "image": "https://raw.githubusercontent.com/amormesbahi/luxury-punks-anim/main/images/649.svg",
+  "animation_url": "https://amormesbahi.github.io/luxury-punks-anim/html/649.html",
+  "external_url": "https://amormesbahi.github.io/luxury-punks-anim/html/649.html",
+  "attributes": [
+    {
+      "trait_type": "Primary Background",
+      "value": "Magenta Wave"
+    },
+    {
+      "trait_type": "Secondary Background",
+      "value": "Slate Wave"
+    },
+    {
+      "trait_type": "Skin Tone",
+      "value": "Warm Olive"
+    },
+    {
+      "trait_type": "Archetype Base",
+      "value": "Male Profile"
+    },
+    {
+      "trait_type": "Gender",
+      "value": "male"
+    },
+    {
+      "trait_type": "Headwear",
+      "value": "Cyber Pompadour"
+    },
+    {
+      "trait_type": "Eyewear",
+      "value": "None"
+    },
+    {
+      "trait_type": "Facial Hair",
+      "value": "Shadow Beard"
+    },
+    {
+      "trait_type": "Lip Color",
+      "value": "None"
+    },
+    {
+      "trait_type": "Earring Set",
+      "value": "None"
+    },
+    {
+      "trait_type": "Neckwear",
+      "value": "Tech-Knit Scarf"
+    },
+    {
+      "trait_type": "Mouth Accessory",
+      "value": "Rainbow Pulse Mask (Animated)"
+    },
+    {
+      "trait_type": "Primary Clothing",
+      "value": "Graphic Tee"
+    },
+    {
+      "trait_type": "Secondary Clothing",
+      "value": "Cyber Suit"
+    },
+    {
+      "trait_type": "Primary Watch",
+      "value": "None"
+    },
+    {
+      "trait_type": "Secondary Watch",
+      "value": "Royal Octagon"
+    },
+    {
+      "trait_type": "Hand Interaction",
+      "value": "None"
+    },
+    {
+      "trait_type": "Mental Activity",
+      "value": "Static Punk"
+    },
+    {
+      "trait_type": "Tier",
+      "value": "Common"
+    }
+  ]
+}

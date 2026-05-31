@@ -1,0 +1,85 @@
+{
+  "name": "Luxury Punks #2019",
+  "description": "A high-end collection of luxury cybernetic punks with metallic assets.",
+  "image": "https://raw.githubusercontent.com/amormesbahi/luxury-punks-anim/main/images/2019.svg",
+  "animation_url": "https://amormesbahi.github.io/luxury-punks-anim/html/2019.html",
+  "external_url": "https://amormesbahi.github.io/luxury-punks-anim/html/2019.html",
+  "attributes": [
+    {
+      "trait_type": "Primary Background",
+      "value": "Cyan Static"
+    },
+    {
+      "trait_type": "Secondary Background",
+      "value": "Amber Scanline"
+    },
+    {
+      "trait_type": "Skin Tone",
+      "value": "Rich Brown"
+    },
+    {
+      "trait_type": "Archetype Base",
+      "value": "Male Profile"
+    },
+    {
+      "trait_type": "Gender",
+      "value": "male"
+    },
+    {
+      "trait_type": "Headwear",
+      "value": "Silk Top Hat"
+    },
+    {
+      "trait_type": "Eyewear",
+      "value": "None"
+    },
+    {
+      "trait_type": "Facial Hair",
+      "value": "Chinstrap"
+    },
+    {
+      "trait_type": "Lip Color",
+      "value": "None"
+    },
+    {
+      "trait_type": "Earring Set",
+      "value": "Neon Ring"
+    },
+    {
+      "trait_type": "Neckwear",
+      "value": "Neon Quantum Scarf"
+    },
+    {
+      "trait_type": "Mouth Accessory",
+      "value": "Pulsing Core Respirator (Animated)"
+    },
+    {
+      "trait_type": "Primary Clothing",
+      "value": "Desert Poncho"
+    },
+    {
+      "trait_type": "Secondary Clothing",
+      "value": "Leather Muscle Sky"
+    },
+    {
+      "trait_type": "Primary Watch",
+      "value": "None"
+    },
+    {
+      "trait_type": "Secondary Watch",
+      "value": "Cyber Holograph"
+    },
+    {
+      "trait_type": "Hand Interaction",
+      "value": "None"
+    },
+    {
+      "trait_type": "Mental Activity",
+      "value": "Active Smoker & Blinking"
+    },
+    {
+      "trait_type": "Tier",
+      "value": "Common"
+    }
+  ]
+}

@@ -1,0 +1,85 @@
+{
+  "name": "Luxury Punks #1797",
+  "description": "A high-end collection of luxury cybernetic punks with metallic assets.",
+  "image": "https://raw.githubusercontent.com/amormesbahi/luxury-punks-anim/main/images/1797.svg",
+  "animation_url": "https://amormesbahi.github.io/luxury-punks-anim/html/1797.html",
+  "external_url": "https://amormesbahi.github.io/luxury-punks-anim/html/1797.html",
+  "attributes": [
+    {
+      "trait_type": "Primary Background",
+      "value": "Violet Wave"
+    },
+    {
+      "trait_type": "Secondary Background",
+      "value": "Cyan Particles"
+    },
+    {
+      "trait_type": "Skin Tone",
+      "value": "LEGENDARY: Cosmic Void"
+    },
+    {
+      "trait_type": "Archetype Base",
+      "value": "Male Profile"
+    },
+    {
+      "trait_type": "Gender",
+      "value": "male"
+    },
+    {
+      "trait_type": "Headwear",
+      "value": "Wild Spikes"
+    },
+    {
+      "trait_type": "Eyewear",
+      "value": "Platinum Half-Rim"
+    },
+    {
+      "trait_type": "Facial Hair",
+      "value": "Full Bushy Beard"
+    },
+    {
+      "trait_type": "Lip Color",
+      "value": "None"
+    },
+    {
+      "trait_type": "Earring Set",
+      "value": "Gold Hoop"
+    },
+    {
+      "trait_type": "Neckwear",
+      "value": "Ancient Jade Disc"
+    },
+    {
+      "trait_type": "Mouth Accessory",
+      "value": "None"
+    },
+    {
+      "trait_type": "Primary Clothing",
+      "value": "Glass Fiber Prototype"
+    },
+    {
+      "trait_type": "Secondary Clothing",
+      "value": "Mesh Shirt"
+    },
+    {
+      "trait_type": "Primary Watch",
+      "value": "None"
+    },
+    {
+      "trait_type": "Secondary Watch",
+      "value": "Oyster Professional"
+    },
+    {
+      "trait_type": "Hand Interaction",
+      "value": "None"
+    },
+    {
+      "trait_type": "Mental Activity",
+      "value": "Suspicious Squint"
+    },
+    {
+      "trait_type": "Tier",
+      "value": "Common"
+    }
+  ]
+}

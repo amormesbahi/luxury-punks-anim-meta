@@ -1,0 +1,105 @@
+{
+  "name": "Luxury Punks #1218",
+  "description": "A high-end collection of luxury cybernetic punks with metallic assets.",
+  "image": "https://raw.githubusercontent.com/amormesbahi/luxury-punks-anim/main/images/1218.svg",
+  "animation_url": "https://amormesbahi.github.io/luxury-punks-anim/html/1218.html",
+  "external_url": "https://amormesbahi.github.io/luxury-punks-anim/html/1218.html",
+  "attributes": [
+    {
+      "trait_type": "Primary Background",
+      "value": "Violet Matrix"
+    },
+    {
+      "trait_type": "Secondary Background",
+      "value": "Orange Scanline"
+    },
+    {
+      "trait_type": "Skin Tone",
+      "value": "Fair Light"
+    },
+    {
+      "trait_type": "Archetype Base",
+      "value": "Soft Female Profile"
+    },
+    {
+      "trait_type": "Gender",
+      "value": "female"
+    },
+    {
+      "trait_type": "Headwear",
+      "value": "Cybernetic Coil (Animated)"
+    },
+    {
+      "trait_type": "Eyewear",
+      "value": "Gold Butterfly Shades"
+    },
+    {
+      "trait_type": "Facial Hair",
+      "value": "None"
+    },
+    {
+      "trait_type": "Lip Color",
+      "value": "Ruby Red Lips"
+    },
+    {
+      "trait_type": "Earring Set",
+      "value": "Diamond Chandelier"
+    },
+    {
+      "trait_type": "Neckwear",
+      "value": "Holographic Aether Croissant"
+    },
+    {
+      "trait_type": "Mouth Accessory",
+      "value": "Rotating Gear Grate (Animated)"
+    },
+    {
+      "trait_type": "Primary Clothing",
+      "value": "White Suit"
+    },
+    {
+      "trait_type": "Secondary Clothing",
+      "value": "Neon Top"
+    },
+    {
+      "trait_type": "Primary Watch",
+      "value": "Luxury Gold Watch"
+    },
+    {
+      "trait_type": "Secondary Watch",
+      "value": "Cyber Holograph"
+    },
+    {
+      "trait_type": "Hand Interaction",
+      "value": "Hand Shake"
+    },
+    {
+      "trait_type": "Mental Activity",
+      "value": "Scanning Cyber Laser"
+    },
+    {
+      "trait_type": "Tier",
+      "value": "Rare"
+    },
+    {
+      "trait_type": "Watch Case",
+      "value": "Classic Round"
+    },
+    {
+      "trait_type": "Watch Bezel",
+      "value": "Baroque Ornate"
+    },
+    {
+      "trait_type": "Watch Dial",
+      "value": "Skeletal Engine"
+    },
+    {
+      "trait_type": "Watch Metal",
+      "value": "Yellow Gold"
+    },
+    {
+      "trait_type": "Watch Face",
+      "value": "Midnight Blue"
+    }
+  ]
+}

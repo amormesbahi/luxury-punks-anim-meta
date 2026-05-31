@@ -1,0 +1,85 @@
+{
+  "name": "Luxury Punks #467",
+  "description": "A high-end collection of luxury cybernetic punks with metallic assets.",
+  "image": "https://raw.githubusercontent.com/amormesbahi/luxury-punks-anim/main/images/467.svg",
+  "animation_url": "https://amormesbahi.github.io/luxury-punks-anim/html/467.html",
+  "external_url": "https://amormesbahi.github.io/luxury-punks-anim/html/467.html",
+  "attributes": [
+    {
+      "trait_type": "Primary Background",
+      "value": "Violet Wave"
+    },
+    {
+      "trait_type": "Secondary Background",
+      "value": "Sky Circuit"
+    },
+    {
+      "trait_type": "Skin Tone",
+      "value": "Ape Gold"
+    },
+    {
+      "trait_type": "Archetype Base",
+      "value": "Soft Female Profile"
+    },
+    {
+      "trait_type": "Gender",
+      "value": "female"
+    },
+    {
+      "trait_type": "Headwear",
+      "value": "Rainbow Circles"
+    },
+    {
+      "trait_type": "Eyewear",
+      "value": "Gold Heartbeat Frames (Animated)"
+    },
+    {
+      "trait_type": "Facial Hair",
+      "value": "None"
+    },
+    {
+      "trait_type": "Lip Color",
+      "value": "Neon Cyan Lips"
+    },
+    {
+      "trait_type": "Earring Set",
+      "value": "Diamond Stud"
+    },
+    {
+      "trait_type": "Neckwear",
+      "value": "Floating Chrome Chain"
+    },
+    {
+      "trait_type": "Mouth Accessory",
+      "value": "None"
+    },
+    {
+      "trait_type": "Primary Clothing",
+      "value": "Cyber Poncho"
+    },
+    {
+      "trait_type": "Secondary Clothing",
+      "value": "Nerdy Leather Neon"
+    },
+    {
+      "trait_type": "Primary Watch",
+      "value": "None"
+    },
+    {
+      "trait_type": "Secondary Watch",
+      "value": "Oyster Professional"
+    },
+    {
+      "trait_type": "Hand Interaction",
+      "value": "None"
+    },
+    {
+      "trait_type": "Mental Activity",
+      "value": "Active Smoker & Blinking"
+    },
+    {
+      "trait_type": "Tier",
+      "value": "Common"
+    }
+  ]
+}

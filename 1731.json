@@ -1,0 +1,105 @@
+{
+  "name": "Luxury Punks #1731",
+  "description": "A high-end collection of luxury cybernetic punks with metallic assets.",
+  "image": "https://raw.githubusercontent.com/amormesbahi/luxury-punks-anim/main/images/1731.svg",
+  "animation_url": "https://amormesbahi.github.io/luxury-punks-anim/html/1731.html",
+  "external_url": "https://amormesbahi.github.io/luxury-punks-anim/html/1731.html",
+  "attributes": [
+    {
+      "trait_type": "Primary Background",
+      "value": "Cyan Grid"
+    },
+    {
+      "trait_type": "Secondary Background",
+      "value": "Violet Wave"
+    },
+    {
+      "trait_type": "Skin Tone",
+      "value": "Rose Gold"
+    },
+    {
+      "trait_type": "Archetype Base",
+      "value": "Alien Profile"
+    },
+    {
+      "trait_type": "Gender",
+      "value": "male"
+    },
+    {
+      "trait_type": "Headwear",
+      "value": "Dreadlock Top"
+    },
+    {
+      "trait_type": "Eyewear",
+      "value": "None"
+    },
+    {
+      "trait_type": "Facial Hair",
+      "value": "Clean Shaven"
+    },
+    {
+      "trait_type": "Lip Color",
+      "value": "None"
+    },
+    {
+      "trait_type": "Earring Set",
+      "value": "None"
+    },
+    {
+      "trait_type": "Neckwear",
+      "value": "Silver Dogtags"
+    },
+    {
+      "trait_type": "Mouth Accessory",
+      "value": "None"
+    },
+    {
+      "trait_type": "Primary Clothing",
+      "value": "Winter Coat"
+    },
+    {
+      "trait_type": "Secondary Clothing",
+      "value": "Trench Coat"
+    },
+    {
+      "trait_type": "Primary Watch",
+      "value": "Cyber Holograph"
+    },
+    {
+      "trait_type": "Secondary Watch",
+      "value": "Oyster Professional"
+    },
+    {
+      "trait_type": "Hand Interaction",
+      "value": "Thumb Up"
+    },
+    {
+      "trait_type": "Mental Activity",
+      "value": "Scanning Cyber Laser"
+    },
+    {
+      "trait_type": "Tier",
+      "value": "Rare"
+    },
+    {
+      "trait_type": "Watch Case",
+      "value": "Scallop Shell"
+    },
+    {
+      "trait_type": "Watch Bezel",
+      "value": "Engraved Floral"
+    },
+    {
+      "trait_type": "Watch Dial",
+      "value": "Waffle (Tapisserie)"
+    },
+    {
+      "trait_type": "Watch Metal",
+      "value": "Rose Gold"
+    },
+    {
+      "trait_type": "Watch Face",
+      "value": "Snow White"
+    }
+  ]
+}

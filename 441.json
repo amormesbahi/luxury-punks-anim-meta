@@ -1,0 +1,85 @@
+{
+  "name": "Luxury Punks #441",
+  "description": "A high-end collection of luxury cybernetic punks with metallic assets.",
+  "image": "https://raw.githubusercontent.com/amormesbahi/luxury-punks-anim/main/images/441.svg",
+  "animation_url": "https://amormesbahi.github.io/luxury-punks-anim/html/441.html",
+  "external_url": "https://amormesbahi.github.io/luxury-punks-anim/html/441.html",
+  "attributes": [
+    {
+      "trait_type": "Primary Background",
+      "value": "Lime Static"
+    },
+    {
+      "trait_type": "Secondary Background",
+      "value": "Cyan Scanline"
+    },
+    {
+      "trait_type": "Skin Tone",
+      "value": "Zombie PVD"
+    },
+    {
+      "trait_type": "Archetype Base",
+      "value": "Alien Profile"
+    },
+    {
+      "trait_type": "Gender",
+      "value": "male"
+    },
+    {
+      "trait_type": "Headwear",
+      "value": "Slicked Back Onyx"
+    },
+    {
+      "trait_type": "Eyewear",
+      "value": "None"
+    },
+    {
+      "trait_type": "Facial Hair",
+      "value": "Full Bushy Beard"
+    },
+    {
+      "trait_type": "Lip Color",
+      "value": "None"
+    },
+    {
+      "trait_type": "Earring Set",
+      "value": "Gold Hoop"
+    },
+    {
+      "trait_type": "Neckwear",
+      "value": "Oxygen Filter Mask (Neck)"
+    },
+    {
+      "trait_type": "Mouth Accessory",
+      "value": "LEGENDARY: Liquid Diamond Drip (Animated)"
+    },
+    {
+      "trait_type": "Primary Clothing",
+      "value": "Midnight Suit"
+    },
+    {
+      "trait_type": "Secondary Clothing",
+      "value": "None"
+    },
+    {
+      "trait_type": "Primary Watch",
+      "value": "None"
+    },
+    {
+      "trait_type": "Secondary Watch",
+      "value": "Oyster Professional"
+    },
+    {
+      "trait_type": "Hand Interaction",
+      "value": "None"
+    },
+    {
+      "trait_type": "Mental Activity",
+      "value": "Active Smoker & Blinking"
+    },
+    {
+      "trait_type": "Tier",
+      "value": "Rare"
+    }
+  ]
+}

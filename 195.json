@@ -1,0 +1,105 @@
+{
+  "name": "Luxury Punks #195",
+  "description": "A high-end collection of luxury cybernetic punks with metallic assets.",
+  "image": "https://raw.githubusercontent.com/amormesbahi/luxury-punks-anim/main/images/195.svg",
+  "animation_url": "https://amormesbahi.github.io/luxury-punks-anim/html/195.html",
+  "external_url": "https://amormesbahi.github.io/luxury-punks-anim/html/195.html",
+  "attributes": [
+    {
+      "trait_type": "Primary Background",
+      "value": "Slate Matrix"
+    },
+    {
+      "trait_type": "Secondary Background",
+      "value": "Cyan Static"
+    },
+    {
+      "trait_type": "Skin Tone",
+      "value": "Natural Beige"
+    },
+    {
+      "trait_type": "Archetype Base",
+      "value": "Sharp Angular Female"
+    },
+    {
+      "trait_type": "Gender",
+      "value": "female"
+    },
+    {
+      "trait_type": "Headwear",
+      "value": "None"
+    },
+    {
+      "trait_type": "Eyewear",
+      "value": "None"
+    },
+    {
+      "trait_type": "Facial Hair",
+      "value": "None"
+    },
+    {
+      "trait_type": "Lip Color",
+      "value": "None"
+    },
+    {
+      "trait_type": "Earring Set",
+      "value": "Neon Ring"
+    },
+    {
+      "trait_type": "Neckwear",
+      "value": "Plasma Cyber Disc"
+    },
+    {
+      "trait_type": "Mouth Accessory",
+      "value": "Magenta Pulse Filter"
+    },
+    {
+      "trait_type": "Primary Clothing",
+      "value": "Velvet Top"
+    },
+    {
+      "trait_type": "Secondary Clothing",
+      "value": "Cyber Poncho"
+    },
+    {
+      "trait_type": "Primary Watch",
+      "value": "Luxury Gold Watch"
+    },
+    {
+      "trait_type": "Secondary Watch",
+      "value": "Random Custom Watch"
+    },
+    {
+      "trait_type": "Hand Interaction",
+      "value": "Thumb Up"
+    },
+    {
+      "trait_type": "Mental Activity",
+      "value": "Active Smoker & Blinking"
+    },
+    {
+      "trait_type": "Tier",
+      "value": "Rare"
+    },
+    {
+      "trait_type": "Watch Case",
+      "value": "Classic Round"
+    },
+    {
+      "trait_type": "Watch Bezel",
+      "value": "Fluted"
+    },
+    {
+      "trait_type": "Watch Dial",
+      "value": "Skeletal Engine"
+    },
+    {
+      "trait_type": "Watch Metal",
+      "value": "Yellow Gold"
+    },
+    {
+      "trait_type": "Watch Face",
+      "value": "Midnight Blue"
+    }
+  ]
+}

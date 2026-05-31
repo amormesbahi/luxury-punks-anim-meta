@@ -1,0 +1,105 @@
+{
+  "name": "Luxury Punks #658",
+  "description": "A high-end collection of luxury cybernetic punks with metallic assets.",
+  "image": "https://raw.githubusercontent.com/amormesbahi/luxury-punks-anim/main/images/658.svg",
+  "animation_url": "https://amormesbahi.github.io/luxury-punks-anim/html/658.html",
+  "external_url": "https://amormesbahi.github.io/luxury-punks-anim/html/658.html",
+  "attributes": [
+    {
+      "trait_type": "Primary Background",
+      "value": "Sky Pulse"
+    },
+    {
+      "trait_type": "Secondary Background",
+      "value": "Magenta Matrix"
+    },
+    {
+      "trait_type": "Skin Tone",
+      "value": "Fair Light"
+    },
+    {
+      "trait_type": "Archetype Base",
+      "value": "Male Profile"
+    },
+    {
+      "trait_type": "Gender",
+      "value": "male"
+    },
+    {
+      "trait_type": "Headwear",
+      "value": "Prismatic Shifting"
+    },
+    {
+      "trait_type": "Eyewear",
+      "value": "Standard Eye"
+    },
+    {
+      "trait_type": "Facial Hair",
+      "value": "Full Bushy Beard"
+    },
+    {
+      "trait_type": "Lip Color",
+      "value": "None"
+    },
+    {
+      "trait_type": "Earring Set",
+      "value": "Diamond Stud"
+    },
+    {
+      "trait_type": "Neckwear",
+      "value": "Plasma Cyber Scarf"
+    },
+    {
+      "trait_type": "Mouth Accessory",
+      "value": "Rainbow Pulse Mask (Animated)"
+    },
+    {
+      "trait_type": "Primary Clothing",
+      "value": "Neon Hoodie"
+    },
+    {
+      "trait_type": "Secondary Clothing",
+      "value": "None"
+    },
+    {
+      "trait_type": "Primary Watch",
+      "value": "Retro Digital Steel"
+    },
+    {
+      "trait_type": "Secondary Watch",
+      "value": "Luxury Gold Watch"
+    },
+    {
+      "trait_type": "Hand Interaction",
+      "value": "Pointing Hand"
+    },
+    {
+      "trait_type": "Mental Activity",
+      "value": "Active Smoker & Blinking"
+    },
+    {
+      "trait_type": "Tier",
+      "value": "Common"
+    },
+    {
+      "trait_type": "Watch Case",
+      "value": "Square Tank"
+    },
+    {
+      "trait_type": "Watch Bezel",
+      "value": "Engraved Floral"
+    },
+    {
+      "trait_type": "Watch Dial",
+      "value": "Honeycomb"
+    },
+    {
+      "trait_type": "Watch Metal",
+      "value": "Stainless Steel"
+    },
+    {
+      "trait_type": "Watch Face",
+      "value": "Snow White"
+    }
+  ]
+}

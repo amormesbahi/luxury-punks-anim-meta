@@ -1,0 +1,85 @@
+{
+  "name": "Luxury Punks #1486",
+  "description": "A high-end collection of luxury cybernetic punks with metallic assets.",
+  "image": "https://raw.githubusercontent.com/amormesbahi/luxury-punks-anim/main/images/1486.svg",
+  "animation_url": "https://amormesbahi.github.io/luxury-punks-anim/html/1486.html",
+  "external_url": "https://amormesbahi.github.io/luxury-punks-anim/html/1486.html",
+  "attributes": [
+    {
+      "trait_type": "Primary Background",
+      "value": "Lime Wave"
+    },
+    {
+      "trait_type": "Secondary Background",
+      "value": "Amber Static"
+    },
+    {
+      "trait_type": "Skin Tone",
+      "value": "LEGENDARY: Neon Plasma"
+    },
+    {
+      "trait_type": "Archetype Base",
+      "value": "Male Profile"
+    },
+    {
+      "trait_type": "Gender",
+      "value": "male"
+    },
+    {
+      "trait_type": "Headwear",
+      "value": "Toxic Leafs"
+    },
+    {
+      "trait_type": "Eyewear",
+      "value": "Standard Eye"
+    },
+    {
+      "trait_type": "Facial Hair",
+      "value": "Clean Shaven"
+    },
+    {
+      "trait_type": "Lip Color",
+      "value": "None"
+    },
+    {
+      "trait_type": "Earring Set",
+      "value": "Diamond Stud"
+    },
+    {
+      "trait_type": "Neckwear",
+      "value": "Gold Medallion"
+    },
+    {
+      "trait_type": "Mouth Accessory",
+      "value": "Copper Steam Grille"
+    },
+    {
+      "trait_type": "Primary Clothing",
+      "value": "Space Suit"
+    },
+    {
+      "trait_type": "Secondary Clothing",
+      "value": "Glass Fiber Toxic"
+    },
+    {
+      "trait_type": "Primary Watch",
+      "value": "None"
+    },
+    {
+      "trait_type": "Secondary Watch",
+      "value": "Oyster Professional"
+    },
+    {
+      "trait_type": "Hand Interaction",
+      "value": "None"
+    },
+    {
+      "trait_type": "Mental Activity",
+      "value": "Pulsing Iris (Hypnotic)"
+    },
+    {
+      "trait_type": "Tier",
+      "value": "Common"
+    }
+  ]
+}

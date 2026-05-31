@@ -1,0 +1,85 @@
+{
+  "name": "Legendary Punk #35",
+  "description": "A high-end collection of luxury cybernetic punks with metallic assets.",
+  "image": "https://raw.githubusercontent.com/amormesbahi/luxury-punks-anim/main/images/35.svg",
+  "animation_url": "https://amormesbahi.github.io/luxury-punks-anim/html/35.html",
+  "external_url": "https://amormesbahi.github.io/luxury-punks-anim/html/35.html",
+  "attributes": [
+    {
+      "trait_type": "Primary Background",
+      "value": "Diamond Dust #36"
+    },
+    {
+      "trait_type": "Secondary Background",
+      "value": "Magenta Glitch"
+    },
+    {
+      "trait_type": "Skin Tone",
+      "value": "Pure Gold"
+    },
+    {
+      "trait_type": "Archetype Base",
+      "value": "Sharp Angular Female"
+    },
+    {
+      "trait_type": "Gender",
+      "value": "female"
+    },
+    {
+      "trait_type": "Headwear",
+      "value": "Floating Orbs"
+    },
+    {
+      "trait_type": "Eyewear",
+      "value": "None"
+    },
+    {
+      "trait_type": "Facial Hair",
+      "value": "None"
+    },
+    {
+      "trait_type": "Lip Color",
+      "value": "Diamond Studded Lips"
+    },
+    {
+      "trait_type": "Earring Set",
+      "value": "None"
+    },
+    {
+      "trait_type": "Neckwear",
+      "value": "Cyber Sigil Pendant"
+    },
+    {
+      "trait_type": "Mouth Accessory",
+      "value": "None"
+    },
+    {
+      "trait_type": "Primary Clothing",
+      "value": "Wavy Ships Arctic"
+    },
+    {
+      "trait_type": "Secondary Clothing",
+      "value": "Cyber Poncho"
+    },
+    {
+      "trait_type": "Primary Watch",
+      "value": "LEGENDARY: Spectre Vision"
+    },
+    {
+      "trait_type": "Secondary Watch",
+      "value": "Luxury Gold Watch"
+    },
+    {
+      "trait_type": "Hand Interaction",
+      "value": "Pointing Hand"
+    },
+    {
+      "trait_type": "Mental Activity",
+      "value": "Static Punk"
+    },
+    {
+      "trait_type": "Tier",
+      "value": "Legendary"
+    }
+  ]
+}

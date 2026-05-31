@@ -1,0 +1,85 @@
+{
+  "name": "Legendary Punk #49",
+  "description": "A high-end collection of luxury cybernetic punks with metallic assets.",
+  "image": "https://raw.githubusercontent.com/amormesbahi/luxury-punks-anim/main/images/49.svg",
+  "animation_url": "https://amormesbahi.github.io/luxury-punks-anim/html/49.html",
+  "external_url": "https://amormesbahi.github.io/luxury-punks-anim/html/49.html",
+  "attributes": [
+    {
+      "trait_type": "Primary Background",
+      "value": "Deep Space #50"
+    },
+    {
+      "trait_type": "Secondary Background",
+      "value": "Sky Particles"
+    },
+    {
+      "trait_type": "Skin Tone",
+      "value": "Neon Skeleton"
+    },
+    {
+      "trait_type": "Archetype Base",
+      "value": "Sharp Angular Female"
+    },
+    {
+      "trait_type": "Gender",
+      "value": "female"
+    },
+    {
+      "trait_type": "Headwear",
+      "value": "Digital Horns"
+    },
+    {
+      "trait_type": "Eyewear",
+      "value": "None"
+    },
+    {
+      "trait_type": "Facial Hair",
+      "value": "None"
+    },
+    {
+      "trait_type": "Lip Color",
+      "value": "None"
+    },
+    {
+      "trait_type": "Earring Set",
+      "value": "Diamond Stud"
+    },
+    {
+      "trait_type": "Neckwear",
+      "value": "Neon Crystal Scarf"
+    },
+    {
+      "trait_type": "Mouth Accessory",
+      "value": "None"
+    },
+    {
+      "trait_type": "Primary Clothing",
+      "value": "Cyber Robe"
+    },
+    {
+      "trait_type": "Secondary Clothing",
+      "value": "Trench Coat"
+    },
+    {
+      "trait_type": "Primary Watch",
+      "value": "LEGENDARY: Ultra Violet"
+    },
+    {
+      "trait_type": "Secondary Watch",
+      "value": "Retro Digital Steel"
+    },
+    {
+      "trait_type": "Hand Interaction",
+      "value": "Thumb Up"
+    },
+    {
+      "trait_type": "Mental Activity",
+      "value": "Static Punk"
+    },
+    {
+      "trait_type": "Tier",
+      "value": "Legendary"
+    }
+  ]
+}

@@ -1,0 +1,105 @@
+{
+  "name": "Luxury Punks #1497",
+  "description": "A high-end collection of luxury cybernetic punks with metallic assets.",
+  "image": "https://raw.githubusercontent.com/amormesbahi/luxury-punks-anim/main/images/1497.svg",
+  "animation_url": "https://amormesbahi.github.io/luxury-punks-anim/html/1497.html",
+  "external_url": "https://amormesbahi.github.io/luxury-punks-anim/html/1497.html",
+  "attributes": [
+    {
+      "trait_type": "Primary Background",
+      "value": "Orange Glitch"
+    },
+    {
+      "trait_type": "Secondary Background",
+      "value": "Cyan Orbit"
+    },
+    {
+      "trait_type": "Skin Tone",
+      "value": "Fair Light"
+    },
+    {
+      "trait_type": "Archetype Base",
+      "value": "Male Profile"
+    },
+    {
+      "trait_type": "Gender",
+      "value": "male"
+    },
+    {
+      "trait_type": "Headwear",
+      "value": "LEGENDARY: Neon Rainbow Cascade"
+    },
+    {
+      "trait_type": "Eyewear",
+      "value": "None"
+    },
+    {
+      "trait_type": "Facial Hair",
+      "value": "Gold Trim Beard"
+    },
+    {
+      "trait_type": "Lip Color",
+      "value": "None"
+    },
+    {
+      "trait_type": "Earring Set",
+      "value": "Emerald Stud"
+    },
+    {
+      "trait_type": "Neckwear",
+      "value": "Floating Chrome Cord"
+    },
+    {
+      "trait_type": "Mouth Accessory",
+      "value": "Hyper-Drive Shield (Animated)"
+    },
+    {
+      "trait_type": "Primary Clothing",
+      "value": "Velvet Suit"
+    },
+    {
+      "trait_type": "Secondary Clothing",
+      "value": "Techwear Jacket"
+    },
+    {
+      "trait_type": "Primary Watch",
+      "value": "Retro Digital Steel"
+    },
+    {
+      "trait_type": "Secondary Watch",
+      "value": "Oyster Professional"
+    },
+    {
+      "trait_type": "Hand Interaction",
+      "value": "Pointing Hand"
+    },
+    {
+      "trait_type": "Mental Activity",
+      "value": "Static Punk"
+    },
+    {
+      "trait_type": "Tier",
+      "value": "Common"
+    },
+    {
+      "trait_type": "Watch Case",
+      "value": "Square Tank"
+    },
+    {
+      "trait_type": "Watch Bezel",
+      "value": "GMT Split"
+    },
+    {
+      "trait_type": "Watch Dial",
+      "value": "Carbon Fiber"
+    },
+    {
+      "trait_type": "Watch Metal",
+      "value": "Stainless Steel"
+    },
+    {
+      "trait_type": "Watch Face",
+      "value": "Snow White"
+    }
+  ]
+}

@@ -1,0 +1,85 @@
+{
+  "name": "Luxury Punks #288",
+  "description": "A high-end collection of luxury cybernetic punks with metallic assets.",
+  "image": "https://raw.githubusercontent.com/amormesbahi/luxury-punks-anim/main/images/288.svg",
+  "animation_url": "https://amormesbahi.github.io/luxury-punks-anim/html/288.html",
+  "external_url": "https://amormesbahi.github.io/luxury-punks-anim/html/288.html",
+  "attributes": [
+    {
+      "trait_type": "Primary Background",
+      "value": "Sky Pulse"
+    },
+    {
+      "trait_type": "Secondary Background",
+      "value": "Amber Scanline"
+    },
+    {
+      "trait_type": "Skin Tone",
+      "value": "Rich Brown"
+    },
+    {
+      "trait_type": "Archetype Base",
+      "value": "Soft Female Profile"
+    },
+    {
+      "trait_type": "Gender",
+      "value": "female"
+    },
+    {
+      "trait_type": "Headwear",
+      "value": "Holographic Curls (Animated)"
+    },
+    {
+      "trait_type": "Eyewear",
+      "value": "Pearl Browline Glasses"
+    },
+    {
+      "trait_type": "Facial Hair",
+      "value": "None"
+    },
+    {
+      "trait_type": "Lip Color",
+      "value": "Gold Plated Lips"
+    },
+    {
+      "trait_type": "Earring Set",
+      "value": "None"
+    },
+    {
+      "trait_type": "Neckwear",
+      "value": "Ruby Heart Locket"
+    },
+    {
+      "trait_type": "Mouth Accessory",
+      "value": "None"
+    },
+    {
+      "trait_type": "Primary Clothing",
+      "value": "Royal Gown"
+    },
+    {
+      "trait_type": "Secondary Clothing",
+      "value": "Nerdy Leather Tech"
+    },
+    {
+      "trait_type": "Primary Watch",
+      "value": "None"
+    },
+    {
+      "trait_type": "Secondary Watch",
+      "value": "Luxury Gold Watch"
+    },
+    {
+      "trait_type": "Hand Interaction",
+      "value": "None"
+    },
+    {
+      "trait_type": "Mental Activity",
+      "value": "Rapid Eye Twitch"
+    },
+    {
+      "trait_type": "Tier",
+      "value": "Common"
+    }
+  ]
+}

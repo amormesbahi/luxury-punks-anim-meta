@@ -1,0 +1,85 @@
+{
+  "name": "Luxury Punks #458",
+  "description": "A high-end collection of luxury cybernetic punks with metallic assets.",
+  "image": "https://raw.githubusercontent.com/amormesbahi/luxury-punks-anim/main/images/458.svg",
+  "animation_url": "https://amormesbahi.github.io/luxury-punks-anim/html/458.html",
+  "external_url": "https://amormesbahi.github.io/luxury-punks-anim/html/458.html",
+  "attributes": [
+    {
+      "trait_type": "Primary Background",
+      "value": "Slate Circuit"
+    },
+    {
+      "trait_type": "Secondary Background",
+      "value": "Orange Glitch"
+    },
+    {
+      "trait_type": "Skin Tone",
+      "value": "Alien Indigo"
+    },
+    {
+      "trait_type": "Archetype Base",
+      "value": "Soft Female Profile"
+    },
+    {
+      "trait_type": "Gender",
+      "value": "female"
+    },
+    {
+      "trait_type": "Headwear",
+      "value": "LEGENDARY: Prismatic Curl Storm"
+    },
+    {
+      "trait_type": "Eyewear",
+      "value": "Pulsing Diamond Rounds (Animated)"
+    },
+    {
+      "trait_type": "Facial Hair",
+      "value": "None"
+    },
+    {
+      "trait_type": "Lip Color",
+      "value": "Dark Purple Lips"
+    },
+    {
+      "trait_type": "Earring Set",
+      "value": "Ruby Tear"
+    },
+    {
+      "trait_type": "Neckwear",
+      "value": "Silver Skull Pendant"
+    },
+    {
+      "trait_type": "Mouth Accessory",
+      "value": "Liquid Gold Filter (Animated)"
+    },
+    {
+      "trait_type": "Primary Clothing",
+      "value": "Velvet Gown"
+    },
+    {
+      "trait_type": "Secondary Clothing",
+      "value": "Crimson Gown"
+    },
+    {
+      "trait_type": "Primary Watch",
+      "value": "None"
+    },
+    {
+      "trait_type": "Secondary Watch",
+      "value": "Oyster Professional"
+    },
+    {
+      "trait_type": "Hand Interaction",
+      "value": "None"
+    },
+    {
+      "trait_type": "Mental Activity",
+      "value": "Static Punk"
+    },
+    {
+      "trait_type": "Tier",
+      "value": "Rare"
+    }
+  ]
+}

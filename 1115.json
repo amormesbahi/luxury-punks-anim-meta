@@ -1,0 +1,85 @@
+{
+  "name": "Luxury Punks #1115",
+  "description": "A high-end collection of luxury cybernetic punks with metallic assets.",
+  "image": "https://raw.githubusercontent.com/amormesbahi/luxury-punks-anim/main/images/1115.svg",
+  "animation_url": "https://amormesbahi.github.io/luxury-punks-anim/html/1115.html",
+  "external_url": "https://amormesbahi.github.io/luxury-punks-anim/html/1115.html",
+  "attributes": [
+    {
+      "trait_type": "Primary Background",
+      "value": "Violet Wave"
+    },
+    {
+      "trait_type": "Secondary Background",
+      "value": "Magenta Scanline"
+    },
+    {
+      "trait_type": "Skin Tone",
+      "value": "LEGENDARY: Metallic Bronze"
+    },
+    {
+      "trait_type": "Archetype Base",
+      "value": "Alien Profile"
+    },
+    {
+      "trait_type": "Gender",
+      "value": "male"
+    },
+    {
+      "trait_type": "Headwear",
+      "value": "Aether Shifting"
+    },
+    {
+      "trait_type": "Eyewear",
+      "value": "LEGENDARY: Hyper-Pulse Laser Eyes (Animated)"
+    },
+    {
+      "trait_type": "Facial Hair",
+      "value": "Gold Trim Beard"
+    },
+    {
+      "trait_type": "Lip Color",
+      "value": "None"
+    },
+    {
+      "trait_type": "Earring Set",
+      "value": "Emerald Stud"
+    },
+    {
+      "trait_type": "Neckwear",
+      "value": "Animated Aether Choker"
+    },
+    {
+      "trait_type": "Mouth Accessory",
+      "value": "Pearl Round Guard"
+    },
+    {
+      "trait_type": "Primary Clothing",
+      "value": "Leather Jacket"
+    },
+    {
+      "trait_type": "Secondary Clothing",
+      "value": "Brick Domino Blue"
+    },
+    {
+      "trait_type": "Primary Watch",
+      "value": "None"
+    },
+    {
+      "trait_type": "Secondary Watch",
+      "value": "Retro Digital Steel"
+    },
+    {
+      "trait_type": "Hand Interaction",
+      "value": "None"
+    },
+    {
+      "trait_type": "Mental Activity",
+      "value": "Scanning Cyber Laser"
+    },
+    {
+      "trait_type": "Tier",
+      "value": "Rare"
+    }
+  ]
+}

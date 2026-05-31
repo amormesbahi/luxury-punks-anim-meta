@@ -1,0 +1,85 @@
+{
+  "name": "Luxury Punks #1425",
+  "description": "A high-end collection of luxury cybernetic punks with metallic assets.",
+  "image": "https://raw.githubusercontent.com/amormesbahi/luxury-punks-anim/main/images/1425.svg",
+  "animation_url": "https://amormesbahi.github.io/luxury-punks-anim/html/1425.html",
+  "external_url": "https://amormesbahi.github.io/luxury-punks-anim/html/1425.html",
+  "attributes": [
+    {
+      "trait_type": "Primary Background",
+      "value": "Magenta Orbit"
+    },
+    {
+      "trait_type": "Secondary Background",
+      "value": "Orange Wave"
+    },
+    {
+      "trait_type": "Skin Tone",
+      "value": "LEGENDARY: Cosmic Void"
+    },
+    {
+      "trait_type": "Archetype Base",
+      "value": "Soft Female Profile"
+    },
+    {
+      "trait_type": "Gender",
+      "value": "female"
+    },
+    {
+      "trait_type": "Headwear",
+      "value": "Crimson High Bun"
+    },
+    {
+      "trait_type": "Eyewear",
+      "value": "Neon Glow Aviators (Animated)"
+    },
+    {
+      "trait_type": "Facial Hair",
+      "value": "None"
+    },
+    {
+      "trait_type": "Lip Color",
+      "value": "None"
+    },
+    {
+      "trait_type": "Earring Set",
+      "value": "Neon Ring"
+    },
+    {
+      "trait_type": "Neckwear",
+      "value": "Glitch Carbon Blade"
+    },
+    {
+      "trait_type": "Mouth Accessory",
+      "value": "Pulsing Core Respirator (Animated)"
+    },
+    {
+      "trait_type": "Primary Clothing",
+      "value": "Neon Top"
+    },
+    {
+      "trait_type": "Secondary Clothing",
+      "value": "Cyber Robe"
+    },
+    {
+      "trait_type": "Primary Watch",
+      "value": "None"
+    },
+    {
+      "trait_type": "Secondary Watch",
+      "value": "Retro Digital Steel"
+    },
+    {
+      "trait_type": "Hand Interaction",
+      "value": "None"
+    },
+    {
+      "trait_type": "Mental Activity",
+      "value": "Scanning Cyber Laser"
+    },
+    {
+      "trait_type": "Tier",
+      "value": "Rare"
+    }
+  ]
+}

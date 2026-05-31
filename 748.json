@@ -1,0 +1,85 @@
+{
+  "name": "Luxury Punks #748",
+  "description": "A high-end collection of luxury cybernetic punks with metallic assets.",
+  "image": "https://raw.githubusercontent.com/amormesbahi/luxury-punks-anim/main/images/748.svg",
+  "animation_url": "https://amormesbahi.github.io/luxury-punks-anim/html/748.html",
+  "external_url": "https://amormesbahi.github.io/luxury-punks-anim/html/748.html",
+  "attributes": [
+    {
+      "trait_type": "Primary Background",
+      "value": "Sky Glitch"
+    },
+    {
+      "trait_type": "Secondary Background",
+      "value": "Cyan Wave"
+    },
+    {
+      "trait_type": "Skin Tone",
+      "value": "Copper Alloy"
+    },
+    {
+      "trait_type": "Archetype Base",
+      "value": "Alien Female Profile"
+    },
+    {
+      "trait_type": "Gender",
+      "value": "female"
+    },
+    {
+      "trait_type": "Headwear",
+      "value": "Quantum Buzzcut (Animated)"
+    },
+    {
+      "trait_type": "Eyewear",
+      "value": "Rainbow Prism Shades (Animated)"
+    },
+    {
+      "trait_type": "Facial Hair",
+      "value": "None"
+    },
+    {
+      "trait_type": "Lip Color",
+      "value": "Neon Cyan Lips"
+    },
+    {
+      "trait_type": "Earring Set",
+      "value": "Gold Hoop"
+    },
+    {
+      "trait_type": "Neckwear",
+      "value": "Gold Medallion"
+    },
+    {
+      "trait_type": "Mouth Accessory",
+      "value": "Sapphire Glass Shell"
+    },
+    {
+      "trait_type": "Primary Clothing",
+      "value": "Gold Kimono"
+    },
+    {
+      "trait_type": "Secondary Clothing",
+      "value": "Velvet Top"
+    },
+    {
+      "trait_type": "Primary Watch",
+      "value": "None"
+    },
+    {
+      "trait_type": "Secondary Watch",
+      "value": "Random Custom Watch"
+    },
+    {
+      "trait_type": "Hand Interaction",
+      "value": "None"
+    },
+    {
+      "trait_type": "Mental Activity",
+      "value": "Scanning Cyber Laser"
+    },
+    {
+      "trait_type": "Tier",
+      "value": "Rare"
+    }
+  ]
+}

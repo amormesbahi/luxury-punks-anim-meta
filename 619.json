@@ -1,0 +1,85 @@
+{
+  "name": "Luxury Punks #619",
+  "description": "A high-end collection of luxury cybernetic punks with metallic assets.",
+  "image": "https://raw.githubusercontent.com/amormesbahi/luxury-punks-anim/main/images/619.svg",
+  "animation_url": "https://amormesbahi.github.io/luxury-punks-anim/html/619.html",
+  "external_url": "https://amormesbahi.github.io/luxury-punks-anim/html/619.html",
+  "attributes": [
+    {
+      "trait_type": "Primary Background",
+      "value": "Magenta Scanline"
+    },
+    {
+      "trait_type": "Secondary Background",
+      "value": "Indigo Wave"
+    },
+    {
+      "trait_type": "Skin Tone",
+      "value": "Glacier Blue"
+    },
+    {
+      "trait_type": "Archetype Base",
+      "value": "Male Profile"
+    },
+    {
+      "trait_type": "Gender",
+      "value": "male"
+    },
+    {
+      "trait_type": "Headwear",
+      "value": "None"
+    },
+    {
+      "trait_type": "Eyewear",
+      "value": "Standard Eye"
+    },
+    {
+      "trait_type": "Facial Hair",
+      "value": "Clean Shaven"
+    },
+    {
+      "trait_type": "Lip Color",
+      "value": "None"
+    },
+    {
+      "trait_type": "Earring Set",
+      "value": "Gold Hoop"
+    },
+    {
+      "trait_type": "Neckwear",
+      "value": "Pearl Necklace"
+    },
+    {
+      "trait_type": "Mouth Accessory",
+      "value": "None"
+    },
+    {
+      "trait_type": "Primary Clothing",
+      "value": "Obsidian Armor"
+    },
+    {
+      "trait_type": "Secondary Clothing",
+      "value": "Bronze Chainmail"
+    },
+    {
+      "trait_type": "Primary Watch",
+      "value": "None"
+    },
+    {
+      "trait_type": "Secondary Watch",
+      "value": "Retro Digital Steel"
+    },
+    {
+      "trait_type": "Hand Interaction",
+      "value": "None"
+    },
+    {
+      "trait_type": "Mental Activity",
+      "value": "Scanning Cyber Laser"
+    },
+    {
+      "trait_type": "Tier",
+      "value": "Rare"
+    }
+  ]
+}

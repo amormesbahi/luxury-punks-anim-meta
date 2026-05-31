@@ -1,0 +1,85 @@
+{
+  "name": "Luxury Punks #1981",
+  "description": "A high-end collection of luxury cybernetic punks with metallic assets.",
+  "image": "https://raw.githubusercontent.com/amormesbahi/luxury-punks-anim/main/images/1981.svg",
+  "animation_url": "https://amormesbahi.github.io/luxury-punks-anim/html/1981.html",
+  "external_url": "https://amormesbahi.github.io/luxury-punks-anim/html/1981.html",
+  "attributes": [
+    {
+      "trait_type": "Primary Background",
+      "value": "Orange Pulse"
+    },
+    {
+      "trait_type": "Secondary Background",
+      "value": "Lime Grid"
+    },
+    {
+      "trait_type": "Skin Tone",
+      "value": "Deep Mocha"
+    },
+    {
+      "trait_type": "Archetype Base",
+      "value": "Sharp Angular Female"
+    },
+    {
+      "trait_type": "Gender",
+      "value": "female"
+    },
+    {
+      "trait_type": "Headwear",
+      "value": "Holographic Blooming Flowers"
+    },
+    {
+      "trait_type": "Eyewear",
+      "value": "None"
+    },
+    {
+      "trait_type": "Facial Hair",
+      "value": "None"
+    },
+    {
+      "trait_type": "Lip Color",
+      "value": "Dark Purple Lips"
+    },
+    {
+      "trait_type": "Earring Set",
+      "value": "Neon Ring"
+    },
+    {
+      "trait_type": "Neckwear",
+      "value": "Neon Gold Chain"
+    },
+    {
+      "trait_type": "Mouth Accessory",
+      "value": "Glitch Diamond Shield (Animated)"
+    },
+    {
+      "trait_type": "Primary Clothing",
+      "value": "Glowing Dress"
+    },
+    {
+      "trait_type": "Secondary Clothing",
+      "value": "Holographic Crop Top"
+    },
+    {
+      "trait_type": "Primary Watch",
+      "value": "None"
+    },
+    {
+      "trait_type": "Secondary Watch",
+      "value": "Random Custom Watch"
+    },
+    {
+      "trait_type": "Hand Interaction",
+      "value": "None"
+    },
+    {
+      "trait_type": "Mental Activity",
+      "value": "Active Smoker & Blinking"
+    },
+    {
+      "trait_type": "Tier",
+      "value": "Common"
+    }
+  ]
+}

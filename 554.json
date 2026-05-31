@@ -1,0 +1,85 @@
+{
+  "name": "Luxury Punks #554",
+  "description": "A high-end collection of luxury cybernetic punks with metallic assets.",
+  "image": "https://raw.githubusercontent.com/amormesbahi/luxury-punks-anim/main/images/554.svg",
+  "animation_url": "https://amormesbahi.github.io/luxury-punks-anim/html/554.html",
+  "external_url": "https://amormesbahi.github.io/luxury-punks-anim/html/554.html",
+  "attributes": [
+    {
+      "trait_type": "Primary Background",
+      "value": "Amber Pulse"
+    },
+    {
+      "trait_type": "Secondary Background",
+      "value": "Indigo Orbit"
+    },
+    {
+      "trait_type": "Skin Tone",
+      "value": "Rich Brown"
+    },
+    {
+      "trait_type": "Archetype Base",
+      "value": "Sharp Angular Female"
+    },
+    {
+      "trait_type": "Gender",
+      "value": "female"
+    },
+    {
+      "trait_type": "Headwear",
+      "value": "Rainbow Blooming Flowers"
+    },
+    {
+      "trait_type": "Eyewear",
+      "value": "Diamond Encrusted Aviators"
+    },
+    {
+      "trait_type": "Facial Hair",
+      "value": "None"
+    },
+    {
+      "trait_type": "Lip Color",
+      "value": "Dark Purple Lips"
+    },
+    {
+      "trait_type": "Earring Set",
+      "value": "Onyx Spike"
+    },
+    {
+      "trait_type": "Neckwear",
+      "value": "Holographic Band"
+    },
+    {
+      "trait_type": "Mouth Accessory",
+      "value": "Opal Shimmer Shield"
+    },
+    {
+      "trait_type": "Primary Clothing",
+      "value": "Mecha Armor"
+    },
+    {
+      "trait_type": "Secondary Clothing",
+      "value": "White Dress"
+    },
+    {
+      "trait_type": "Primary Watch",
+      "value": "None"
+    },
+    {
+      "trait_type": "Secondary Watch",
+      "value": "Oyster Professional"
+    },
+    {
+      "trait_type": "Hand Interaction",
+      "value": "None"
+    },
+    {
+      "trait_type": "Mental Activity",
+      "value": "Static Punk"
+    },
+    {
+      "trait_type": "Tier",
+      "value": "Common"
+    }
+  ]
+}

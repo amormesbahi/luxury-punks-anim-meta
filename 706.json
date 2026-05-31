@@ -1,0 +1,85 @@
+{
+  "name": "Luxury Punks #706",
+  "description": "A high-end collection of luxury cybernetic punks with metallic assets.",
+  "image": "https://raw.githubusercontent.com/amormesbahi/luxury-punks-anim/main/images/706.svg",
+  "animation_url": "https://amormesbahi.github.io/luxury-punks-anim/html/706.html",
+  "external_url": "https://amormesbahi.github.io/luxury-punks-anim/html/706.html",
+  "attributes": [
+    {
+      "trait_type": "Primary Background",
+      "value": "Violet Circuit"
+    },
+    {
+      "trait_type": "Secondary Background",
+      "value": "Violet Static"
+    },
+    {
+      "trait_type": "Skin Tone",
+      "value": "LEGENDARY: Neon Plasma"
+    },
+    {
+      "trait_type": "Archetype Base",
+      "value": "Sharp Angular Female"
+    },
+    {
+      "trait_type": "Gender",
+      "value": "female"
+    },
+    {
+      "trait_type": "Headwear",
+      "value": "None"
+    },
+    {
+      "trait_type": "Eyewear",
+      "value": "None"
+    },
+    {
+      "trait_type": "Facial Hair",
+      "value": "None"
+    },
+    {
+      "trait_type": "Lip Color",
+      "value": "Ruby Red Lips"
+    },
+    {
+      "trait_type": "Earring Set",
+      "value": "Ruby Tear"
+    },
+    {
+      "trait_type": "Neckwear",
+      "value": "Animated Ruby Wrap"
+    },
+    {
+      "trait_type": "Mouth Accessory",
+      "value": "Pulsing Core Respirator (Animated)"
+    },
+    {
+      "trait_type": "Primary Clothing",
+      "value": "Nerdy Leather Gold"
+    },
+    {
+      "trait_type": "Secondary Clothing",
+      "value": "Crimson Gown"
+    },
+    {
+      "trait_type": "Primary Watch",
+      "value": "None"
+    },
+    {
+      "trait_type": "Secondary Watch",
+      "value": "Oyster Professional"
+    },
+    {
+      "trait_type": "Hand Interaction",
+      "value": "None"
+    },
+    {
+      "trait_type": "Mental Activity",
+      "value": "Scanning Cyber Laser"
+    },
+    {
+      "trait_type": "Tier",
+      "value": "Rare"
+    }
+  ]
+}

@@ -1,0 +1,85 @@
+{
+  "name": "Legendary Punk #838",
+  "description": "A high-end collection of luxury cybernetic punks with metallic assets.",
+  "image": "https://raw.githubusercontent.com/amormesbahi/luxury-punks-anim/main/images/838.svg",
+  "animation_url": "https://amormesbahi.github.io/luxury-punks-anim/html/838.html",
+  "external_url": "https://amormesbahi.github.io/luxury-punks-anim/html/838.html",
+  "attributes": [
+    {
+      "trait_type": "Primary Background",
+      "value": "Blockchain #69"
+    },
+    {
+      "trait_type": "Secondary Background",
+      "value": "Slate Static"
+    },
+    {
+      "trait_type": "Skin Tone",
+      "value": "Shadow Matter"
+    },
+    {
+      "trait_type": "Archetype Base",
+      "value": "Soft Female Profile"
+    },
+    {
+      "trait_type": "Gender",
+      "value": "female"
+    },
+    {
+      "trait_type": "Headwear",
+      "value": "Medusa Cables"
+    },
+    {
+      "trait_type": "Eyewear",
+      "value": "None"
+    },
+    {
+      "trait_type": "Facial Hair",
+      "value": "None"
+    },
+    {
+      "trait_type": "Lip Color",
+      "value": "Neon Cyan Lips"
+    },
+    {
+      "trait_type": "Earring Set",
+      "value": "Gold Hoop"
+    },
+    {
+      "trait_type": "Neckwear",
+      "value": "Bio-Luminescent Cord"
+    },
+    {
+      "trait_type": "Mouth Accessory",
+      "value": "Neon X-Scan Shield (Animated)"
+    },
+    {
+      "trait_type": "Primary Clothing",
+      "value": "Blossom Lily Neon"
+    },
+    {
+      "trait_type": "Secondary Clothing",
+      "value": "Diamond Dress"
+    },
+    {
+      "trait_type": "Primary Watch",
+      "value": "LEGENDARY: Lunar Cycle"
+    },
+    {
+      "trait_type": "Secondary Watch",
+      "value": "Luxury Gold Watch"
+    },
+    {
+      "trait_type": "Hand Interaction",
+      "value": "Hand Shake"
+    },
+    {
+      "trait_type": "Mental Activity",
+      "value": "Active Smoker & Blinking"
+    },
+    {
+      "trait_type": "Tier",
+      "value": "Legendary"
+    }
+  ]
+}

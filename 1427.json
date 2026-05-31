@@ -1,0 +1,85 @@
+{
+  "name": "Luxury Punks #1427",
+  "description": "A high-end collection of luxury cybernetic punks with metallic assets.",
+  "image": "https://raw.githubusercontent.com/amormesbahi/luxury-punks-anim/main/images/1427.svg",
+  "animation_url": "https://amormesbahi.github.io/luxury-punks-anim/html/1427.html",
+  "external_url": "https://amormesbahi.github.io/luxury-punks-anim/html/1427.html",
+  "attributes": [
+    {
+      "trait_type": "Primary Background",
+      "value": "Sky Orbit"
+    },
+    {
+      "trait_type": "Secondary Background",
+      "value": "Violet Circuit"
+    },
+    {
+      "trait_type": "Skin Tone",
+      "value": "LEGENDARY: Cosmic Void"
+    },
+    {
+      "trait_type": "Archetype Base",
+      "value": "Male Profile"
+    },
+    {
+      "trait_type": "Gender",
+      "value": "male"
+    },
+    {
+      "trait_type": "Headwear",
+      "value": "Wild Spikes"
+    },
+    {
+      "trait_type": "Eyewear",
+      "value": "Standard Eye"
+    },
+    {
+      "trait_type": "Facial Hair",
+      "value": "Clean Shaven"
+    },
+    {
+      "trait_type": "Lip Color",
+      "value": "None"
+    },
+    {
+      "trait_type": "Earring Set",
+      "value": "Onyx Spike"
+    },
+    {
+      "trait_type": "Neckwear",
+      "value": "Glitch Carbon Pendant"
+    },
+    {
+      "trait_type": "Mouth Accessory",
+      "value": "Amber Rayon Shield"
+    },
+    {
+      "trait_type": "Primary Clothing",
+      "value": "Hazard Suit"
+    },
+    {
+      "trait_type": "Secondary Clothing",
+      "value": "Silk Shirt"
+    },
+    {
+      "trait_type": "Primary Watch",
+      "value": "None"
+    },
+    {
+      "trait_type": "Secondary Watch",
+      "value": "Retro Digital Steel"
+    },
+    {
+      "trait_type": "Hand Interaction",
+      "value": "None"
+    },
+    {
+      "trait_type": "Mental Activity",
+      "value": "Active Smoker & Blinking"
+    },
+    {
+      "trait_type": "Tier",
+      "value": "Common"
+    }
+  ]
+}

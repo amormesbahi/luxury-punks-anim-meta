@@ -1,0 +1,85 @@
+{
+  "name": "Legendary Punk #51",
+  "description": "A high-end collection of luxury cybernetic punks with metallic assets.",
+  "image": "https://raw.githubusercontent.com/amormesbahi/luxury-punks-anim/main/images/51.svg",
+  "animation_url": "https://amormesbahi.github.io/luxury-punks-anim/html/51.html",
+  "external_url": "https://amormesbahi.github.io/luxury-punks-anim/html/51.html",
+  "attributes": [
+    {
+      "trait_type": "Primary Background",
+      "value": "Wormhole #52"
+    },
+    {
+      "trait_type": "Secondary Background",
+      "value": "Rose Glitch"
+    },
+    {
+      "trait_type": "Skin Tone",
+      "value": "Cosmic Galaxy"
+    },
+    {
+      "trait_type": "Archetype Base",
+      "value": "Sharp Angular Female"
+    },
+    {
+      "trait_type": "Gender",
+      "value": "female"
+    },
+    {
+      "trait_type": "Headwear",
+      "value": "LEGENDARY: Live Bio-Spikes"
+    },
+    {
+      "trait_type": "Eyewear",
+      "value": "LEGENDARY: Prism Diamond Monocle"
+    },
+    {
+      "trait_type": "Facial Hair",
+      "value": "None"
+    },
+    {
+      "trait_type": "Lip Color",
+      "value": "None"
+    },
+    {
+      "trait_type": "Earring Set",
+      "value": "Gold Hoop"
+    },
+    {
+      "trait_type": "Neckwear",
+      "value": "None"
+    },
+    {
+      "trait_type": "Mouth Accessory",
+      "value": "Floating Pixel Mask (Animated)"
+    },
+    {
+      "trait_type": "Primary Clothing",
+      "value": "Nerdy Leather Emerald"
+    },
+    {
+      "trait_type": "Secondary Clothing",
+      "value": "Business Suit"
+    },
+    {
+      "trait_type": "Primary Watch",
+      "value": "LEGENDARY: Gamma Ray"
+    },
+    {
+      "trait_type": "Secondary Watch",
+      "value": "Oyster Professional"
+    },
+    {
+      "trait_type": "Hand Interaction",
+      "value": "Thumb Up"
+    },
+    {
+      "trait_type": "Mental Activity",
+      "value": "Static Punk"
+    },
+    {
+      "trait_type": "Tier",
+      "value": "Legendary"
+    }
+  ]
+}

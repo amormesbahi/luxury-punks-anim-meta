@@ -1,0 +1,85 @@
+{
+  "name": "Luxury Punks #1024",
+  "description": "A high-end collection of luxury cybernetic punks with metallic assets.",
+  "image": "https://raw.githubusercontent.com/amormesbahi/luxury-punks-anim/main/images/1024.svg",
+  "animation_url": "https://amormesbahi.github.io/luxury-punks-anim/html/1024.html",
+  "external_url": "https://amormesbahi.github.io/luxury-punks-anim/html/1024.html",
+  "attributes": [
+    {
+      "trait_type": "Primary Background",
+      "value": "Violet Orbit"
+    },
+    {
+      "trait_type": "Secondary Background",
+      "value": "Indigo Wave"
+    },
+    {
+      "trait_type": "Skin Tone",
+      "value": "Deep Mocha"
+    },
+    {
+      "trait_type": "Archetype Base",
+      "value": "Male Profile"
+    },
+    {
+      "trait_type": "Gender",
+      "value": "male"
+    },
+    {
+      "trait_type": "Headwear",
+      "value": "Quantum Circles"
+    },
+    {
+      "trait_type": "Eyewear",
+      "value": "LEGENDARY: Prism Diamond Monocle"
+    },
+    {
+      "trait_type": "Facial Hair",
+      "value": "Clean Shaven"
+    },
+    {
+      "trait_type": "Lip Color",
+      "value": "None"
+    },
+    {
+      "trait_type": "Earring Set",
+      "value": "Onyx Spike"
+    },
+    {
+      "trait_type": "Neckwear",
+      "value": "Holographic Onyx Disc"
+    },
+    {
+      "trait_type": "Mouth Accessory",
+      "value": "None"
+    },
+    {
+      "trait_type": "Primary Clothing",
+      "value": "Gold Chainmail"
+    },
+    {
+      "trait_type": "Secondary Clothing",
+      "value": "Velvet Suit"
+    },
+    {
+      "trait_type": "Primary Watch",
+      "value": "None"
+    },
+    {
+      "trait_type": "Secondary Watch",
+      "value": "Royal Octagon"
+    },
+    {
+      "trait_type": "Hand Interaction",
+      "value": "None"
+    },
+    {
+      "trait_type": "Mental Activity",
+      "value": "Suspicious Squint"
+    },
+    {
+      "trait_type": "Tier",
+      "value": "Common"
+    }
+  ]
+}

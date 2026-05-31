@@ -1,0 +1,105 @@
+{
+  "name": "Luxury Punks #869",
+  "description": "A high-end collection of luxury cybernetic punks with metallic assets.",
+  "image": "https://raw.githubusercontent.com/amormesbahi/luxury-punks-anim/main/images/869.svg",
+  "animation_url": "https://amormesbahi.github.io/luxury-punks-anim/html/869.html",
+  "external_url": "https://amormesbahi.github.io/luxury-punks-anim/html/869.html",
+  "attributes": [
+    {
+      "trait_type": "Primary Background",
+      "value": "Orange Pulse"
+    },
+    {
+      "trait_type": "Secondary Background",
+      "value": "Amber Matrix"
+    },
+    {
+      "trait_type": "Skin Tone",
+      "value": "LEGENDARY: Metallic Silver"
+    },
+    {
+      "trait_type": "Archetype Base",
+      "value": "Soft Female Profile"
+    },
+    {
+      "trait_type": "Gender",
+      "value": "female"
+    },
+    {
+      "trait_type": "Headwear",
+      "value": "Plasma Spikes (Animated)"
+    },
+    {
+      "trait_type": "Eyewear",
+      "value": "None"
+    },
+    {
+      "trait_type": "Facial Hair",
+      "value": "None"
+    },
+    {
+      "trait_type": "Lip Color",
+      "value": "None"
+    },
+    {
+      "trait_type": "Earring Set",
+      "value": "Gold Hoop"
+    },
+    {
+      "trait_type": "Neckwear",
+      "value": "Floating Silver Gaiter"
+    },
+    {
+      "trait_type": "Mouth Accessory",
+      "value": "Plasma Storm Guard (Animated)"
+    },
+    {
+      "trait_type": "Primary Clothing",
+      "value": "Leather Jacket"
+    },
+    {
+      "trait_type": "Secondary Clothing",
+      "value": "Bronze Kimono"
+    },
+    {
+      "trait_type": "Primary Watch",
+      "value": "Luxury Gold Watch"
+    },
+    {
+      "trait_type": "Secondary Watch",
+      "value": "Retro Digital Steel"
+    },
+    {
+      "trait_type": "Hand Interaction",
+      "value": "Peace Sign"
+    },
+    {
+      "trait_type": "Mental Activity",
+      "value": "Suspicious Squint"
+    },
+    {
+      "trait_type": "Tier",
+      "value": "Common"
+    },
+    {
+      "trait_type": "Watch Case",
+      "value": "Classic Round"
+    },
+    {
+      "trait_type": "Watch Bezel",
+      "value": "Celtic Knotwork"
+    },
+    {
+      "trait_type": "Watch Dial",
+      "value": "Skeletal Engine"
+    },
+    {
+      "trait_type": "Watch Metal",
+      "value": "Yellow Gold"
+    },
+    {
+      "trait_type": "Watch Face",
+      "value": "Midnight Blue"
+    }
+  ]
+}

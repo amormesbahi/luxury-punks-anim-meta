@@ -1,0 +1,85 @@
+{
+  "name": "Luxury Punks #205",
+  "description": "A high-end collection of luxury cybernetic punks with metallic assets.",
+  "image": "https://raw.githubusercontent.com/amormesbahi/luxury-punks-anim/main/images/205.svg",
+  "animation_url": "https://amormesbahi.github.io/luxury-punks-anim/html/205.html",
+  "external_url": "https://amormesbahi.github.io/luxury-punks-anim/html/205.html",
+  "attributes": [
+    {
+      "trait_type": "Primary Background",
+      "value": "Lime Static"
+    },
+    {
+      "trait_type": "Secondary Background",
+      "value": "Indigo Scanline"
+    },
+    {
+      "trait_type": "Skin Tone",
+      "value": "Warm Olive"
+    },
+    {
+      "trait_type": "Archetype Base",
+      "value": "Male Profile"
+    },
+    {
+      "trait_type": "Gender",
+      "value": "male"
+    },
+    {
+      "trait_type": "Headwear",
+      "value": "Teal Mohawk"
+    },
+    {
+      "trait_type": "Eyewear",
+      "value": "Rose Gold Cat-Eye"
+    },
+    {
+      "trait_type": "Facial Hair",
+      "value": "Full Bushy Beard"
+    },
+    {
+      "trait_type": "Lip Color",
+      "value": "None"
+    },
+    {
+      "trait_type": "Earring Set",
+      "value": "Onyx Spike"
+    },
+    {
+      "trait_type": "Neckwear",
+      "value": "None"
+    },
+    {
+      "trait_type": "Mouth Accessory",
+      "value": "Platinum Punk Shield"
+    },
+    {
+      "trait_type": "Primary Clothing",
+      "value": "Cyber Poncho"
+    },
+    {
+      "trait_type": "Secondary Clothing",
+      "value": "Cyber Suit"
+    },
+    {
+      "trait_type": "Primary Watch",
+      "value": "None"
+    },
+    {
+      "trait_type": "Secondary Watch",
+      "value": "Random Custom Watch"
+    },
+    {
+      "trait_type": "Hand Interaction",
+      "value": "None"
+    },
+    {
+      "trait_type": "Mental Activity",
+      "value": "Active Smoker & Blinking"
+    },
+    {
+      "trait_type": "Tier",
+      "value": "Common"
+    }
+  ]
+}

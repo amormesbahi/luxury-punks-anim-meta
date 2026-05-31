@@ -1,0 +1,85 @@
+{
+  "name": "Luxury Punks #2103",
+  "description": "A high-end collection of luxury cybernetic punks with metallic assets.",
+  "image": "https://raw.githubusercontent.com/amormesbahi/luxury-punks-anim/main/images/2103.svg",
+  "animation_url": "https://amormesbahi.github.io/luxury-punks-anim/html/2103.html",
+  "external_url": "https://amormesbahi.github.io/luxury-punks-anim/html/2103.html",
+  "attributes": [
+    {
+      "trait_type": "Primary Background",
+      "value": "Rose Circuit"
+    },
+    {
+      "trait_type": "Secondary Background",
+      "value": "Rose Matrix"
+    },
+    {
+      "trait_type": "Skin Tone",
+      "value": "Bronze Human"
+    },
+    {
+      "trait_type": "Archetype Base",
+      "value": "Male Profile"
+    },
+    {
+      "trait_type": "Gender",
+      "value": "male"
+    },
+    {
+      "trait_type": "Headwear",
+      "value": "Neon Fade (Animated)"
+    },
+    {
+      "trait_type": "Eyewear",
+      "value": "Plasma Edge Visor (Animated)"
+    },
+    {
+      "trait_type": "Facial Hair",
+      "value": "Gold Trim Beard"
+    },
+    {
+      "trait_type": "Lip Color",
+      "value": "None"
+    },
+    {
+      "trait_type": "Earring Set",
+      "value": "Diamond Stud"
+    },
+    {
+      "trait_type": "Neckwear",
+      "value": "Pulsing Carbon Locket"
+    },
+    {
+      "trait_type": "Mouth Accessory",
+      "value": "None"
+    },
+    {
+      "trait_type": "Primary Clothing",
+      "value": "Leather Muscle Arctic"
+    },
+    {
+      "trait_type": "Secondary Clothing",
+      "value": "Leather Muscle Black"
+    },
+    {
+      "trait_type": "Primary Watch",
+      "value": "None"
+    },
+    {
+      "trait_type": "Secondary Watch",
+      "value": "Retro Digital Steel"
+    },
+    {
+      "trait_type": "Hand Interaction",
+      "value": "None"
+    },
+    {
+      "trait_type": "Mental Activity",
+      "value": "Scanning Cyber Laser"
+    },
+    {
+      "trait_type": "Tier",
+      "value": "Rare"
+    }
+  ]
+}

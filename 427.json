@@ -1,0 +1,105 @@
+{
+  "name": "Luxury Punks #427",
+  "description": "A high-end collection of luxury cybernetic punks with metallic assets.",
+  "image": "https://raw.githubusercontent.com/amormesbahi/luxury-punks-anim/main/images/427.svg",
+  "animation_url": "https://amormesbahi.github.io/luxury-punks-anim/html/427.html",
+  "external_url": "https://amormesbahi.github.io/luxury-punks-anim/html/427.html",
+  "attributes": [
+    {
+      "trait_type": "Primary Background",
+      "value": "Slate Wave"
+    },
+    {
+      "trait_type": "Secondary Background",
+      "value": "Magenta Wave"
+    },
+    {
+      "trait_type": "Skin Tone",
+      "value": "Fair Light"
+    },
+    {
+      "trait_type": "Archetype Base",
+      "value": "Alien Profile"
+    },
+    {
+      "trait_type": "Gender",
+      "value": "male"
+    },
+    {
+      "trait_type": "Headwear",
+      "value": "Gold Snapback"
+    },
+    {
+      "trait_type": "Eyewear",
+      "value": "None"
+    },
+    {
+      "trait_type": "Facial Hair",
+      "value": "Gold Trim Beard"
+    },
+    {
+      "trait_type": "Lip Color",
+      "value": "None"
+    },
+    {
+      "trait_type": "Earring Set",
+      "value": "Emerald Stud"
+    },
+    {
+      "trait_type": "Neckwear",
+      "value": "None"
+    },
+    {
+      "trait_type": "Mouth Accessory",
+      "value": "Carbon Fiber Mask"
+    },
+    {
+      "trait_type": "Primary Clothing",
+      "value": "Mecha Armor"
+    },
+    {
+      "trait_type": "Secondary Clothing",
+      "value": "Golden Hoodie"
+    },
+    {
+      "trait_type": "Primary Watch",
+      "value": "Royal Octagon"
+    },
+    {
+      "trait_type": "Secondary Watch",
+      "value": "Random Custom Watch"
+    },
+    {
+      "trait_type": "Hand Interaction",
+      "value": "Pointing Hand"
+    },
+    {
+      "trait_type": "Mental Activity",
+      "value": "Active Smoker & Blinking"
+    },
+    {
+      "trait_type": "Tier",
+      "value": "Common"
+    },
+    {
+      "trait_type": "Watch Case",
+      "value": "Octagon Royal"
+    },
+    {
+      "trait_type": "Watch Bezel",
+      "value": "Fluted"
+    },
+    {
+      "trait_type": "Watch Dial",
+      "value": "Sunburst"
+    },
+    {
+      "trait_type": "Watch Metal",
+      "value": "Vintage Bronze"
+    },
+    {
+      "trait_type": "Watch Face",
+      "value": "Champagne"
+    }
+  ]
+}

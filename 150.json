@@ -1,0 +1,85 @@
+{
+  "name": "Luxury Punks #150",
+  "description": "A high-end collection of luxury cybernetic punks with metallic assets.",
+  "image": "https://raw.githubusercontent.com/amormesbahi/luxury-punks-anim/main/images/150.svg",
+  "animation_url": "https://amormesbahi.github.io/luxury-punks-anim/html/150.html",
+  "external_url": "https://amormesbahi.github.io/luxury-punks-anim/html/150.html",
+  "attributes": [
+    {
+      "trait_type": "Primary Background",
+      "value": "Indigo Matrix"
+    },
+    {
+      "trait_type": "Secondary Background",
+      "value": "Magenta Wave"
+    },
+    {
+      "trait_type": "Skin Tone",
+      "value": "Matte Slate"
+    },
+    {
+      "trait_type": "Archetype Base",
+      "value": "Soft Female Profile"
+    },
+    {
+      "trait_type": "Gender",
+      "value": "female"
+    },
+    {
+      "trait_type": "Headwear",
+      "value": "Cybernetic Coil (Animated)"
+    },
+    {
+      "trait_type": "Eyewear",
+      "value": "None"
+    },
+    {
+      "trait_type": "Facial Hair",
+      "value": "None"
+    },
+    {
+      "trait_type": "Lip Color",
+      "value": "Diamond Studded Lips"
+    },
+    {
+      "trait_type": "Earring Set",
+      "value": "None"
+    },
+    {
+      "trait_type": "Neckwear",
+      "value": "Plasma Silver Locket"
+    },
+    {
+      "trait_type": "Mouth Accessory",
+      "value": "Chrome Spike Mask"
+    },
+    {
+      "trait_type": "Primary Clothing",
+      "value": "Diamond Corset"
+    },
+    {
+      "trait_type": "Secondary Clothing",
+      "value": "Techwear Dress"
+    },
+    {
+      "trait_type": "Primary Watch",
+      "value": "None"
+    },
+    {
+      "trait_type": "Secondary Watch",
+      "value": "Random Custom Watch"
+    },
+    {
+      "trait_type": "Hand Interaction",
+      "value": "None"
+    },
+    {
+      "trait_type": "Mental Activity",
+      "value": "Active Smoker & Blinking"
+    },
+    {
+      "trait_type": "Tier",
+      "value": "Rare"
+    }
+  ]
+}

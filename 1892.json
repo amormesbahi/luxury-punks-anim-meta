@@ -1,0 +1,85 @@
+{
+  "name": "Luxury Punks #1892",
+  "description": "A high-end collection of luxury cybernetic punks with metallic assets.",
+  "image": "https://raw.githubusercontent.com/amormesbahi/luxury-punks-anim/main/images/1892.svg",
+  "animation_url": "https://amormesbahi.github.io/luxury-punks-anim/html/1892.html",
+  "external_url": "https://amormesbahi.github.io/luxury-punks-anim/html/1892.html",
+  "attributes": [
+    {
+      "trait_type": "Primary Background",
+      "value": "Lime Static"
+    },
+    {
+      "trait_type": "Secondary Background",
+      "value": "Rose Glitch"
+    },
+    {
+      "trait_type": "Skin Tone",
+      "value": "Rose Gold"
+    },
+    {
+      "trait_type": "Archetype Base",
+      "value": "Alien Profile"
+    },
+    {
+      "trait_type": "Gender",
+      "value": "male"
+    },
+    {
+      "trait_type": "Headwear",
+      "value": "Digital Glitch Hair (Animated)"
+    },
+    {
+      "trait_type": "Eyewear",
+      "value": "Diamond Encrusted Aviators"
+    },
+    {
+      "trait_type": "Facial Hair",
+      "value": "Shadow Beard"
+    },
+    {
+      "trait_type": "Lip Color",
+      "value": "None"
+    },
+    {
+      "trait_type": "Earring Set",
+      "value": "None"
+    },
+    {
+      "trait_type": "Neckwear",
+      "value": "Plasma Diamond Link"
+    },
+    {
+      "trait_type": "Mouth Accessory",
+      "value": "Iridescent Crystal Veil"
+    },
+    {
+      "trait_type": "Primary Clothing",
+      "value": "Spiked Leather Jacket"
+    },
+    {
+      "trait_type": "Secondary Clothing",
+      "value": "Raincoat"
+    },
+    {
+      "trait_type": "Primary Watch",
+      "value": "None"
+    },
+    {
+      "trait_type": "Secondary Watch",
+      "value": "Retro Digital Steel"
+    },
+    {
+      "trait_type": "Hand Interaction",
+      "value": "None"
+    },
+    {
+      "trait_type": "Mental Activity",
+      "value": "Suspicious Squint"
+    },
+    {
+      "trait_type": "Tier",
+      "value": "Common"
+    }
+  ]
+}

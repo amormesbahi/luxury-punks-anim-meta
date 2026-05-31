@@ -1,0 +1,85 @@
+{
+  "name": "Legendary Punk #12",
+  "description": "A high-end collection of luxury cybernetic punks with metallic assets.",
+  "image": "https://raw.githubusercontent.com/amormesbahi/luxury-punks-anim/main/images/12.svg",
+  "animation_url": "https://amormesbahi.github.io/luxury-punks-anim/html/12.html",
+  "external_url": "https://amormesbahi.github.io/luxury-punks-anim/html/12.html",
+  "attributes": [
+    {
+      "trait_type": "Primary Background",
+      "value": "Dark Matter #13"
+    },
+    {
+      "trait_type": "Secondary Background",
+      "value": "Rose Pulse"
+    },
+    {
+      "trait_type": "Skin Tone",
+      "value": "Liquid Mercury"
+    },
+    {
+      "trait_type": "Archetype Base",
+      "value": "Sharp Angular Female"
+    },
+    {
+      "trait_type": "Gender",
+      "value": "female"
+    },
+    {
+      "trait_type": "Headwear",
+      "value": "Solar Crown"
+    },
+    {
+      "trait_type": "Eyewear",
+      "value": "LEGENDARY: Shifting Prism HUD (Animated)"
+    },
+    {
+      "trait_type": "Facial Hair",
+      "value": "None"
+    },
+    {
+      "trait_type": "Lip Color",
+      "value": "Neon Cyan Lips"
+    },
+    {
+      "trait_type": "Earring Set",
+      "value": "Emerald Stud"
+    },
+    {
+      "trait_type": "Neckwear",
+      "value": "Neon Onyx Gaiter"
+    },
+    {
+      "trait_type": "Mouth Accessory",
+      "value": "None"
+    },
+    {
+      "trait_type": "Primary Clothing",
+      "value": "Blossom Lily Prototype"
+    },
+    {
+      "trait_type": "Secondary Clothing",
+      "value": "Nerdy Leather Crimson"
+    },
+    {
+      "trait_type": "Primary Watch",
+      "value": "LEGENDARY: Solar Flare"
+    },
+    {
+      "trait_type": "Secondary Watch",
+      "value": "Retro Digital Steel"
+    },
+    {
+      "trait_type": "Hand Interaction",
+      "value": "Thumb Up"
+    },
+    {
+      "trait_type": "Mental Activity",
+      "value": "Rapid Eye Twitch"
+    },
+    {
+      "trait_type": "Tier",
+      "value": "Legendary"
+    }
+  ]
+}

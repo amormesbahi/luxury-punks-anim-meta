@@ -1,0 +1,85 @@
+{
+  "name": "Luxury Punks #1103",
+  "description": "A high-end collection of luxury cybernetic punks with metallic assets.",
+  "image": "https://raw.githubusercontent.com/amormesbahi/luxury-punks-anim/main/images/1103.svg",
+  "animation_url": "https://amormesbahi.github.io/luxury-punks-anim/html/1103.html",
+  "external_url": "https://amormesbahi.github.io/luxury-punks-anim/html/1103.html",
+  "attributes": [
+    {
+      "trait_type": "Primary Background",
+      "value": "Cyan Grid"
+    },
+    {
+      "trait_type": "Secondary Background",
+      "value": "Amber Scanline"
+    },
+    {
+      "trait_type": "Skin Tone",
+      "value": "Rich Brown"
+    },
+    {
+      "trait_type": "Archetype Base",
+      "value": "Alien Profile"
+    },
+    {
+      "trait_type": "Gender",
+      "value": "male"
+    },
+    {
+      "trait_type": "Headwear",
+      "value": "Forward Cap"
+    },
+    {
+      "trait_type": "Eyewear",
+      "value": "None"
+    },
+    {
+      "trait_type": "Facial Hair",
+      "value": "Chinstrap"
+    },
+    {
+      "trait_type": "Lip Color",
+      "value": "None"
+    },
+    {
+      "trait_type": "Earring Set",
+      "value": "None"
+    },
+    {
+      "trait_type": "Neckwear",
+      "value": "Gold Bitcoin Coin"
+    },
+    {
+      "trait_type": "Mouth Accessory",
+      "value": "Emerald Neon Grate"
+    },
+    {
+      "trait_type": "Primary Clothing",
+      "value": "Royal Suit"
+    },
+    {
+      "trait_type": "Secondary Clothing",
+      "value": "Bio-Suit"
+    },
+    {
+      "trait_type": "Primary Watch",
+      "value": "None"
+    },
+    {
+      "trait_type": "Secondary Watch",
+      "value": "Luxury Gold Watch"
+    },
+    {
+      "trait_type": "Hand Interaction",
+      "value": "None"
+    },
+    {
+      "trait_type": "Mental Activity",
+      "value": "Rapid Eye Twitch"
+    },
+    {
+      "trait_type": "Tier",
+      "value": "Common"
+    }
+  ]
+}

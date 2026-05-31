@@ -1,0 +1,85 @@
+{
+  "name": "Luxury Punks #2013",
+  "description": "A high-end collection of luxury cybernetic punks with metallic assets.",
+  "image": "https://raw.githubusercontent.com/amormesbahi/luxury-punks-anim/main/images/2013.svg",
+  "animation_url": "https://amormesbahi.github.io/luxury-punks-anim/html/2013.html",
+  "external_url": "https://amormesbahi.github.io/luxury-punks-anim/html/2013.html",
+  "attributes": [
+    {
+      "trait_type": "Primary Background",
+      "value": "Orange Matrix"
+    },
+    {
+      "trait_type": "Secondary Background",
+      "value": "Amber Orbit"
+    },
+    {
+      "trait_type": "Skin Tone",
+      "value": "LEGENDARY: Metallic Silver"
+    },
+    {
+      "trait_type": "Archetype Base",
+      "value": "Male Profile"
+    },
+    {
+      "trait_type": "Gender",
+      "value": "male"
+    },
+    {
+      "trait_type": "Headwear",
+      "value": "Neon Circles"
+    },
+    {
+      "trait_type": "Eyewear",
+      "value": "Luxury LED Cat-Eye (Animated)"
+    },
+    {
+      "trait_type": "Facial Hair",
+      "value": "Clean Shaven"
+    },
+    {
+      "trait_type": "Lip Color",
+      "value": "None"
+    },
+    {
+      "trait_type": "Earring Set",
+      "value": "Diamond Stud"
+    },
+    {
+      "trait_type": "Neckwear",
+      "value": "Glitch Crystal Collar"
+    },
+    {
+      "trait_type": "Mouth Accessory",
+      "value": "None"
+    },
+    {
+      "trait_type": "Primary Clothing",
+      "value": "Leather Muscle Emerald"
+    },
+    {
+      "trait_type": "Secondary Clothing",
+      "value": "Leather Jacket"
+    },
+    {
+      "trait_type": "Primary Watch",
+      "value": "None"
+    },
+    {
+      "trait_type": "Secondary Watch",
+      "value": "Cyber Holograph"
+    },
+    {
+      "trait_type": "Hand Interaction",
+      "value": "None"
+    },
+    {
+      "trait_type": "Mental Activity",
+      "value": "Pulsing Iris (Hypnotic)"
+    },
+    {
+      "trait_type": "Tier",
+      "value": "Rare"
+    }
+  ]
+}

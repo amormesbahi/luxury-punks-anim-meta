@@ -1,0 +1,85 @@
+{
+  "name": "Luxury Punks #93",
+  "description": "A high-end collection of luxury cybernetic punks with metallic assets.",
+  "image": "https://raw.githubusercontent.com/amormesbahi/luxury-punks-anim/main/images/93.svg",
+  "animation_url": "https://amormesbahi.github.io/luxury-punks-anim/html/93.html",
+  "external_url": "https://amormesbahi.github.io/luxury-punks-anim/html/93.html",
+  "attributes": [
+    {
+      "trait_type": "Primary Background",
+      "value": "Cyan Matrix"
+    },
+    {
+      "trait_type": "Secondary Background",
+      "value": "Slate Matrix"
+    },
+    {
+      "trait_type": "Skin Tone",
+      "value": "Matte Slate"
+    },
+    {
+      "trait_type": "Archetype Base",
+      "value": "Alien Female Profile"
+    },
+    {
+      "trait_type": "Gender",
+      "value": "female"
+    },
+    {
+      "trait_type": "Headwear",
+      "value": "None"
+    },
+    {
+      "trait_type": "Eyewear",
+      "value": "Holographic Butterfly (Animated)"
+    },
+    {
+      "trait_type": "Facial Hair",
+      "value": "None"
+    },
+    {
+      "trait_type": "Lip Color",
+      "value": "None"
+    },
+    {
+      "trait_type": "Earring Set",
+      "value": "None"
+    },
+    {
+      "trait_type": "Neckwear",
+      "value": "Ruby Heart Locket"
+    },
+    {
+      "trait_type": "Mouth Accessory",
+      "value": "Supernova Pulse (Animated)"
+    },
+    {
+      "trait_type": "Primary Clothing",
+      "value": "Business Suit"
+    },
+    {
+      "trait_type": "Secondary Clothing",
+      "value": "Royal Gown"
+    },
+    {
+      "trait_type": "Primary Watch",
+      "value": "None"
+    },
+    {
+      "trait_type": "Secondary Watch",
+      "value": "Random Custom Watch"
+    },
+    {
+      "trait_type": "Hand Interaction",
+      "value": "None"
+    },
+    {
+      "trait_type": "Mental Activity",
+      "value": "Static Punk"
+    },
+    {
+      "trait_type": "Tier",
+      "value": "Rare"
+    }
+  ]
+}

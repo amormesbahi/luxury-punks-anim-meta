@@ -1,0 +1,85 @@
+{
+  "name": "Luxury Punks #956",
+  "description": "A high-end collection of luxury cybernetic punks with metallic assets.",
+  "image": "https://raw.githubusercontent.com/amormesbahi/luxury-punks-anim/main/images/956.svg",
+  "animation_url": "https://amormesbahi.github.io/luxury-punks-anim/html/956.html",
+  "external_url": "https://amormesbahi.github.io/luxury-punks-anim/html/956.html",
+  "attributes": [
+    {
+      "trait_type": "Primary Background",
+      "value": "Amber Static"
+    },
+    {
+      "trait_type": "Secondary Background",
+      "value": "Amber Scanline"
+    },
+    {
+      "trait_type": "Skin Tone",
+      "value": "Vampire White"
+    },
+    {
+      "trait_type": "Archetype Base",
+      "value": "Sharp Angular Female"
+    },
+    {
+      "trait_type": "Gender",
+      "value": "female"
+    },
+    {
+      "trait_type": "Headwear",
+      "value": "Rainbow Live Spikes"
+    },
+    {
+      "trait_type": "Eyewear",
+      "value": "None"
+    },
+    {
+      "trait_type": "Facial Hair",
+      "value": "None"
+    },
+    {
+      "trait_type": "Lip Color",
+      "value": "None"
+    },
+    {
+      "trait_type": "Earring Set",
+      "value": "Diamond Chandelier"
+    },
+    {
+      "trait_type": "Neckwear",
+      "value": "Pulsing Cyber Croissant"
+    },
+    {
+      "trait_type": "Mouth Accessory",
+      "value": "Glitch Diamond Shield (Animated)"
+    },
+    {
+      "trait_type": "Primary Clothing",
+      "value": "Nerdy Leather White"
+    },
+    {
+      "trait_type": "Secondary Clothing",
+      "value": "Techwear Dress"
+    },
+    {
+      "trait_type": "Primary Watch",
+      "value": "None"
+    },
+    {
+      "trait_type": "Secondary Watch",
+      "value": "Luxury Gold Watch"
+    },
+    {
+      "trait_type": "Hand Interaction",
+      "value": "None"
+    },
+    {
+      "trait_type": "Mental Activity",
+      "value": "Static Punk"
+    },
+    {
+      "trait_type": "Tier",
+      "value": "Rare"
+    }
+  ]
+}

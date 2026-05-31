@@ -1,0 +1,85 @@
+{
+  "name": "Luxury Punks #1421",
+  "description": "A high-end collection of luxury cybernetic punks with metallic assets.",
+  "image": "https://raw.githubusercontent.com/amormesbahi/luxury-punks-anim/main/images/1421.svg",
+  "animation_url": "https://amormesbahi.github.io/luxury-punks-anim/html/1421.html",
+  "external_url": "https://amormesbahi.github.io/luxury-punks-anim/html/1421.html",
+  "attributes": [
+    {
+      "trait_type": "Primary Background",
+      "value": "Indigo Wave"
+    },
+    {
+      "trait_type": "Secondary Background",
+      "value": "Orange Scanline"
+    },
+    {
+      "trait_type": "Skin Tone",
+      "value": "Fair Light"
+    },
+    {
+      "trait_type": "Archetype Base",
+      "value": "Heavy Ape Profile"
+    },
+    {
+      "trait_type": "Gender",
+      "value": "male"
+    },
+    {
+      "trait_type": "Headwear",
+      "value": "Obsidian Blooming Flowers"
+    },
+    {
+      "trait_type": "Eyewear",
+      "value": "Emerald Oval Specs"
+    },
+    {
+      "trait_type": "Facial Hair",
+      "value": "Clean Shaven"
+    },
+    {
+      "trait_type": "Lip Color",
+      "value": "None"
+    },
+    {
+      "trait_type": "Earring Set",
+      "value": "None"
+    },
+    {
+      "trait_type": "Neckwear",
+      "value": "Pulsing Cyber Rope"
+    },
+    {
+      "trait_type": "Mouth Accessory",
+      "value": "None"
+    },
+    {
+      "trait_type": "Primary Clothing",
+      "value": "Midnight Suit"
+    },
+    {
+      "trait_type": "Secondary Clothing",
+      "value": "Bronze Chainmail"
+    },
+    {
+      "trait_type": "Primary Watch",
+      "value": "None"
+    },
+    {
+      "trait_type": "Secondary Watch",
+      "value": "Retro Digital Steel"
+    },
+    {
+      "trait_type": "Hand Interaction",
+      "value": "None"
+    },
+    {
+      "trait_type": "Mental Activity",
+      "value": "Active Smoker & Blinking"
+    },
+    {
+      "trait_type": "Tier",
+      "value": "Common"
+    }
+  ]
+}

@@ -1,0 +1,105 @@
+{
+  "name": "Luxury Punks #2126",
+  "description": "A high-end collection of luxury cybernetic punks with metallic assets.",
+  "image": "https://raw.githubusercontent.com/amormesbahi/luxury-punks-anim/main/images/2126.svg",
+  "animation_url": "https://amormesbahi.github.io/luxury-punks-anim/html/2126.html",
+  "external_url": "https://amormesbahi.github.io/luxury-punks-anim/html/2126.html",
+  "attributes": [
+    {
+      "trait_type": "Primary Background",
+      "value": "Violet Particles"
+    },
+    {
+      "trait_type": "Secondary Background",
+      "value": "Slate Wave"
+    },
+    {
+      "trait_type": "Skin Tone",
+      "value": "Fair Light"
+    },
+    {
+      "trait_type": "Archetype Base",
+      "value": "Alien Profile"
+    },
+    {
+      "trait_type": "Gender",
+      "value": "male"
+    },
+    {
+      "trait_type": "Headwear",
+      "value": "Neon Fade (Animated)"
+    },
+    {
+      "trait_type": "Eyewear",
+      "value": "None"
+    },
+    {
+      "trait_type": "Facial Hair",
+      "value": "Gold Trim Beard"
+    },
+    {
+      "trait_type": "Lip Color",
+      "value": "None"
+    },
+    {
+      "trait_type": "Earring Set",
+      "value": "Gold Hoop"
+    },
+    {
+      "trait_type": "Neckwear",
+      "value": "Carbon Fiber Chain"
+    },
+    {
+      "trait_type": "Mouth Accessory",
+      "value": "Glitch Diamond Shield (Animated)"
+    },
+    {
+      "trait_type": "Primary Clothing",
+      "value": "Brick Domino Slate"
+    },
+    {
+      "trait_type": "Secondary Clothing",
+      "value": "Glass Fiber Carbon"
+    },
+    {
+      "trait_type": "Primary Watch",
+      "value": "Retro Digital Steel"
+    },
+    {
+      "trait_type": "Secondary Watch",
+      "value": "Random Custom Watch"
+    },
+    {
+      "trait_type": "Hand Interaction",
+      "value": "Pointing Hand"
+    },
+    {
+      "trait_type": "Mental Activity",
+      "value": "Active Smoker & Blinking"
+    },
+    {
+      "trait_type": "Tier",
+      "value": "Common"
+    },
+    {
+      "trait_type": "Watch Case",
+      "value": "Square Tank"
+    },
+    {
+      "trait_type": "Watch Bezel",
+      "value": "Engraved Floral"
+    },
+    {
+      "trait_type": "Watch Dial",
+      "value": "Minimal"
+    },
+    {
+      "trait_type": "Watch Metal",
+      "value": "Stainless Steel"
+    },
+    {
+      "trait_type": "Watch Face",
+      "value": "Snow White"
+    }
+  ]
+}

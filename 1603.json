@@ -1,0 +1,85 @@
+{
+  "name": "Luxury Punks #1603",
+  "description": "A high-end collection of luxury cybernetic punks with metallic assets.",
+  "image": "https://raw.githubusercontent.com/amormesbahi/luxury-punks-anim/main/images/1603.svg",
+  "animation_url": "https://amormesbahi.github.io/luxury-punks-anim/html/1603.html",
+  "external_url": "https://amormesbahi.github.io/luxury-punks-anim/html/1603.html",
+  "attributes": [
+    {
+      "trait_type": "Primary Background",
+      "value": "Amber Orbit"
+    },
+    {
+      "trait_type": "Secondary Background",
+      "value": "Violet Static"
+    },
+    {
+      "trait_type": "Skin Tone",
+      "value": "Fair Light"
+    },
+    {
+      "trait_type": "Archetype Base",
+      "value": "Male Profile"
+    },
+    {
+      "trait_type": "Gender",
+      "value": "male"
+    },
+    {
+      "trait_type": "Headwear",
+      "value": "Curly Top Fade"
+    },
+    {
+      "trait_type": "Eyewear",
+      "value": "Sapphire Shield Visor"
+    },
+    {
+      "trait_type": "Facial Hair",
+      "value": "Full Bushy Beard"
+    },
+    {
+      "trait_type": "Lip Color",
+      "value": "None"
+    },
+    {
+      "trait_type": "Earring Set",
+      "value": "None"
+    },
+    {
+      "trait_type": "Neckwear",
+      "value": "Plasma Quantum Blade"
+    },
+    {
+      "trait_type": "Mouth Accessory",
+      "value": "Sapphire Glass Shell"
+    },
+    {
+      "trait_type": "Primary Clothing",
+      "value": "Glass Fiber Iridescent"
+    },
+    {
+      "trait_type": "Secondary Clothing",
+      "value": "Obsidian Armor"
+    },
+    {
+      "trait_type": "Primary Watch",
+      "value": "None"
+    },
+    {
+      "trait_type": "Secondary Watch",
+      "value": "Royal Octagon"
+    },
+    {
+      "trait_type": "Hand Interaction",
+      "value": "None"
+    },
+    {
+      "trait_type": "Mental Activity",
+      "value": "Pulsing Iris (Hypnotic)"
+    },
+    {
+      "trait_type": "Tier",
+      "value": "Common"
+    }
+  ]
+}

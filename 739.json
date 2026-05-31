@@ -1,0 +1,85 @@
+{
+  "name": "Luxury Punks #739",
+  "description": "A high-end collection of luxury cybernetic punks with metallic assets.",
+  "image": "https://raw.githubusercontent.com/amormesbahi/luxury-punks-anim/main/images/739.svg",
+  "animation_url": "https://amormesbahi.github.io/luxury-punks-anim/html/739.html",
+  "external_url": "https://amormesbahi.github.io/luxury-punks-anim/html/739.html",
+  "attributes": [
+    {
+      "trait_type": "Primary Background",
+      "value": "Violet Scanline"
+    },
+    {
+      "trait_type": "Secondary Background",
+      "value": "Indigo Wave"
+    },
+    {
+      "trait_type": "Skin Tone",
+      "value": "Rich Brown"
+    },
+    {
+      "trait_type": "Archetype Base",
+      "value": "Soft Female Profile"
+    },
+    {
+      "trait_type": "Gender",
+      "value": "female"
+    },
+    {
+      "trait_type": "Headwear",
+      "value": "Plasma Leafs"
+    },
+    {
+      "trait_type": "Eyewear",
+      "value": "Pearl Browline Glasses"
+    },
+    {
+      "trait_type": "Facial Hair",
+      "value": "None"
+    },
+    {
+      "trait_type": "Lip Color",
+      "value": "None"
+    },
+    {
+      "trait_type": "Earring Set",
+      "value": "Emerald Stud"
+    },
+    {
+      "trait_type": "Neckwear",
+      "value": "Animated Quantum Chain"
+    },
+    {
+      "trait_type": "Mouth Accessory",
+      "value": "Copper Steam Grille"
+    },
+    {
+      "trait_type": "Primary Clothing",
+      "value": "Wavy Ships Arctic"
+    },
+    {
+      "trait_type": "Secondary Clothing",
+      "value": "None"
+    },
+    {
+      "trait_type": "Primary Watch",
+      "value": "None"
+    },
+    {
+      "trait_type": "Secondary Watch",
+      "value": "Random Custom Watch"
+    },
+    {
+      "trait_type": "Hand Interaction",
+      "value": "None"
+    },
+    {
+      "trait_type": "Mental Activity",
+      "value": "Active Smoker & Blinking"
+    },
+    {
+      "trait_type": "Tier",
+      "value": "Common"
+    }
+  ]
+}

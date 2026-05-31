@@ -1,0 +1,85 @@
+{
+  "name": "Luxury Punks #1704",
+  "description": "A high-end collection of luxury cybernetic punks with metallic assets.",
+  "image": "https://raw.githubusercontent.com/amormesbahi/luxury-punks-anim/main/images/1704.svg",
+  "animation_url": "https://amormesbahi.github.io/luxury-punks-anim/html/1704.html",
+  "external_url": "https://amormesbahi.github.io/luxury-punks-anim/html/1704.html",
+  "attributes": [
+    {
+      "trait_type": "Primary Background",
+      "value": "Amber Particles"
+    },
+    {
+      "trait_type": "Secondary Background",
+      "value": "Indigo Matrix"
+    },
+    {
+      "trait_type": "Skin Tone",
+      "value": "Rich Brown"
+    },
+    {
+      "trait_type": "Archetype Base",
+      "value": "Alien Profile"
+    },
+    {
+      "trait_type": "Gender",
+      "value": "male"
+    },
+    {
+      "trait_type": "Headwear",
+      "value": "Chromatic Shifting"
+    },
+    {
+      "trait_type": "Eyewear",
+      "value": "Luxury LED Cat-Eye (Animated)"
+    },
+    {
+      "trait_type": "Facial Hair",
+      "value": "Chinstrap"
+    },
+    {
+      "trait_type": "Lip Color",
+      "value": "None"
+    },
+    {
+      "trait_type": "Earring Set",
+      "value": "None"
+    },
+    {
+      "trait_type": "Neckwear",
+      "value": "Neon Onyx Disc"
+    },
+    {
+      "trait_type": "Mouth Accessory",
+      "value": "Crystal Orbit Mask (Animated)"
+    },
+    {
+      "trait_type": "Primary Clothing",
+      "value": "Flannel Jacket"
+    },
+    {
+      "trait_type": "Secondary Clothing",
+      "value": "None"
+    },
+    {
+      "trait_type": "Primary Watch",
+      "value": "None"
+    },
+    {
+      "trait_type": "Secondary Watch",
+      "value": "Luxury Gold Watch"
+    },
+    {
+      "trait_type": "Hand Interaction",
+      "value": "None"
+    },
+    {
+      "trait_type": "Mental Activity",
+      "value": "Static Punk"
+    },
+    {
+      "trait_type": "Tier",
+      "value": "Common"
+    }
+  ]
+}

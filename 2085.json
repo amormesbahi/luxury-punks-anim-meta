@@ -1,0 +1,85 @@
+{
+  "name": "Legendary Punk #2085",
+  "description": "A high-end collection of luxury cybernetic punks with metallic assets.",
+  "image": "https://raw.githubusercontent.com/amormesbahi/luxury-punks-anim/main/images/2085.svg",
+  "animation_url": "https://amormesbahi.github.io/luxury-punks-anim/html/2085.html",
+  "external_url": "https://amormesbahi.github.io/luxury-punks-anim/html/2085.html",
+  "attributes": [
+    {
+      "trait_type": "Primary Background",
+      "value": "Burning #106"
+    },
+    {
+      "trait_type": "Secondary Background",
+      "value": "Rose Matrix"
+    },
+    {
+      "trait_type": "Skin Tone",
+      "value": "Liquid Mercury"
+    },
+    {
+      "trait_type": "Archetype Base",
+      "value": "Male Profile"
+    },
+    {
+      "trait_type": "Gender",
+      "value": "male"
+    },
+    {
+      "trait_type": "Headwear",
+      "value": "Medusa Cables"
+    },
+    {
+      "trait_type": "Eyewear",
+      "value": "None"
+    },
+    {
+      "trait_type": "Facial Hair",
+      "value": "Clean Shaven"
+    },
+    {
+      "trait_type": "Lip Color",
+      "value": "None"
+    },
+    {
+      "trait_type": "Earring Set",
+      "value": "Neon Ring"
+    },
+    {
+      "trait_type": "Neckwear",
+      "value": "Neon Crystal Link"
+    },
+    {
+      "trait_type": "Mouth Accessory",
+      "value": "Gold Filigree Breather"
+    },
+    {
+      "trait_type": "Primary Clothing",
+      "value": "Leather Muscle Neon Cyan"
+    },
+    {
+      "trait_type": "Secondary Clothing",
+      "value": "Neon Hoodie"
+    },
+    {
+      "trait_type": "Primary Watch",
+      "value": "LEGENDARY: Infrared"
+    },
+    {
+      "trait_type": "Secondary Watch",
+      "value": "Retro Digital Steel"
+    },
+    {
+      "trait_type": "Hand Interaction",
+      "value": "Peace Sign"
+    },
+    {
+      "trait_type": "Mental Activity",
+      "value": "Suspicious Squint"
+    },
+    {
+      "trait_type": "Tier",
+      "value": "Legendary"
+    }
+  ]
+}

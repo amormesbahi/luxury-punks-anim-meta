@@ -1,0 +1,85 @@
+{
+  "name": "Luxury Punks #705",
+  "description": "A high-end collection of luxury cybernetic punks with metallic assets.",
+  "image": "https://raw.githubusercontent.com/amormesbahi/luxury-punks-anim/main/images/705.svg",
+  "animation_url": "https://amormesbahi.github.io/luxury-punks-anim/html/705.html",
+  "external_url": "https://amormesbahi.github.io/luxury-punks-anim/html/705.html",
+  "attributes": [
+    {
+      "trait_type": "Primary Background",
+      "value": "Rose Scanline"
+    },
+    {
+      "trait_type": "Secondary Background",
+      "value": "Indigo Wave"
+    },
+    {
+      "trait_type": "Skin Tone",
+      "value": "Natural Beige"
+    },
+    {
+      "trait_type": "Archetype Base",
+      "value": "Heavy Ape Profile"
+    },
+    {
+      "trait_type": "Gender",
+      "value": "male"
+    },
+    {
+      "trait_type": "Headwear",
+      "value": "Bandana Wrap"
+    },
+    {
+      "trait_type": "Eyewear",
+      "value": "None"
+    },
+    {
+      "trait_type": "Facial Hair",
+      "value": "Clean Shaven"
+    },
+    {
+      "trait_type": "Lip Color",
+      "value": "None"
+    },
+    {
+      "trait_type": "Earring Set",
+      "value": "Diamond Chandelier"
+    },
+    {
+      "trait_type": "Neckwear",
+      "value": "Plasma Cyber Scarf"
+    },
+    {
+      "trait_type": "Mouth Accessory",
+      "value": "Titanium Mesh Cover"
+    },
+    {
+      "trait_type": "Primary Clothing",
+      "value": "Glass Fiber Moonlight"
+    },
+    {
+      "trait_type": "Secondary Clothing",
+      "value": "Graphic Tee"
+    },
+    {
+      "trait_type": "Primary Watch",
+      "value": "None"
+    },
+    {
+      "trait_type": "Secondary Watch",
+      "value": "Retro Digital Steel"
+    },
+    {
+      "trait_type": "Hand Interaction",
+      "value": "None"
+    },
+    {
+      "trait_type": "Mental Activity",
+      "value": "Pulsing Iris (Hypnotic)"
+    },
+    {
+      "trait_type": "Tier",
+      "value": "Common"
+    }
+  ]
+}

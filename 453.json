@@ -1,0 +1,85 @@
+{
+  "name": "Luxury Punks #453",
+  "description": "A high-end collection of luxury cybernetic punks with metallic assets.",
+  "image": "https://raw.githubusercontent.com/amormesbahi/luxury-punks-anim/main/images/453.svg",
+  "animation_url": "https://amormesbahi.github.io/luxury-punks-anim/html/453.html",
+  "external_url": "https://amormesbahi.github.io/luxury-punks-anim/html/453.html",
+  "attributes": [
+    {
+      "trait_type": "Primary Background",
+      "value": "Rose Pulse"
+    },
+    {
+      "trait_type": "Secondary Background",
+      "value": "Sky Circuit"
+    },
+    {
+      "trait_type": "Skin Tone",
+      "value": "Alien Indigo"
+    },
+    {
+      "trait_type": "Archetype Base",
+      "value": "Soft Female Profile"
+    },
+    {
+      "trait_type": "Gender",
+      "value": "female"
+    },
+    {
+      "trait_type": "Headwear",
+      "value": "Prismatic Blooming Flowers"
+    },
+    {
+      "trait_type": "Eyewear",
+      "value": "Crystal Orbit Specs (Animated)"
+    },
+    {
+      "trait_type": "Facial Hair",
+      "value": "None"
+    },
+    {
+      "trait_type": "Lip Color",
+      "value": "None"
+    },
+    {
+      "trait_type": "Earring Set",
+      "value": "Ruby Tear"
+    },
+    {
+      "trait_type": "Neckwear",
+      "value": "None"
+    },
+    {
+      "trait_type": "Mouth Accessory",
+      "value": "None"
+    },
+    {
+      "trait_type": "Primary Clothing",
+      "value": "Pinstripe Blazer"
+    },
+    {
+      "trait_type": "Secondary Clothing",
+      "value": "Diamond Dress"
+    },
+    {
+      "trait_type": "Primary Watch",
+      "value": "None"
+    },
+    {
+      "trait_type": "Secondary Watch",
+      "value": "Oyster Professional"
+    },
+    {
+      "trait_type": "Hand Interaction",
+      "value": "None"
+    },
+    {
+      "trait_type": "Mental Activity",
+      "value": "Rapid Eye Twitch"
+    },
+    {
+      "trait_type": "Tier",
+      "value": "Rare"
+    }
+  ]
+}

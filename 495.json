@@ -1,0 +1,85 @@
+{
+  "name": "Luxury Punks #495",
+  "description": "A high-end collection of luxury cybernetic punks with metallic assets.",
+  "image": "https://raw.githubusercontent.com/amormesbahi/luxury-punks-anim/main/images/495.svg",
+  "animation_url": "https://amormesbahi.github.io/luxury-punks-anim/html/495.html",
+  "external_url": "https://amormesbahi.github.io/luxury-punks-anim/html/495.html",
+  "attributes": [
+    {
+      "trait_type": "Primary Background",
+      "value": "Slate Glitch"
+    },
+    {
+      "trait_type": "Secondary Background",
+      "value": "Sky Wave"
+    },
+    {
+      "trait_type": "Skin Tone",
+      "value": "Fair Light"
+    },
+    {
+      "trait_type": "Archetype Base",
+      "value": "Sharp Angular Female"
+    },
+    {
+      "trait_type": "Gender",
+      "value": "female"
+    },
+    {
+      "trait_type": "Headwear",
+      "value": "Plasma Spikes (Animated)"
+    },
+    {
+      "trait_type": "Eyewear",
+      "value": "LEGENDARY: Plasma Storm Shield (Animated)"
+    },
+    {
+      "trait_type": "Facial Hair",
+      "value": "None"
+    },
+    {
+      "trait_type": "Lip Color",
+      "value": "Gold Plated Lips"
+    },
+    {
+      "trait_type": "Earring Set",
+      "value": "Gold Hoop"
+    },
+    {
+      "trait_type": "Neckwear",
+      "value": "Holographic Gold Stole"
+    },
+    {
+      "trait_type": "Mouth Accessory",
+      "value": "None"
+    },
+    {
+      "trait_type": "Primary Clothing",
+      "value": "Blossom Lily Elite"
+    },
+    {
+      "trait_type": "Secondary Clothing",
+      "value": "Raincoat"
+    },
+    {
+      "trait_type": "Primary Watch",
+      "value": "None"
+    },
+    {
+      "trait_type": "Secondary Watch",
+      "value": "Retro Digital Steel"
+    },
+    {
+      "trait_type": "Hand Interaction",
+      "value": "None"
+    },
+    {
+      "trait_type": "Mental Activity",
+      "value": "Pulsing Iris (Hypnotic)"
+    },
+    {
+      "trait_type": "Tier",
+      "value": "Common"
+    }
+  ]
+}

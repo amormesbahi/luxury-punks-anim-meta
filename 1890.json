@@ -1,0 +1,85 @@
+{
+  "name": "Luxury Punks #1890",
+  "description": "A high-end collection of luxury cybernetic punks with metallic assets.",
+  "image": "https://raw.githubusercontent.com/amormesbahi/luxury-punks-anim/main/images/1890.svg",
+  "animation_url": "https://amormesbahi.github.io/luxury-punks-anim/html/1890.html",
+  "external_url": "https://amormesbahi.github.io/luxury-punks-anim/html/1890.html",
+  "attributes": [
+    {
+      "trait_type": "Primary Background",
+      "value": "Orange Wave"
+    },
+    {
+      "trait_type": "Secondary Background",
+      "value": "Orange Static"
+    },
+    {
+      "trait_type": "Skin Tone",
+      "value": "Alien Indigo"
+    },
+    {
+      "trait_type": "Archetype Base",
+      "value": "Alien Female Profile"
+    },
+    {
+      "trait_type": "Gender",
+      "value": "female"
+    },
+    {
+      "trait_type": "Headwear",
+      "value": "Curly Pixie Cut"
+    },
+    {
+      "trait_type": "Eyewear",
+      "value": "Neon Glow Aviators (Animated)"
+    },
+    {
+      "trait_type": "Facial Hair",
+      "value": "None"
+    },
+    {
+      "trait_type": "Lip Color",
+      "value": "Gold Plated Lips"
+    },
+    {
+      "trait_type": "Earring Set",
+      "value": "Diamond Chandelier"
+    },
+    {
+      "trait_type": "Neckwear",
+      "value": "Chrome Tech Choker"
+    },
+    {
+      "trait_type": "Mouth Accessory",
+      "value": "None"
+    },
+    {
+      "trait_type": "Primary Clothing",
+      "value": "Silver Dress"
+    },
+    {
+      "trait_type": "Secondary Clothing",
+      "value": "Red Leather Jacket"
+    },
+    {
+      "trait_type": "Primary Watch",
+      "value": "None"
+    },
+    {
+      "trait_type": "Secondary Watch",
+      "value": "Luxury Gold Watch"
+    },
+    {
+      "trait_type": "Hand Interaction",
+      "value": "None"
+    },
+    {
+      "trait_type": "Mental Activity",
+      "value": "Static Punk"
+    },
+    {
+      "trait_type": "Tier",
+      "value": "Rare"
+    }
+  ]
+}

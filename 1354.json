@@ -1,0 +1,85 @@
+{
+  "name": "Luxury Punks #1354",
+  "description": "A high-end collection of luxury cybernetic punks with metallic assets.",
+  "image": "https://raw.githubusercontent.com/amormesbahi/luxury-punks-anim/main/images/1354.svg",
+  "animation_url": "https://amormesbahi.github.io/luxury-punks-anim/html/1354.html",
+  "external_url": "https://amormesbahi.github.io/luxury-punks-anim/html/1354.html",
+  "attributes": [
+    {
+      "trait_type": "Primary Background",
+      "value": "Cyan Particles"
+    },
+    {
+      "trait_type": "Secondary Background",
+      "value": "Indigo Pulse"
+    },
+    {
+      "trait_type": "Skin Tone",
+      "value": "Deep Mocha"
+    },
+    {
+      "trait_type": "Archetype Base",
+      "value": "Sharp Angular Female"
+    },
+    {
+      "trait_type": "Gender",
+      "value": "female"
+    },
+    {
+      "trait_type": "Headwear",
+      "value": "Silver Cyber Bob"
+    },
+    {
+      "trait_type": "Eyewear",
+      "value": "None"
+    },
+    {
+      "trait_type": "Facial Hair",
+      "value": "None"
+    },
+    {
+      "trait_type": "Lip Color",
+      "value": "Dark Purple Lips"
+    },
+    {
+      "trait_type": "Earring Set",
+      "value": "None"
+    },
+    {
+      "trait_type": "Neckwear",
+      "value": "Carbon Fiber Chain"
+    },
+    {
+      "trait_type": "Mouth Accessory",
+      "value": "Ethereal Ghost Guard (Animated)"
+    },
+    {
+      "trait_type": "Primary Clothing",
+      "value": "Nerdy Leather Chrome"
+    },
+    {
+      "trait_type": "Secondary Clothing",
+      "value": "Royal Gown"
+    },
+    {
+      "trait_type": "Primary Watch",
+      "value": "None"
+    },
+    {
+      "trait_type": "Secondary Watch",
+      "value": "Luxury Gold Watch"
+    },
+    {
+      "trait_type": "Hand Interaction",
+      "value": "None"
+    },
+    {
+      "trait_type": "Mental Activity",
+      "value": "Static Punk"
+    },
+    {
+      "trait_type": "Tier",
+      "value": "Common"
+    }
+  ]
+}

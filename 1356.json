@@ -1,0 +1,85 @@
+{
+  "name": "Luxury Punks #1356",
+  "description": "A high-end collection of luxury cybernetic punks with metallic assets.",
+  "image": "https://raw.githubusercontent.com/amormesbahi/luxury-punks-anim/main/images/1356.svg",
+  "animation_url": "https://amormesbahi.github.io/luxury-punks-anim/html/1356.html",
+  "external_url": "https://amormesbahi.github.io/luxury-punks-anim/html/1356.html",
+  "attributes": [
+    {
+      "trait_type": "Primary Background",
+      "value": "Rose Matrix"
+    },
+    {
+      "trait_type": "Secondary Background",
+      "value": "Orange Circuit"
+    },
+    {
+      "trait_type": "Skin Tone",
+      "value": "Deep Mocha"
+    },
+    {
+      "trait_type": "Archetype Base",
+      "value": "Male Profile"
+    },
+    {
+      "trait_type": "Gender",
+      "value": "male"
+    },
+    {
+      "trait_type": "Headwear",
+      "value": "None"
+    },
+    {
+      "trait_type": "Eyewear",
+      "value": "Neon Skull Goggles (Animated)"
+    },
+    {
+      "trait_type": "Facial Hair",
+      "value": "Full Bushy Beard"
+    },
+    {
+      "trait_type": "Lip Color",
+      "value": "None"
+    },
+    {
+      "trait_type": "Earring Set",
+      "value": "None"
+    },
+    {
+      "trait_type": "Neckwear",
+      "value": "Plasma Cyber Scarf"
+    },
+    {
+      "trait_type": "Mouth Accessory",
+      "value": "Chrome Spike Mask"
+    },
+    {
+      "trait_type": "Primary Clothing",
+      "value": "Gold Chainmail"
+    },
+    {
+      "trait_type": "Secondary Clothing",
+      "value": "Hazard Suit"
+    },
+    {
+      "trait_type": "Primary Watch",
+      "value": "None"
+    },
+    {
+      "trait_type": "Secondary Watch",
+      "value": "Oyster Professional"
+    },
+    {
+      "trait_type": "Hand Interaction",
+      "value": "None"
+    },
+    {
+      "trait_type": "Mental Activity",
+      "value": "Active Smoker & Blinking"
+    },
+    {
+      "trait_type": "Tier",
+      "value": "Rare"
+    }
+  ]
+}

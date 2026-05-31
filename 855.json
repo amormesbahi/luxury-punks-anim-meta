@@ -1,0 +1,85 @@
+{
+  "name": "Luxury Punks #855",
+  "description": "A high-end collection of luxury cybernetic punks with metallic assets.",
+  "image": "https://raw.githubusercontent.com/amormesbahi/luxury-punks-anim/main/images/855.svg",
+  "animation_url": "https://amormesbahi.github.io/luxury-punks-anim/html/855.html",
+  "external_url": "https://amormesbahi.github.io/luxury-punks-anim/html/855.html",
+  "attributes": [
+    {
+      "trait_type": "Primary Background",
+      "value": "Amber Static"
+    },
+    {
+      "trait_type": "Secondary Background",
+      "value": "Indigo Particles"
+    },
+    {
+      "trait_type": "Skin Tone",
+      "value": "Natural Beige"
+    },
+    {
+      "trait_type": "Archetype Base",
+      "value": "Sharp Angular Female"
+    },
+    {
+      "trait_type": "Gender",
+      "value": "female"
+    },
+    {
+      "trait_type": "Headwear",
+      "value": "Obsidian Live Spikes"
+    },
+    {
+      "trait_type": "Eyewear",
+      "value": "Platinum Half-Rim"
+    },
+    {
+      "trait_type": "Facial Hair",
+      "value": "None"
+    },
+    {
+      "trait_type": "Lip Color",
+      "value": "Neon Cyan Lips"
+    },
+    {
+      "trait_type": "Earring Set",
+      "value": "None"
+    },
+    {
+      "trait_type": "Neckwear",
+      "value": "Neon Quantum Scarf"
+    },
+    {
+      "trait_type": "Mouth Accessory",
+      "value": "None"
+    },
+    {
+      "trait_type": "Primary Clothing",
+      "value": "Gold Kimono"
+    },
+    {
+      "trait_type": "Secondary Clothing",
+      "value": "Blossom Lily Gold"
+    },
+    {
+      "trait_type": "Primary Watch",
+      "value": "None"
+    },
+    {
+      "trait_type": "Secondary Watch",
+      "value": "Retro Digital Steel"
+    },
+    {
+      "trait_type": "Hand Interaction",
+      "value": "None"
+    },
+    {
+      "trait_type": "Mental Activity",
+      "value": "Scanning Cyber Laser"
+    },
+    {
+      "trait_type": "Tier",
+      "value": "Rare"
+    }
+  ]
+}

@@ -1,0 +1,85 @@
+{
+  "name": "Luxury Punks #345",
+  "description": "A high-end collection of luxury cybernetic punks with metallic assets.",
+  "image": "https://raw.githubusercontent.com/amormesbahi/luxury-punks-anim/main/images/345.svg",
+  "animation_url": "https://amormesbahi.github.io/luxury-punks-anim/html/345.html",
+  "external_url": "https://amormesbahi.github.io/luxury-punks-anim/html/345.html",
+  "attributes": [
+    {
+      "trait_type": "Primary Background",
+      "value": "Violet Particles"
+    },
+    {
+      "trait_type": "Secondary Background",
+      "value": "Indigo Pulse"
+    },
+    {
+      "trait_type": "Skin Tone",
+      "value": "Glacier Blue"
+    },
+    {
+      "trait_type": "Archetype Base",
+      "value": "Male Profile"
+    },
+    {
+      "trait_type": "Gender",
+      "value": "male"
+    },
+    {
+      "trait_type": "Headwear",
+      "value": "None"
+    },
+    {
+      "trait_type": "Eyewear",
+      "value": "Plasma Edge Visor (Animated)"
+    },
+    {
+      "trait_type": "Facial Hair",
+      "value": "Clean Shaven"
+    },
+    {
+      "trait_type": "Lip Color",
+      "value": "None"
+    },
+    {
+      "trait_type": "Earring Set",
+      "value": "None"
+    },
+    {
+      "trait_type": "Neckwear",
+      "value": "Rose Gold Rope"
+    },
+    {
+      "trait_type": "Mouth Accessory",
+      "value": "None"
+    },
+    {
+      "trait_type": "Primary Clothing",
+      "value": "Brick Domino Copper"
+    },
+    {
+      "trait_type": "Secondary Clothing",
+      "value": "Bronze Chainmail"
+    },
+    {
+      "trait_type": "Primary Watch",
+      "value": "None"
+    },
+    {
+      "trait_type": "Secondary Watch",
+      "value": "Oyster Professional"
+    },
+    {
+      "trait_type": "Hand Interaction",
+      "value": "None"
+    },
+    {
+      "trait_type": "Mental Activity",
+      "value": "Active Smoker & Blinking"
+    },
+    {
+      "trait_type": "Tier",
+      "value": "Common"
+    }
+  ]
+}

@@ -1,0 +1,85 @@
+{
+  "name": "Luxury Punks #1660",
+  "description": "A high-end collection of luxury cybernetic punks with metallic assets.",
+  "image": "https://raw.githubusercontent.com/amormesbahi/luxury-punks-anim/main/images/1660.svg",
+  "animation_url": "https://amormesbahi.github.io/luxury-punks-anim/html/1660.html",
+  "external_url": "https://amormesbahi.github.io/luxury-punks-anim/html/1660.html",
+  "attributes": [
+    {
+      "trait_type": "Primary Background",
+      "value": "Magenta Pulse"
+    },
+    {
+      "trait_type": "Secondary Background",
+      "value": "Lime Glitch"
+    },
+    {
+      "trait_type": "Skin Tone",
+      "value": "Fair Light"
+    },
+    {
+      "trait_type": "Archetype Base",
+      "value": "Alien Female Profile"
+    },
+    {
+      "trait_type": "Gender",
+      "value": "female"
+    },
+    {
+      "trait_type": "Headwear",
+      "value": "Diamond Halo"
+    },
+    {
+      "trait_type": "Eyewear",
+      "value": "Sapphire Shield Visor"
+    },
+    {
+      "trait_type": "Facial Hair",
+      "value": "None"
+    },
+    {
+      "trait_type": "Lip Color",
+      "value": "None"
+    },
+    {
+      "trait_type": "Earring Set",
+      "value": "None"
+    },
+    {
+      "trait_type": "Neckwear",
+      "value": "Floating Silver Disc"
+    },
+    {
+      "trait_type": "Mouth Accessory",
+      "value": "None"
+    },
+    {
+      "trait_type": "Primary Clothing",
+      "value": "Cyber Armor"
+    },
+    {
+      "trait_type": "Secondary Clothing",
+      "value": "Shadow Cloak"
+    },
+    {
+      "trait_type": "Primary Watch",
+      "value": "None"
+    },
+    {
+      "trait_type": "Secondary Watch",
+      "value": "Luxury Gold Watch"
+    },
+    {
+      "trait_type": "Hand Interaction",
+      "value": "None"
+    },
+    {
+      "trait_type": "Mental Activity",
+      "value": "Active Smoker & Blinking"
+    },
+    {
+      "trait_type": "Tier",
+      "value": "Common"
+    }
+  ]
+}

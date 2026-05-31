@@ -1,0 +1,85 @@
+{
+  "name": "Luxury Punks #2027",
+  "description": "A high-end collection of luxury cybernetic punks with metallic assets.",
+  "image": "https://raw.githubusercontent.com/amormesbahi/luxury-punks-anim/main/images/2027.svg",
+  "animation_url": "https://amormesbahi.github.io/luxury-punks-anim/html/2027.html",
+  "external_url": "https://amormesbahi.github.io/luxury-punks-anim/html/2027.html",
+  "attributes": [
+    {
+      "trait_type": "Primary Background",
+      "value": "Amber Wave"
+    },
+    {
+      "trait_type": "Secondary Background",
+      "value": "Lime Orbit"
+    },
+    {
+      "trait_type": "Skin Tone",
+      "value": "Crimson Demon"
+    },
+    {
+      "trait_type": "Archetype Base",
+      "value": "Soft Female Profile"
+    },
+    {
+      "trait_type": "Gender",
+      "value": "female"
+    },
+    {
+      "trait_type": "Headwear",
+      "value": "None"
+    },
+    {
+      "trait_type": "Eyewear",
+      "value": "Ruby Studded Wayfarers"
+    },
+    {
+      "trait_type": "Facial Hair",
+      "value": "None"
+    },
+    {
+      "trait_type": "Lip Color",
+      "value": "Neon Cyan Lips"
+    },
+    {
+      "trait_type": "Earring Set",
+      "value": "None"
+    },
+    {
+      "trait_type": "Neckwear",
+      "value": "Neon Onyx Gaiter"
+    },
+    {
+      "trait_type": "Mouth Accessory",
+      "value": "Supernova Pulse (Animated)"
+    },
+    {
+      "trait_type": "Primary Clothing",
+      "value": "Neon Dress"
+    },
+    {
+      "trait_type": "Secondary Clothing",
+      "value": "Velvet Gown"
+    },
+    {
+      "trait_type": "Primary Watch",
+      "value": "None"
+    },
+    {
+      "trait_type": "Secondary Watch",
+      "value": "Royal Octagon"
+    },
+    {
+      "trait_type": "Hand Interaction",
+      "value": "None"
+    },
+    {
+      "trait_type": "Mental Activity",
+      "value": "Active Smoker & Blinking"
+    },
+    {
+      "trait_type": "Tier",
+      "value": "Rare"
+    }
+  ]
+}

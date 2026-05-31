@@ -1,0 +1,85 @@
+{
+  "name": "Luxury Punks #2139",
+  "description": "A high-end collection of luxury cybernetic punks with metallic assets.",
+  "image": "https://raw.githubusercontent.com/amormesbahi/luxury-punks-anim/main/images/2139.svg",
+  "animation_url": "https://amormesbahi.github.io/luxury-punks-anim/html/2139.html",
+  "external_url": "https://amormesbahi.github.io/luxury-punks-anim/html/2139.html",
+  "attributes": [
+    {
+      "trait_type": "Primary Background",
+      "value": "Violet Particles"
+    },
+    {
+      "trait_type": "Secondary Background",
+      "value": "Amber Grid"
+    },
+    {
+      "trait_type": "Skin Tone",
+      "value": "Fair Light"
+    },
+    {
+      "trait_type": "Archetype Base",
+      "value": "Sharp Angular Female"
+    },
+    {
+      "trait_type": "Gender",
+      "value": "female"
+    },
+    {
+      "trait_type": "Headwear",
+      "value": "Cyber Blooming Flowers"
+    },
+    {
+      "trait_type": "Eyewear",
+      "value": "None"
+    },
+    {
+      "trait_type": "Facial Hair",
+      "value": "None"
+    },
+    {
+      "trait_type": "Lip Color",
+      "value": "Diamond Studded Lips"
+    },
+    {
+      "trait_type": "Earring Set",
+      "value": "Diamond Stud"
+    },
+    {
+      "trait_type": "Neckwear",
+      "value": "Copper Industrial Link"
+    },
+    {
+      "trait_type": "Mouth Accessory",
+      "value": "Platinum Punk Shield"
+    },
+    {
+      "trait_type": "Primary Clothing",
+      "value": "Wavy Ships Deep Sea"
+    },
+    {
+      "trait_type": "Secondary Clothing",
+      "value": "White Dress"
+    },
+    {
+      "trait_type": "Primary Watch",
+      "value": "None"
+    },
+    {
+      "trait_type": "Secondary Watch",
+      "value": "Royal Octagon"
+    },
+    {
+      "trait_type": "Hand Interaction",
+      "value": "None"
+    },
+    {
+      "trait_type": "Mental Activity",
+      "value": "Static Punk"
+    },
+    {
+      "trait_type": "Tier",
+      "value": "Common"
+    }
+  ]
+}

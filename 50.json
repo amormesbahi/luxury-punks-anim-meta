@@ -1,0 +1,85 @@
+{
+  "name": "Legendary Punk #50",
+  "description": "A high-end collection of luxury cybernetic punks with metallic assets.",
+  "image": "https://raw.githubusercontent.com/amormesbahi/luxury-punks-anim/main/images/50.svg",
+  "animation_url": "https://amormesbahi.github.io/luxury-punks-anim/html/50.html",
+  "external_url": "https://amormesbahi.github.io/luxury-punks-anim/html/50.html",
+  "attributes": [
+    {
+      "trait_type": "Primary Background",
+      "value": "Nebula Cloud #51"
+    },
+    {
+      "trait_type": "Secondary Background",
+      "value": "Lime Glitch"
+    },
+    {
+      "trait_type": "Skin Tone",
+      "value": "Cosmic Galaxy"
+    },
+    {
+      "trait_type": "Archetype Base",
+      "value": "Alien Profile"
+    },
+    {
+      "trait_type": "Gender",
+      "value": "male"
+    },
+    {
+      "trait_type": "Headwear",
+      "value": "Digital Horns"
+    },
+    {
+      "trait_type": "Eyewear",
+      "value": "LEGENDARY: Galactic Orbit Lens (Animated)"
+    },
+    {
+      "trait_type": "Facial Hair",
+      "value": "Shadow Beard"
+    },
+    {
+      "trait_type": "Lip Color",
+      "value": "None"
+    },
+    {
+      "trait_type": "Earring Set",
+      "value": "Emerald Stud"
+    },
+    {
+      "trait_type": "Neckwear",
+      "value": "Chrome Tech Choker"
+    },
+    {
+      "trait_type": "Mouth Accessory",
+      "value": "None"
+    },
+    {
+      "trait_type": "Primary Clothing",
+      "value": "Cyber Suit"
+    },
+    {
+      "trait_type": "Secondary Clothing",
+      "value": "Pinstripe Suit"
+    },
+    {
+      "trait_type": "Primary Watch",
+      "value": "LEGENDARY: Infrared"
+    },
+    {
+      "trait_type": "Secondary Watch",
+      "value": "Luxury Gold Watch"
+    },
+    {
+      "trait_type": "Hand Interaction",
+      "value": "Pointing Hand"
+    },
+    {
+      "trait_type": "Mental Activity",
+      "value": "Static Punk"
+    },
+    {
+      "trait_type": "Tier",
+      "value": "Legendary"
+    }
+  ]
+}

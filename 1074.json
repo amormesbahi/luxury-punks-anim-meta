@@ -1,0 +1,105 @@
+{
+  "name": "Luxury Punks #1074",
+  "description": "A high-end collection of luxury cybernetic punks with metallic assets.",
+  "image": "https://raw.githubusercontent.com/amormesbahi/luxury-punks-anim/main/images/1074.svg",
+  "animation_url": "https://amormesbahi.github.io/luxury-punks-anim/html/1074.html",
+  "external_url": "https://amormesbahi.github.io/luxury-punks-anim/html/1074.html",
+  "attributes": [
+    {
+      "trait_type": "Primary Background",
+      "value": "Slate Glitch"
+    },
+    {
+      "trait_type": "Secondary Background",
+      "value": "Cyan Wave"
+    },
+    {
+      "trait_type": "Skin Tone",
+      "value": "Ape Gold"
+    },
+    {
+      "trait_type": "Archetype Base",
+      "value": "Soft Female Profile"
+    },
+    {
+      "trait_type": "Gender",
+      "value": "female"
+    },
+    {
+      "trait_type": "Headwear",
+      "value": "Side Ponytail"
+    },
+    {
+      "trait_type": "Eyewear",
+      "value": "Standard Eye"
+    },
+    {
+      "trait_type": "Facial Hair",
+      "value": "None"
+    },
+    {
+      "trait_type": "Lip Color",
+      "value": "Gold Plated Lips"
+    },
+    {
+      "trait_type": "Earring Set",
+      "value": "Diamond Chandelier"
+    },
+    {
+      "trait_type": "Neckwear",
+      "value": "Golden Key Pendant"
+    },
+    {
+      "trait_type": "Mouth Accessory",
+      "value": "Rainbow Pulse Mask (Animated)"
+    },
+    {
+      "trait_type": "Primary Clothing",
+      "value": "Silk Blouse"
+    },
+    {
+      "trait_type": "Secondary Clothing",
+      "value": "Cyber Poncho"
+    },
+    {
+      "trait_type": "Primary Watch",
+      "value": "Oyster Professional"
+    },
+    {
+      "trait_type": "Secondary Watch",
+      "value": "Retro Digital Steel"
+    },
+    {
+      "trait_type": "Hand Interaction",
+      "value": "Pointing Hand"
+    },
+    {
+      "trait_type": "Mental Activity",
+      "value": "Active Smoker & Blinking"
+    },
+    {
+      "trait_type": "Tier",
+      "value": "Common"
+    },
+    {
+      "trait_type": "Watch Case",
+      "value": "Star Crown"
+    },
+    {
+      "trait_type": "Watch Bezel",
+      "value": "Diver Base"
+    },
+    {
+      "trait_type": "Watch Dial",
+      "value": "Chronograph"
+    },
+    {
+      "trait_type": "Watch Metal",
+      "value": "Matte Black (PVD)"
+    },
+    {
+      "trait_type": "Watch Face",
+      "value": "Salmon"
+    }
+  ]
+}

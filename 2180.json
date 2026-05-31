@@ -1,0 +1,105 @@
+{
+  "name": "Luxury Punks #2180",
+  "description": "A high-end collection of luxury cybernetic punks with metallic assets.",
+  "image": "https://raw.githubusercontent.com/amormesbahi/luxury-punks-anim/main/images/2180.svg",
+  "animation_url": "https://amormesbahi.github.io/luxury-punks-anim/html/2180.html",
+  "external_url": "https://amormesbahi.github.io/luxury-punks-anim/html/2180.html",
+  "attributes": [
+    {
+      "trait_type": "Primary Background",
+      "value": "Orange Grid"
+    },
+    {
+      "trait_type": "Secondary Background",
+      "value": "Amber Wave"
+    },
+    {
+      "trait_type": "Skin Tone",
+      "value": "Obsidian"
+    },
+    {
+      "trait_type": "Archetype Base",
+      "value": "Alien Profile"
+    },
+    {
+      "trait_type": "Gender",
+      "value": "male"
+    },
+    {
+      "trait_type": "Headwear",
+      "value": "None"
+    },
+    {
+      "trait_type": "Eyewear",
+      "value": "None"
+    },
+    {
+      "trait_type": "Facial Hair",
+      "value": "Chinstrap"
+    },
+    {
+      "trait_type": "Lip Color",
+      "value": "None"
+    },
+    {
+      "trait_type": "Earring Set",
+      "value": "None"
+    },
+    {
+      "trait_type": "Neckwear",
+      "value": "None"
+    },
+    {
+      "trait_type": "Mouth Accessory",
+      "value": "None"
+    },
+    {
+      "trait_type": "Primary Clothing",
+      "value": "Plaid Shirt"
+    },
+    {
+      "trait_type": "Secondary Clothing",
+      "value": "Gold Chainmail"
+    },
+    {
+      "trait_type": "Primary Watch",
+      "value": "Cyber Holograph"
+    },
+    {
+      "trait_type": "Secondary Watch",
+      "value": "Luxury Gold Watch"
+    },
+    {
+      "trait_type": "Hand Interaction",
+      "value": "Pointing Hand"
+    },
+    {
+      "trait_type": "Mental Activity",
+      "value": "Rapid Eye Twitch"
+    },
+    {
+      "trait_type": "Tier",
+      "value": "Common"
+    },
+    {
+      "trait_type": "Watch Case",
+      "value": "Gear Tourbillon"
+    },
+    {
+      "trait_type": "Watch Bezel",
+      "value": "GMT Split"
+    },
+    {
+      "trait_type": "Watch Dial",
+      "value": "Waffle (Tapisserie)"
+    },
+    {
+      "trait_type": "Watch Metal",
+      "value": "Stainless Steel"
+    },
+    {
+      "trait_type": "Watch Face",
+      "value": "Snow White"
+    }
+  ]
+}

@@ -1,0 +1,85 @@
+{
+  "name": "Luxury Punks #315",
+  "description": "A high-end collection of luxury cybernetic punks with metallic assets.",
+  "image": "https://raw.githubusercontent.com/amormesbahi/luxury-punks-anim/main/images/315.svg",
+  "animation_url": "https://amormesbahi.github.io/luxury-punks-anim/html/315.html",
+  "external_url": "https://amormesbahi.github.io/luxury-punks-anim/html/315.html",
+  "attributes": [
+    {
+      "trait_type": "Primary Background",
+      "value": "Violet Static"
+    },
+    {
+      "trait_type": "Secondary Background",
+      "value": "Magenta Particles"
+    },
+    {
+      "trait_type": "Skin Tone",
+      "value": "Rich Brown"
+    },
+    {
+      "trait_type": "Archetype Base",
+      "value": "Alien Profile"
+    },
+    {
+      "trait_type": "Gender",
+      "value": "male"
+    },
+    {
+      "trait_type": "Headwear",
+      "value": "Blond Afro"
+    },
+    {
+      "trait_type": "Eyewear",
+      "value": "Onyx Round Frames"
+    },
+    {
+      "trait_type": "Facial Hair",
+      "value": "Clean Shaven"
+    },
+    {
+      "trait_type": "Lip Color",
+      "value": "None"
+    },
+    {
+      "trait_type": "Earring Set",
+      "value": "Ruby Tear"
+    },
+    {
+      "trait_type": "Neckwear",
+      "value": "Triple Stack Gold"
+    },
+    {
+      "trait_type": "Mouth Accessory",
+      "value": "None"
+    },
+    {
+      "trait_type": "Primary Clothing",
+      "value": "Holographic Tuxedo"
+    },
+    {
+      "trait_type": "Secondary Clothing",
+      "value": "Samurai Armor"
+    },
+    {
+      "trait_type": "Primary Watch",
+      "value": "None"
+    },
+    {
+      "trait_type": "Secondary Watch",
+      "value": "Luxury Gold Watch"
+    },
+    {
+      "trait_type": "Hand Interaction",
+      "value": "None"
+    },
+    {
+      "trait_type": "Mental Activity",
+      "value": "Scanning Cyber Laser"
+    },
+    {
+      "trait_type": "Tier",
+      "value": "Rare"
+    }
+  ]
+}

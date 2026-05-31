@@ -1,0 +1,105 @@
+{
+  "name": "Luxury Punks #1072",
+  "description": "A high-end collection of luxury cybernetic punks with metallic assets.",
+  "image": "https://raw.githubusercontent.com/amormesbahi/luxury-punks-anim/main/images/1072.svg",
+  "animation_url": "https://amormesbahi.github.io/luxury-punks-anim/html/1072.html",
+  "external_url": "https://amormesbahi.github.io/luxury-punks-anim/html/1072.html",
+  "attributes": [
+    {
+      "trait_type": "Primary Background",
+      "value": "Sky Glitch"
+    },
+    {
+      "trait_type": "Secondary Background",
+      "value": "Cyan Orbit"
+    },
+    {
+      "trait_type": "Skin Tone",
+      "value": "Deep Mocha"
+    },
+    {
+      "trait_type": "Archetype Base",
+      "value": "Sharp Angular Female"
+    },
+    {
+      "trait_type": "Gender",
+      "value": "female"
+    },
+    {
+      "trait_type": "Headwear",
+      "value": "Prismatic Circles"
+    },
+    {
+      "trait_type": "Eyewear",
+      "value": "None"
+    },
+    {
+      "trait_type": "Facial Hair",
+      "value": "None"
+    },
+    {
+      "trait_type": "Lip Color",
+      "value": "None"
+    },
+    {
+      "trait_type": "Earring Set",
+      "value": "Neon Ring"
+    },
+    {
+      "trait_type": "Neckwear",
+      "value": "Floating Sapphire Gaiter"
+    },
+    {
+      "trait_type": "Mouth Accessory",
+      "value": "Matrix Code Mask (Animated)"
+    },
+    {
+      "trait_type": "Primary Clothing",
+      "value": "Neon Dress"
+    },
+    {
+      "trait_type": "Secondary Clothing",
+      "value": "Blossom Lily Emerald"
+    },
+    {
+      "trait_type": "Primary Watch",
+      "value": "Random Custom Watch"
+    },
+    {
+      "trait_type": "Secondary Watch",
+      "value": "Oyster Professional"
+    },
+    {
+      "trait_type": "Hand Interaction",
+      "value": "Pointing Hand"
+    },
+    {
+      "trait_type": "Mental Activity",
+      "value": "Rapid Eye Twitch"
+    },
+    {
+      "trait_type": "Tier",
+      "value": "Common"
+    },
+    {
+      "trait_type": "Watch Case",
+      "value": "Cushion"
+    },
+    {
+      "trait_type": "Watch Bezel",
+      "value": "Celtic Knotwork"
+    },
+    {
+      "trait_type": "Watch Dial",
+      "value": "Chronograph"
+    },
+    {
+      "trait_type": "Watch Metal",
+      "value": "Rose Gold"
+    },
+    {
+      "trait_type": "Watch Face",
+      "value": "Onyx Black"
+    }
+  ]
+}

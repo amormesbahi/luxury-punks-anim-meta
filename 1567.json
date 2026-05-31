@@ -1,0 +1,85 @@
+{
+  "name": "Luxury Punks #1567",
+  "description": "A high-end collection of luxury cybernetic punks with metallic assets.",
+  "image": "https://raw.githubusercontent.com/amormesbahi/luxury-punks-anim/main/images/1567.svg",
+  "animation_url": "https://amormesbahi.github.io/luxury-punks-anim/html/1567.html",
+  "external_url": "https://amormesbahi.github.io/luxury-punks-anim/html/1567.html",
+  "attributes": [
+    {
+      "trait_type": "Primary Background",
+      "value": "Amber Wave"
+    },
+    {
+      "trait_type": "Secondary Background",
+      "value": "Amber Pulse"
+    },
+    {
+      "trait_type": "Skin Tone",
+      "value": "Rich Brown"
+    },
+    {
+      "trait_type": "Archetype Base",
+      "value": "Heavy Ape Profile"
+    },
+    {
+      "trait_type": "Gender",
+      "value": "male"
+    },
+    {
+      "trait_type": "Headwear",
+      "value": "Spectral Blooming Flowers"
+    },
+    {
+      "trait_type": "Eyewear",
+      "value": "Rose Gold Cat-Eye"
+    },
+    {
+      "trait_type": "Facial Hair",
+      "value": "Shadow Beard"
+    },
+    {
+      "trait_type": "Lip Color",
+      "value": "None"
+    },
+    {
+      "trait_type": "Earring Set",
+      "value": "None"
+    },
+    {
+      "trait_type": "Neckwear",
+      "value": "Fur Stole"
+    },
+    {
+      "trait_type": "Mouth Accessory",
+      "value": "None"
+    },
+    {
+      "trait_type": "Primary Clothing",
+      "value": "Neon Tank Top"
+    },
+    {
+      "trait_type": "Secondary Clothing",
+      "value": "Plaid Shirt"
+    },
+    {
+      "trait_type": "Primary Watch",
+      "value": "None"
+    },
+    {
+      "trait_type": "Secondary Watch",
+      "value": "Royal Octagon"
+    },
+    {
+      "trait_type": "Hand Interaction",
+      "value": "None"
+    },
+    {
+      "trait_type": "Mental Activity",
+      "value": "Pulsing Iris (Hypnotic)"
+    },
+    {
+      "trait_type": "Tier",
+      "value": "Common"
+    }
+  ]
+}

@@ -1,0 +1,85 @@
+{
+  "name": "Luxury Punks #2077",
+  "description": "A high-end collection of luxury cybernetic punks with metallic assets.",
+  "image": "https://raw.githubusercontent.com/amormesbahi/luxury-punks-anim/main/images/2077.svg",
+  "animation_url": "https://amormesbahi.github.io/luxury-punks-anim/html/2077.html",
+  "external_url": "https://amormesbahi.github.io/luxury-punks-anim/html/2077.html",
+  "attributes": [
+    {
+      "trait_type": "Primary Background",
+      "value": "Indigo Static"
+    },
+    {
+      "trait_type": "Secondary Background",
+      "value": "Magenta Scanline"
+    },
+    {
+      "trait_type": "Skin Tone",
+      "value": "Natural Beige"
+    },
+    {
+      "trait_type": "Archetype Base",
+      "value": "Male Profile"
+    },
+    {
+      "trait_type": "Gender",
+      "value": "male"
+    },
+    {
+      "trait_type": "Headwear",
+      "value": "Forward Cap"
+    },
+    {
+      "trait_type": "Eyewear",
+      "value": "None"
+    },
+    {
+      "trait_type": "Facial Hair",
+      "value": "Shadow Beard"
+    },
+    {
+      "trait_type": "Lip Color",
+      "value": "None"
+    },
+    {
+      "trait_type": "Earring Set",
+      "value": "None"
+    },
+    {
+      "trait_type": "Neckwear",
+      "value": "Pulsing Cyber Rope"
+    },
+    {
+      "trait_type": "Mouth Accessory",
+      "value": "Radiant Sun Breather (Animated)"
+    },
+    {
+      "trait_type": "Primary Clothing",
+      "value": "Holographic Jacket"
+    },
+    {
+      "trait_type": "Secondary Clothing",
+      "value": "Obsidian Armor"
+    },
+    {
+      "trait_type": "Primary Watch",
+      "value": "None"
+    },
+    {
+      "trait_type": "Secondary Watch",
+      "value": "Royal Octagon"
+    },
+    {
+      "trait_type": "Hand Interaction",
+      "value": "None"
+    },
+    {
+      "trait_type": "Mental Activity",
+      "value": "Static Punk"
+    },
+    {
+      "trait_type": "Tier",
+      "value": "Common"
+    }
+  ]
+}

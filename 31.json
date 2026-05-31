@@ -1,0 +1,85 @@
+{
+  "name": "Legendary Punk #31",
+  "description": "A high-end collection of luxury cybernetic punks with metallic assets.",
+  "image": "https://raw.githubusercontent.com/amormesbahi/luxury-punks-anim/main/images/31.svg",
+  "animation_url": "https://amormesbahi.github.io/luxury-punks-anim/html/31.html",
+  "external_url": "https://amormesbahi.github.io/luxury-punks-anim/html/31.html",
+  "attributes": [
+    {
+      "trait_type": "Primary Background",
+      "value": "Cyber Punk Night #32"
+    },
+    {
+      "trait_type": "Secondary Background",
+      "value": "Magenta Pulse"
+    },
+    {
+      "trait_type": "Skin Tone",
+      "value": "Neon Skeleton"
+    },
+    {
+      "trait_type": "Archetype Base",
+      "value": "Alien Female Profile"
+    },
+    {
+      "trait_type": "Gender",
+      "value": "female"
+    },
+    {
+      "trait_type": "Headwear",
+      "value": "Digital Horns"
+    },
+    {
+      "trait_type": "Eyewear",
+      "value": "LEGENDARY: Liquid Gold Drip (Animated)"
+    },
+    {
+      "trait_type": "Facial Hair",
+      "value": "None"
+    },
+    {
+      "trait_type": "Lip Color",
+      "value": "Neon Cyan Lips"
+    },
+    {
+      "trait_type": "Earring Set",
+      "value": "None"
+    },
+    {
+      "trait_type": "Neckwear",
+      "value": "Pulsing Obsidian Disc"
+    },
+    {
+      "trait_type": "Mouth Accessory",
+      "value": "Amethyst Gem Guard"
+    },
+    {
+      "trait_type": "Primary Clothing",
+      "value": "Spiked Jacket"
+    },
+    {
+      "trait_type": "Secondary Clothing",
+      "value": "Wavy Ships Deep Sea"
+    },
+    {
+      "trait_type": "Primary Watch",
+      "value": "LEGENDARY: Matrix Grid"
+    },
+    {
+      "trait_type": "Secondary Watch",
+      "value": "Retro Digital Steel"
+    },
+    {
+      "trait_type": "Hand Interaction",
+      "value": "Pointing Hand"
+    },
+    {
+      "trait_type": "Mental Activity",
+      "value": "Suspicious Squint"
+    },
+    {
+      "trait_type": "Tier",
+      "value": "Legendary"
+    }
+  ]
+}

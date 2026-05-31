@@ -1,0 +1,85 @@
+{
+  "name": "Luxury Punks #1686",
+  "description": "A high-end collection of luxury cybernetic punks with metallic assets.",
+  "image": "https://raw.githubusercontent.com/amormesbahi/luxury-punks-anim/main/images/1686.svg",
+  "animation_url": "https://amormesbahi.github.io/luxury-punks-anim/html/1686.html",
+  "external_url": "https://amormesbahi.github.io/luxury-punks-anim/html/1686.html",
+  "attributes": [
+    {
+      "trait_type": "Primary Background",
+      "value": "Indigo Grid"
+    },
+    {
+      "trait_type": "Secondary Background",
+      "value": "Lime Grid"
+    },
+    {
+      "trait_type": "Skin Tone",
+      "value": "Fair Light"
+    },
+    {
+      "trait_type": "Archetype Base",
+      "value": "Soft Female Profile"
+    },
+    {
+      "trait_type": "Gender",
+      "value": "female"
+    },
+    {
+      "trait_type": "Headwear",
+      "value": "Obsidian Blooming Flowers"
+    },
+    {
+      "trait_type": "Eyewear",
+      "value": "Gold Heartbeat Frames (Animated)"
+    },
+    {
+      "trait_type": "Facial Hair",
+      "value": "None"
+    },
+    {
+      "trait_type": "Lip Color",
+      "value": "Dark Purple Lips"
+    },
+    {
+      "trait_type": "Earring Set",
+      "value": "Emerald Stud"
+    },
+    {
+      "trait_type": "Neckwear",
+      "value": "None"
+    },
+    {
+      "trait_type": "Mouth Accessory",
+      "value": "None"
+    },
+    {
+      "trait_type": "Primary Clothing",
+      "value": "Knight Armor"
+    },
+    {
+      "trait_type": "Secondary Clothing",
+      "value": "Lace Dress"
+    },
+    {
+      "trait_type": "Primary Watch",
+      "value": "None"
+    },
+    {
+      "trait_type": "Secondary Watch",
+      "value": "Retro Digital Steel"
+    },
+    {
+      "trait_type": "Hand Interaction",
+      "value": "None"
+    },
+    {
+      "trait_type": "Mental Activity",
+      "value": "Active Smoker & Blinking"
+    },
+    {
+      "trait_type": "Tier",
+      "value": "Common"
+    }
+  ]
+}

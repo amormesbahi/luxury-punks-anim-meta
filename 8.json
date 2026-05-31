@@ -1,0 +1,85 @@
+{
+  "name": "The Plasma Overlord (1/1)",
+  "description": "A high-end collection of luxury cybernetic punks with metallic assets.",
+  "image": "https://raw.githubusercontent.com/amormesbahi/luxury-punks-anim/main/images/8.svg",
+  "animation_url": "https://amormesbahi.github.io/luxury-punks-anim/html/8.html",
+  "external_url": "https://amormesbahi.github.io/luxury-punks-anim/html/8.html",
+  "attributes": [
+    {
+      "trait_type": "Primary Background",
+      "value": "Neon Pulse #9"
+    },
+    {
+      "trait_type": "Secondary Background",
+      "value": "Amber Circuit"
+    },
+    {
+      "trait_type": "Skin Tone",
+      "value": "Molten Chrome"
+    },
+    {
+      "trait_type": "Archetype Base",
+      "value": "Alien Profile"
+    },
+    {
+      "trait_type": "Gender",
+      "value": "male"
+    },
+    {
+      "trait_type": "Headwear",
+      "value": "None"
+    },
+    {
+      "trait_type": "Eyewear",
+      "value": "None"
+    },
+    {
+      "trait_type": "Facial Hair",
+      "value": "None"
+    },
+    {
+      "trait_type": "Lip Color",
+      "value": "None"
+    },
+    {
+      "trait_type": "Earring Set",
+      "value": "None"
+    },
+    {
+      "trait_type": "Neckwear",
+      "value": "None"
+    },
+    {
+      "trait_type": "Mouth Accessory",
+      "value": "LEGENDARY: Plasma Overlord Shield (Animated)"
+    },
+    {
+      "trait_type": "Primary Clothing",
+      "value": "Brick Domino Elite"
+    },
+    {
+      "trait_type": "Secondary Clothing",
+      "value": "Gold Chainmail"
+    },
+    {
+      "trait_type": "Primary Watch",
+      "value": "LEGENDARY: Ruby Reactor"
+    },
+    {
+      "trait_type": "Secondary Watch",
+      "value": "Oyster Professional"
+    },
+    {
+      "trait_type": "Hand Interaction",
+      "value": "Peace Sign"
+    },
+    {
+      "trait_type": "Mental Activity",
+      "value": "Scanning Cyber Laser"
+    },
+    {
+      "trait_type": "Tier",
+      "value": "Legendary"
+    }
+  ]
+}

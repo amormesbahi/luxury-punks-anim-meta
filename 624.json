@@ -1,0 +1,85 @@
+{
+  "name": "Luxury Punks #624",
+  "description": "A high-end collection of luxury cybernetic punks with metallic assets.",
+  "image": "https://raw.githubusercontent.com/amormesbahi/luxury-punks-anim/main/images/624.svg",
+  "animation_url": "https://amormesbahi.github.io/luxury-punks-anim/html/624.html",
+  "external_url": "https://amormesbahi.github.io/luxury-punks-anim/html/624.html",
+  "attributes": [
+    {
+      "trait_type": "Primary Background",
+      "value": "Violet Circuit"
+    },
+    {
+      "trait_type": "Secondary Background",
+      "value": "Rose Wave"
+    },
+    {
+      "trait_type": "Skin Tone",
+      "value": "Natural Beige"
+    },
+    {
+      "trait_type": "Archetype Base",
+      "value": "Male Profile"
+    },
+    {
+      "trait_type": "Gender",
+      "value": "male"
+    },
+    {
+      "trait_type": "Headwear",
+      "value": "Neon Circles"
+    },
+    {
+      "trait_type": "Eyewear",
+      "value": "Standard Eye"
+    },
+    {
+      "trait_type": "Facial Hair",
+      "value": "Clean Shaven"
+    },
+    {
+      "trait_type": "Lip Color",
+      "value": "None"
+    },
+    {
+      "trait_type": "Earring Set",
+      "value": "Emerald Stud"
+    },
+    {
+      "trait_type": "Neckwear",
+      "value": "Neon Onyx Gaiter"
+    },
+    {
+      "trait_type": "Mouth Accessory",
+      "value": "Hyper-Drive Shield (Animated)"
+    },
+    {
+      "trait_type": "Primary Clothing",
+      "value": "Pinstripe Suit"
+    },
+    {
+      "trait_type": "Secondary Clothing",
+      "value": "Glass Fiber White"
+    },
+    {
+      "trait_type": "Primary Watch",
+      "value": "None"
+    },
+    {
+      "trait_type": "Secondary Watch",
+      "value": "Luxury Gold Watch"
+    },
+    {
+      "trait_type": "Hand Interaction",
+      "value": "None"
+    },
+    {
+      "trait_type": "Mental Activity",
+      "value": "Active Smoker & Blinking"
+    },
+    {
+      "trait_type": "Tier",
+      "value": "Common"
+    }
+  ]
+}

@@ -1,0 +1,85 @@
+{
+  "name": "Luxury Punks #1931",
+  "description": "A high-end collection of luxury cybernetic punks with metallic assets.",
+  "image": "https://raw.githubusercontent.com/amormesbahi/luxury-punks-anim/main/images/1931.svg",
+  "animation_url": "https://amormesbahi.github.io/luxury-punks-anim/html/1931.html",
+  "external_url": "https://amormesbahi.github.io/luxury-punks-anim/html/1931.html",
+  "attributes": [
+    {
+      "trait_type": "Primary Background",
+      "value": "Slate Orbit"
+    },
+    {
+      "trait_type": "Secondary Background",
+      "value": "Cyan Circuit"
+    },
+    {
+      "trait_type": "Skin Tone",
+      "value": "Warm Olive"
+    },
+    {
+      "trait_type": "Archetype Base",
+      "value": "Alien Female Profile"
+    },
+    {
+      "trait_type": "Gender",
+      "value": "female"
+    },
+    {
+      "trait_type": "Headwear",
+      "value": "Prismatic Shifting"
+    },
+    {
+      "trait_type": "Eyewear",
+      "value": "Gold Butterfly Shades"
+    },
+    {
+      "trait_type": "Facial Hair",
+      "value": "None"
+    },
+    {
+      "trait_type": "Lip Color",
+      "value": "Ruby Red Lips"
+    },
+    {
+      "trait_type": "Earring Set",
+      "value": "Onyx Spike"
+    },
+    {
+      "trait_type": "Neckwear",
+      "value": "Diamond Star Medallion"
+    },
+    {
+      "trait_type": "Mouth Accessory",
+      "value": "None"
+    },
+    {
+      "trait_type": "Primary Clothing",
+      "value": "Holographic Crop Top"
+    },
+    {
+      "trait_type": "Secondary Clothing",
+      "value": "Leather Jacket"
+    },
+    {
+      "trait_type": "Primary Watch",
+      "value": "None"
+    },
+    {
+      "trait_type": "Secondary Watch",
+      "value": "Luxury Gold Watch"
+    },
+    {
+      "trait_type": "Hand Interaction",
+      "value": "None"
+    },
+    {
+      "trait_type": "Mental Activity",
+      "value": "Active Smoker & Blinking"
+    },
+    {
+      "trait_type": "Tier",
+      "value": "Common"
+    }
+  ]
+}

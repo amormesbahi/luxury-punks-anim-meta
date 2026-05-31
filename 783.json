@@ -1,0 +1,105 @@
+{
+  "name": "Luxury Punks #783",
+  "description": "A high-end collection of luxury cybernetic punks with metallic assets.",
+  "image": "https://raw.githubusercontent.com/amormesbahi/luxury-punks-anim/main/images/783.svg",
+  "animation_url": "https://amormesbahi.github.io/luxury-punks-anim/html/783.html",
+  "external_url": "https://amormesbahi.github.io/luxury-punks-anim/html/783.html",
+  "attributes": [
+    {
+      "trait_type": "Primary Background",
+      "value": "Violet Scanline"
+    },
+    {
+      "trait_type": "Secondary Background",
+      "value": "Magenta Pulse"
+    },
+    {
+      "trait_type": "Skin Tone",
+      "value": "Rich Brown"
+    },
+    {
+      "trait_type": "Archetype Base",
+      "value": "Male Profile"
+    },
+    {
+      "trait_type": "Gender",
+      "value": "male"
+    },
+    {
+      "trait_type": "Headwear",
+      "value": "Bio-luminescent Live Spikes"
+    },
+    {
+      "trait_type": "Eyewear",
+      "value": "Pearl Browline Glasses"
+    },
+    {
+      "trait_type": "Facial Hair",
+      "value": "Full Bushy Beard"
+    },
+    {
+      "trait_type": "Lip Color",
+      "value": "None"
+    },
+    {
+      "trait_type": "Earring Set",
+      "value": "Diamond Stud"
+    },
+    {
+      "trait_type": "Neckwear",
+      "value": "Holographic Silver Cord"
+    },
+    {
+      "trait_type": "Mouth Accessory",
+      "value": "Rose Gold Cyber Mask"
+    },
+    {
+      "trait_type": "Primary Clothing",
+      "value": "Brick Domino Elite"
+    },
+    {
+      "trait_type": "Secondary Clothing",
+      "value": "Bronze Chainmail"
+    },
+    {
+      "trait_type": "Primary Watch",
+      "value": "Oyster Professional"
+    },
+    {
+      "trait_type": "Secondary Watch",
+      "value": "Cyber Holograph"
+    },
+    {
+      "trait_type": "Hand Interaction",
+      "value": "Hand Shake"
+    },
+    {
+      "trait_type": "Mental Activity",
+      "value": "Rapid Eye Twitch"
+    },
+    {
+      "trait_type": "Tier",
+      "value": "Common"
+    },
+    {
+      "trait_type": "Watch Case",
+      "value": "Diamond Rhombus"
+    },
+    {
+      "trait_type": "Watch Bezel",
+      "value": "Diver Base"
+    },
+    {
+      "trait_type": "Watch Dial",
+      "value": "Minimal"
+    },
+    {
+      "trait_type": "Watch Metal",
+      "value": "Vintage Bronze"
+    },
+    {
+      "trait_type": "Watch Face",
+      "value": "Racing Green"
+    }
+  ]
+}

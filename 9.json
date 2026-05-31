@@ -1,0 +1,85 @@
+{
+  "name": "The Diamond Goddess (1/1)",
+  "description": "A high-end collection of luxury cybernetic punks with metallic assets.",
+  "image": "https://raw.githubusercontent.com/amormesbahi/luxury-punks-anim/main/images/9.svg",
+  "animation_url": "https://amormesbahi.github.io/luxury-punks-anim/html/9.html",
+  "external_url": "https://amormesbahi.github.io/luxury-punks-anim/html/9.html",
+  "attributes": [
+    {
+      "trait_type": "Primary Background",
+      "value": "Strobe Light #10"
+    },
+    {
+      "trait_type": "Secondary Background",
+      "value": "Amber Static"
+    },
+    {
+      "trait_type": "Skin Tone",
+      "value": "Diamond Crystal"
+    },
+    {
+      "trait_type": "Archetype Base",
+      "value": "Sharp Angular Female"
+    },
+    {
+      "trait_type": "Gender",
+      "value": "female"
+    },
+    {
+      "trait_type": "Headwear",
+      "value": "Diamond Tiara"
+    },
+    {
+      "trait_type": "Eyewear",
+      "value": "LEGENDARY: Prism Diamond Monocle"
+    },
+    {
+      "trait_type": "Facial Hair",
+      "value": "None"
+    },
+    {
+      "trait_type": "Lip Color",
+      "value": "Diamond Studded Lips"
+    },
+    {
+      "trait_type": "Earring Set",
+      "value": "Diamond Chandelier"
+    },
+    {
+      "trait_type": "Neckwear",
+      "value": "Pearl Necklace"
+    },
+    {
+      "trait_type": "Mouth Accessory",
+      "value": "None"
+    },
+    {
+      "trait_type": "Primary Clothing",
+      "value": "Neon Top"
+    },
+    {
+      "trait_type": "Secondary Clothing",
+      "value": "Nerdy Leather Punk"
+    },
+    {
+      "trait_type": "Primary Watch",
+      "value": "LEGENDARY: Sapphire Horizon"
+    },
+    {
+      "trait_type": "Secondary Watch",
+      "value": "Royal Octagon"
+    },
+    {
+      "trait_type": "Hand Interaction",
+      "value": "Thumb Up"
+    },
+    {
+      "trait_type": "Mental Activity",
+      "value": "Pulsing Iris (Hypnotic)"
+    },
+    {
+      "trait_type": "Tier",
+      "value": "Legendary"
+    }
+  ]
+}

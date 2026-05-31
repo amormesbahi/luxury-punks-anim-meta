@@ -1,0 +1,85 @@
+{
+  "name": "Luxury Punks #440",
+  "description": "A high-end collection of luxury cybernetic punks with metallic assets.",
+  "image": "https://raw.githubusercontent.com/amormesbahi/luxury-punks-anim/main/images/440.svg",
+  "animation_url": "https://amormesbahi.github.io/luxury-punks-anim/html/440.html",
+  "external_url": "https://amormesbahi.github.io/luxury-punks-anim/html/440.html",
+  "attributes": [
+    {
+      "trait_type": "Primary Background",
+      "value": "Magenta Orbit"
+    },
+    {
+      "trait_type": "Secondary Background",
+      "value": "Orange Matrix"
+    },
+    {
+      "trait_type": "Skin Tone",
+      "value": "Rich Brown"
+    },
+    {
+      "trait_type": "Archetype Base",
+      "value": "Heavy Ape Profile"
+    },
+    {
+      "trait_type": "Gender",
+      "value": "male"
+    },
+    {
+      "trait_type": "Headwear",
+      "value": "Ethereal Circles"
+    },
+    {
+      "trait_type": "Eyewear",
+      "value": "None"
+    },
+    {
+      "trait_type": "Facial Hair",
+      "value": "Shadow Beard"
+    },
+    {
+      "trait_type": "Lip Color",
+      "value": "None"
+    },
+    {
+      "trait_type": "Earring Set",
+      "value": "Gold Hoop"
+    },
+    {
+      "trait_type": "Neckwear",
+      "value": "Animated Carbon Gaiter"
+    },
+    {
+      "trait_type": "Mouth Accessory",
+      "value": "Neon X-Scan Shield (Animated)"
+    },
+    {
+      "trait_type": "Primary Clothing",
+      "value": "Glass Fiber Nebula"
+    },
+    {
+      "trait_type": "Secondary Clothing",
+      "value": "Shadow Cloak"
+    },
+    {
+      "trait_type": "Primary Watch",
+      "value": "None"
+    },
+    {
+      "trait_type": "Secondary Watch",
+      "value": "Oyster Professional"
+    },
+    {
+      "trait_type": "Hand Interaction",
+      "value": "None"
+    },
+    {
+      "trait_type": "Mental Activity",
+      "value": "Pulsing Iris (Hypnotic)"
+    },
+    {
+      "trait_type": "Tier",
+      "value": "Common"
+    }
+  ]
+}

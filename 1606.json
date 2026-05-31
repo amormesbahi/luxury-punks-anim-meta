@@ -1,0 +1,105 @@
+{
+  "name": "Luxury Punks #1606",
+  "description": "A high-end collection of luxury cybernetic punks with metallic assets.",
+  "image": "https://raw.githubusercontent.com/amormesbahi/luxury-punks-anim/main/images/1606.svg",
+  "animation_url": "https://amormesbahi.github.io/luxury-punks-anim/html/1606.html",
+  "external_url": "https://amormesbahi.github.io/luxury-punks-anim/html/1606.html",
+  "attributes": [
+    {
+      "trait_type": "Primary Background",
+      "value": "Amber Pulse"
+    },
+    {
+      "trait_type": "Secondary Background",
+      "value": "Sky Static"
+    },
+    {
+      "trait_type": "Skin Tone",
+      "value": "Holographic Iridescent"
+    },
+    {
+      "trait_type": "Archetype Base",
+      "value": "Heavy Ape Profile"
+    },
+    {
+      "trait_type": "Gender",
+      "value": "male"
+    },
+    {
+      "trait_type": "Headwear",
+      "value": "Bleached Blond Spikes"
+    },
+    {
+      "trait_type": "Eyewear",
+      "value": "None"
+    },
+    {
+      "trait_type": "Facial Hair",
+      "value": "Shadow Beard"
+    },
+    {
+      "trait_type": "Lip Color",
+      "value": "None"
+    },
+    {
+      "trait_type": "Earring Set",
+      "value": "Diamond Stud"
+    },
+    {
+      "trait_type": "Neckwear",
+      "value": "Silver Ball Chain"
+    },
+    {
+      "trait_type": "Mouth Accessory",
+      "value": "Neon X-Scan Shield (Animated)"
+    },
+    {
+      "trait_type": "Primary Clothing",
+      "value": "Holographic Jacket"
+    },
+    {
+      "trait_type": "Secondary Clothing",
+      "value": "White Tuxedo"
+    },
+    {
+      "trait_type": "Primary Watch",
+      "value": "Random Custom Watch"
+    },
+    {
+      "trait_type": "Secondary Watch",
+      "value": "Luxury Gold Watch"
+    },
+    {
+      "trait_type": "Hand Interaction",
+      "value": "Thumb Up"
+    },
+    {
+      "trait_type": "Mental Activity",
+      "value": "Static Punk"
+    },
+    {
+      "trait_type": "Tier",
+      "value": "Rare"
+    },
+    {
+      "trait_type": "Watch Case",
+      "value": "Hexagon Stealth"
+    },
+    {
+      "trait_type": "Watch Bezel",
+      "value": "Diamond Encrusted"
+    },
+    {
+      "trait_type": "Watch Dial",
+      "value": "Honeycomb"
+    },
+    {
+      "trait_type": "Watch Metal",
+      "value": "Stainless Steel"
+    },
+    {
+      "trait_type": "Watch Face",
+      "value": "Onyx Black"
+    }
+  ]
+}

@@ -1,0 +1,85 @@
+{
+  "name": "Luxury Punks #1182",
+  "description": "A high-end collection of luxury cybernetic punks with metallic assets.",
+  "image": "https://raw.githubusercontent.com/amormesbahi/luxury-punks-anim/main/images/1182.svg",
+  "animation_url": "https://amormesbahi.github.io/luxury-punks-anim/html/1182.html",
+  "external_url": "https://amormesbahi.github.io/luxury-punks-anim/html/1182.html",
+  "attributes": [
+    {
+      "trait_type": "Primary Background",
+      "value": "Cyan Orbit"
+    },
+    {
+      "trait_type": "Secondary Background",
+      "value": "Indigo Wave"
+    },
+    {
+      "trait_type": "Skin Tone",
+      "value": "LEGENDARY: Ethereal Ghost"
+    },
+    {
+      "trait_type": "Archetype Base",
+      "value": "Sharp Angular Female"
+    },
+    {
+      "trait_type": "Gender",
+      "value": "female"
+    },
+    {
+      "trait_type": "Headwear",
+      "value": "LEGENDARY: Neon Rainbow Cascade"
+    },
+    {
+      "trait_type": "Eyewear",
+      "value": "Diamond Encrusted Aviators"
+    },
+    {
+      "trait_type": "Facial Hair",
+      "value": "None"
+    },
+    {
+      "trait_type": "Lip Color",
+      "value": "Gold Plated Lips"
+    },
+    {
+      "trait_type": "Earring Set",
+      "value": "Ruby Tear"
+    },
+    {
+      "trait_type": "Neckwear",
+      "value": "Neon Crystal Scarf"
+    },
+    {
+      "trait_type": "Mouth Accessory",
+      "value": "Holographic Round Guard (Animated)"
+    },
+    {
+      "trait_type": "Primary Clothing",
+      "value": "Nerdy Leather Prototype"
+    },
+    {
+      "trait_type": "Secondary Clothing",
+      "value": "Floral Dress"
+    },
+    {
+      "trait_type": "Primary Watch",
+      "value": "None"
+    },
+    {
+      "trait_type": "Secondary Watch",
+      "value": "Royal Octagon"
+    },
+    {
+      "trait_type": "Hand Interaction",
+      "value": "None"
+    },
+    {
+      "trait_type": "Mental Activity",
+      "value": "Pulsing Iris (Hypnotic)"
+    },
+    {
+      "trait_type": "Tier",
+      "value": "Common"
+    }
+  ]
+}

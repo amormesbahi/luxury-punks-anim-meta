@@ -1,0 +1,85 @@
+{
+  "name": "Luxury Punks #836",
+  "description": "A high-end collection of luxury cybernetic punks with metallic assets.",
+  "image": "https://raw.githubusercontent.com/amormesbahi/luxury-punks-anim/main/images/836.svg",
+  "animation_url": "https://amormesbahi.github.io/luxury-punks-anim/html/836.html",
+  "external_url": "https://amormesbahi.github.io/luxury-punks-anim/html/836.html",
+  "attributes": [
+    {
+      "trait_type": "Primary Background",
+      "value": "Violet Circuit"
+    },
+    {
+      "trait_type": "Secondary Background",
+      "value": "Cyan Particles"
+    },
+    {
+      "trait_type": "Skin Tone",
+      "value": "LEGENDARY: Molten Magma"
+    },
+    {
+      "trait_type": "Archetype Base",
+      "value": "Alien Female Profile"
+    },
+    {
+      "trait_type": "Gender",
+      "value": "female"
+    },
+    {
+      "trait_type": "Headwear",
+      "value": "None"
+    },
+    {
+      "trait_type": "Eyewear",
+      "value": "None"
+    },
+    {
+      "trait_type": "Facial Hair",
+      "value": "None"
+    },
+    {
+      "trait_type": "Lip Color",
+      "value": "Neon Cyan Lips"
+    },
+    {
+      "trait_type": "Earring Set",
+      "value": "None"
+    },
+    {
+      "trait_type": "Neckwear",
+      "value": "Floating Silver Gaiter"
+    },
+    {
+      "trait_type": "Mouth Accessory",
+      "value": "Starry Night Shield (Animated)"
+    },
+    {
+      "trait_type": "Primary Clothing",
+      "value": "Bronze Kimono"
+    },
+    {
+      "trait_type": "Secondary Clothing",
+      "value": "Blossom Lily Lavender"
+    },
+    {
+      "trait_type": "Primary Watch",
+      "value": "None"
+    },
+    {
+      "trait_type": "Secondary Watch",
+      "value": "Oyster Professional"
+    },
+    {
+      "trait_type": "Hand Interaction",
+      "value": "None"
+    },
+    {
+      "trait_type": "Mental Activity",
+      "value": "Static Punk"
+    },
+    {
+      "trait_type": "Tier",
+      "value": "Common"
+    }
+  ]
+}

@@ -1,0 +1,105 @@
+{
+  "name": "Luxury Punks #430",
+  "description": "A high-end collection of luxury cybernetic punks with metallic assets.",
+  "image": "https://raw.githubusercontent.com/amormesbahi/luxury-punks-anim/main/images/430.svg",
+  "animation_url": "https://amormesbahi.github.io/luxury-punks-anim/html/430.html",
+  "external_url": "https://amormesbahi.github.io/luxury-punks-anim/html/430.html",
+  "attributes": [
+    {
+      "trait_type": "Primary Background",
+      "value": "Amber Pulse"
+    },
+    {
+      "trait_type": "Secondary Background",
+      "value": "Magenta Matrix"
+    },
+    {
+      "trait_type": "Skin Tone",
+      "value": "LEGENDARY: Molten Magma"
+    },
+    {
+      "trait_type": "Archetype Base",
+      "value": "Alien Profile"
+    },
+    {
+      "trait_type": "Gender",
+      "value": "male"
+    },
+    {
+      "trait_type": "Headwear",
+      "value": "Bandana Wrap"
+    },
+    {
+      "trait_type": "Eyewear",
+      "value": "None"
+    },
+    {
+      "trait_type": "Facial Hair",
+      "value": "Clean Shaven"
+    },
+    {
+      "trait_type": "Lip Color",
+      "value": "None"
+    },
+    {
+      "trait_type": "Earring Set",
+      "value": "Gold Hoop"
+    },
+    {
+      "trait_type": "Neckwear",
+      "value": "Animated Onyx Coin"
+    },
+    {
+      "trait_type": "Mouth Accessory",
+      "value": "Opal Shimmer Shield"
+    },
+    {
+      "trait_type": "Primary Clothing",
+      "value": "Glass Fiber Void"
+    },
+    {
+      "trait_type": "Secondary Clothing",
+      "value": "Royal Suit"
+    },
+    {
+      "trait_type": "Primary Watch",
+      "value": "Retro Digital Steel"
+    },
+    {
+      "trait_type": "Secondary Watch",
+      "value": "Luxury Gold Watch"
+    },
+    {
+      "trait_type": "Hand Interaction",
+      "value": "Pointing Hand"
+    },
+    {
+      "trait_type": "Mental Activity",
+      "value": "Suspicious Squint"
+    },
+    {
+      "trait_type": "Tier",
+      "value": "Common"
+    },
+    {
+      "trait_type": "Watch Case",
+      "value": "Square Tank"
+    },
+    {
+      "trait_type": "Watch Bezel",
+      "value": "Greek Key (Geometric)"
+    },
+    {
+      "trait_type": "Watch Dial",
+      "value": "Carbon Fiber"
+    },
+    {
+      "trait_type": "Watch Metal",
+      "value": "Stainless Steel"
+    },
+    {
+      "trait_type": "Watch Face",
+      "value": "Snow White"
+    }
+  ]
+}

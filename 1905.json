@@ -1,0 +1,105 @@
+{
+  "name": "Luxury Punks #1905",
+  "description": "A high-end collection of luxury cybernetic punks with metallic assets.",
+  "image": "https://raw.githubusercontent.com/amormesbahi/luxury-punks-anim/main/images/1905.svg",
+  "animation_url": "https://amormesbahi.github.io/luxury-punks-anim/html/1905.html",
+  "external_url": "https://amormesbahi.github.io/luxury-punks-anim/html/1905.html",
+  "attributes": [
+    {
+      "trait_type": "Primary Background",
+      "value": "Slate Scanline"
+    },
+    {
+      "trait_type": "Secondary Background",
+      "value": "Slate Wave"
+    },
+    {
+      "trait_type": "Skin Tone",
+      "value": "LEGENDARY: Ethereal Ghost"
+    },
+    {
+      "trait_type": "Archetype Base",
+      "value": "Soft Female Profile"
+    },
+    {
+      "trait_type": "Gender",
+      "value": "female"
+    },
+    {
+      "trait_type": "Headwear",
+      "value": "Curly Pixie Cut"
+    },
+    {
+      "trait_type": "Eyewear",
+      "value": "Crystal Orbit Specs (Animated)"
+    },
+    {
+      "trait_type": "Facial Hair",
+      "value": "None"
+    },
+    {
+      "trait_type": "Lip Color",
+      "value": "Dark Purple Lips"
+    },
+    {
+      "trait_type": "Earring Set",
+      "value": "Diamond Stud"
+    },
+    {
+      "trait_type": "Neckwear",
+      "value": "Holographic Diamond Choker"
+    },
+    {
+      "trait_type": "Mouth Accessory",
+      "value": "None"
+    },
+    {
+      "trait_type": "Primary Clothing",
+      "value": "Obsidian Corset"
+    },
+    {
+      "trait_type": "Secondary Clothing",
+      "value": "Business Suit"
+    },
+    {
+      "trait_type": "Primary Watch",
+      "value": "Retro Digital Steel"
+    },
+    {
+      "trait_type": "Secondary Watch",
+      "value": "Royal Octagon"
+    },
+    {
+      "trait_type": "Hand Interaction",
+      "value": "Peace Sign"
+    },
+    {
+      "trait_type": "Mental Activity",
+      "value": "Rapid Eye Twitch"
+    },
+    {
+      "trait_type": "Tier",
+      "value": "Common"
+    },
+    {
+      "trait_type": "Watch Case",
+      "value": "Square Tank"
+    },
+    {
+      "trait_type": "Watch Bezel",
+      "value": "GMT Split"
+    },
+    {
+      "trait_type": "Watch Dial",
+      "value": "Minimal"
+    },
+    {
+      "trait_type": "Watch Metal",
+      "value": "Stainless Steel"
+    },
+    {
+      "trait_type": "Watch Face",
+      "value": "Snow White"
+    }
+  ]
+}

@@ -1,0 +1,85 @@
+{
+  "name": "Luxury Punks #979",
+  "description": "A high-end collection of luxury cybernetic punks with metallic assets.",
+  "image": "https://raw.githubusercontent.com/amormesbahi/luxury-punks-anim/main/images/979.svg",
+  "animation_url": "https://amormesbahi.github.io/luxury-punks-anim/html/979.html",
+  "external_url": "https://amormesbahi.github.io/luxury-punks-anim/html/979.html",
+  "attributes": [
+    {
+      "trait_type": "Primary Background",
+      "value": "Cyan Matrix"
+    },
+    {
+      "trait_type": "Secondary Background",
+      "value": "Sky Particles"
+    },
+    {
+      "trait_type": "Skin Tone",
+      "value": "Rich Brown"
+    },
+    {
+      "trait_type": "Archetype Base",
+      "value": "Male Profile"
+    },
+    {
+      "trait_type": "Gender",
+      "value": "male"
+    },
+    {
+      "trait_type": "Headwear",
+      "value": "Curly Top Fade"
+    },
+    {
+      "trait_type": "Eyewear",
+      "value": "Platinum Half-Rim"
+    },
+    {
+      "trait_type": "Facial Hair",
+      "value": "Clean Shaven"
+    },
+    {
+      "trait_type": "Lip Color",
+      "value": "None"
+    },
+    {
+      "trait_type": "Earring Set",
+      "value": "Emerald Stud"
+    },
+    {
+      "trait_type": "Neckwear",
+      "value": "Onyx Collar"
+    },
+    {
+      "trait_type": "Mouth Accessory",
+      "value": "Ruby X-Rayon Filter"
+    },
+    {
+      "trait_type": "Primary Clothing",
+      "value": "Cybernetic Exosuit"
+    },
+    {
+      "trait_type": "Secondary Clothing",
+      "value": "Velvet Suit"
+    },
+    {
+      "trait_type": "Primary Watch",
+      "value": "None"
+    },
+    {
+      "trait_type": "Secondary Watch",
+      "value": "Oyster Professional"
+    },
+    {
+      "trait_type": "Hand Interaction",
+      "value": "None"
+    },
+    {
+      "trait_type": "Mental Activity",
+      "value": "Pulsing Iris (Hypnotic)"
+    },
+    {
+      "trait_type": "Tier",
+      "value": "Rare"
+    }
+  ]
+}

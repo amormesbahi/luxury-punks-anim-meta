@@ -1,0 +1,85 @@
+{
+  "name": "Legendary Punk #908",
+  "description": "A high-end collection of luxury cybernetic punks with metallic assets.",
+  "image": "https://raw.githubusercontent.com/amormesbahi/luxury-punks-anim/main/images/908.svg",
+  "animation_url": "https://amormesbahi.github.io/luxury-punks-anim/html/908.html",
+  "external_url": "https://amormesbahi.github.io/luxury-punks-anim/html/908.html",
+  "attributes": [
+    {
+      "trait_type": "Primary Background",
+      "value": "Midnight Sun #29"
+    },
+    {
+      "trait_type": "Secondary Background",
+      "value": "Sky Scanline"
+    },
+    {
+      "trait_type": "Skin Tone",
+      "value": "Cosmic Galaxy"
+    },
+    {
+      "trait_type": "Archetype Base",
+      "value": "Soft Female Profile"
+    },
+    {
+      "trait_type": "Gender",
+      "value": "female"
+    },
+    {
+      "trait_type": "Headwear",
+      "value": "Legendary Spiky Hair"
+    },
+    {
+      "trait_type": "Eyewear",
+      "value": "LEGENDARY: Prism Diamond Monocle"
+    },
+    {
+      "trait_type": "Facial Hair",
+      "value": "None"
+    },
+    {
+      "trait_type": "Lip Color",
+      "value": "Ruby Red Lips"
+    },
+    {
+      "trait_type": "Earring Set",
+      "value": "Onyx Spike"
+    },
+    {
+      "trait_type": "Neckwear",
+      "value": "Plasma Diamond Chain"
+    },
+    {
+      "trait_type": "Mouth Accessory",
+      "value": "None"
+    },
+    {
+      "trait_type": "Primary Clothing",
+      "value": "Blossom Lily Gold"
+    },
+    {
+      "trait_type": "Secondary Clothing",
+      "value": "Camo Jacket"
+    },
+    {
+      "trait_type": "Primary Watch",
+      "value": "LEGENDARY: Eternal Gear"
+    },
+    {
+      "trait_type": "Secondary Watch",
+      "value": "Royal Octagon"
+    },
+    {
+      "trait_type": "Hand Interaction",
+      "value": "Thumb Up"
+    },
+    {
+      "trait_type": "Mental Activity",
+      "value": "Active Smoker & Blinking"
+    },
+    {
+      "trait_type": "Tier",
+      "value": "Legendary"
+    }
+  ]
+}

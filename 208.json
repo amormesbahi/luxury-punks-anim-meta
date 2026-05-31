@@ -1,0 +1,85 @@
+{
+  "name": "Luxury Punks #208",
+  "description": "A high-end collection of luxury cybernetic punks with metallic assets.",
+  "image": "https://raw.githubusercontent.com/amormesbahi/luxury-punks-anim/main/images/208.svg",
+  "animation_url": "https://amormesbahi.github.io/luxury-punks-anim/html/208.html",
+  "external_url": "https://amormesbahi.github.io/luxury-punks-anim/html/208.html",
+  "attributes": [
+    {
+      "trait_type": "Primary Background",
+      "value": "Sky Scanline"
+    },
+    {
+      "trait_type": "Secondary Background",
+      "value": "Orange Matrix"
+    },
+    {
+      "trait_type": "Skin Tone",
+      "value": "Rich Brown"
+    },
+    {
+      "trait_type": "Archetype Base",
+      "value": "Sharp Angular Female"
+    },
+    {
+      "trait_type": "Gender",
+      "value": "female"
+    },
+    {
+      "trait_type": "Headwear",
+      "value": "Galactic Curls"
+    },
+    {
+      "trait_type": "Eyewear",
+      "value": "Sapphire Shield Visor"
+    },
+    {
+      "trait_type": "Facial Hair",
+      "value": "None"
+    },
+    {
+      "trait_type": "Lip Color",
+      "value": "Diamond Studded Lips"
+    },
+    {
+      "trait_type": "Earring Set",
+      "value": "None"
+    },
+    {
+      "trait_type": "Neckwear",
+      "value": "Floating Crystal Choker"
+    },
+    {
+      "trait_type": "Mouth Accessory",
+      "value": "Holographic Round Guard (Animated)"
+    },
+    {
+      "trait_type": "Primary Clothing",
+      "value": "None"
+    },
+    {
+      "trait_type": "Secondary Clothing",
+      "value": "Flannel Shirt"
+    },
+    {
+      "trait_type": "Primary Watch",
+      "value": "None"
+    },
+    {
+      "trait_type": "Secondary Watch",
+      "value": "Retro Digital Steel"
+    },
+    {
+      "trait_type": "Hand Interaction",
+      "value": "None"
+    },
+    {
+      "trait_type": "Mental Activity",
+      "value": "Static Punk"
+    },
+    {
+      "trait_type": "Tier",
+      "value": "Common"
+    }
+  ]
+}

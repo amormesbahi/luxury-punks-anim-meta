@@ -1,0 +1,85 @@
+{
+  "name": "Neuromancer Architect (1/1)",
+  "description": "A high-end collection of luxury cybernetic punks with metallic assets.",
+  "image": "https://raw.githubusercontent.com/amormesbahi/luxury-punks-anim/main/images/3.svg",
+  "animation_url": "https://amormesbahi.github.io/luxury-punks-anim/html/3.html",
+  "external_url": "https://amormesbahi.github.io/luxury-punks-anim/html/3.html",
+  "attributes": [
+    {
+      "trait_type": "Primary Background",
+      "value": "Deep Sea Abyss #4"
+    },
+    {
+      "trait_type": "Secondary Background",
+      "value": "Amber Matrix"
+    },
+    {
+      "trait_type": "Skin Tone",
+      "value": "Holographic Iridescent"
+    },
+    {
+      "trait_type": "Archetype Base",
+      "value": "Sharp Angular Female"
+    },
+    {
+      "trait_type": "Gender",
+      "value": "female"
+    },
+    {
+      "trait_type": "Headwear",
+      "value": "Side Ponytail"
+    },
+    {
+      "trait_type": "Eyewear",
+      "value": "LEGENDARY: Rainbow Neural Link (Animated)"
+    },
+    {
+      "trait_type": "Facial Hair",
+      "value": "None"
+    },
+    {
+      "trait_type": "Lip Color",
+      "value": "Neon Cyan Lips"
+    },
+    {
+      "trait_type": "Earring Set",
+      "value": "Diamond Stud"
+    },
+    {
+      "trait_type": "Neckwear",
+      "value": "Black Choker"
+    },
+    {
+      "trait_type": "Mouth Accessory",
+      "value": "None"
+    },
+    {
+      "trait_type": "Primary Clothing",
+      "value": "Business Suit"
+    },
+    {
+      "trait_type": "Secondary Clothing",
+      "value": "Silk Kimono"
+    },
+    {
+      "trait_type": "Primary Watch",
+      "value": "LEGENDARY: Hyperion Phase"
+    },
+    {
+      "trait_type": "Secondary Watch",
+      "value": "Luxury Gold Watch"
+    },
+    {
+      "trait_type": "Hand Interaction",
+      "value": "Thumb Up"
+    },
+    {
+      "trait_type": "Mental Activity",
+      "value": "Scanning Cyber Laser"
+    },
+    {
+      "trait_type": "Tier",
+      "value": "Legendary"
+    }
+  ]
+}

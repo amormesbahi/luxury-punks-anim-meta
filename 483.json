@@ -1,0 +1,85 @@
+{
+  "name": "Luxury Punks #483",
+  "description": "A high-end collection of luxury cybernetic punks with metallic assets.",
+  "image": "https://raw.githubusercontent.com/amormesbahi/luxury-punks-anim/main/images/483.svg",
+  "animation_url": "https://amormesbahi.github.io/luxury-punks-anim/html/483.html",
+  "external_url": "https://amormesbahi.github.io/luxury-punks-anim/html/483.html",
+  "attributes": [
+    {
+      "trait_type": "Primary Background",
+      "value": "Orange Static"
+    },
+    {
+      "trait_type": "Secondary Background",
+      "value": "Amber Circuit"
+    },
+    {
+      "trait_type": "Skin Tone",
+      "value": "Warm Olive"
+    },
+    {
+      "trait_type": "Archetype Base",
+      "value": "Alien Profile"
+    },
+    {
+      "trait_type": "Gender",
+      "value": "male"
+    },
+    {
+      "trait_type": "Headwear",
+      "value": "Bio-luminescent Shifting"
+    },
+    {
+      "trait_type": "Eyewear",
+      "value": "None"
+    },
+    {
+      "trait_type": "Facial Hair",
+      "value": "Full Bushy Beard"
+    },
+    {
+      "trait_type": "Lip Color",
+      "value": "None"
+    },
+    {
+      "trait_type": "Earring Set",
+      "value": "Emerald Stud"
+    },
+    {
+      "trait_type": "Neckwear",
+      "value": "Diamond Star Medallion"
+    },
+    {
+      "trait_type": "Mouth Accessory",
+      "value": "Infinity Loop Filter (Animated)"
+    },
+    {
+      "trait_type": "Primary Clothing",
+      "value": "Gold Chainmail"
+    },
+    {
+      "trait_type": "Secondary Clothing",
+      "value": "None"
+    },
+    {
+      "trait_type": "Primary Watch",
+      "value": "None"
+    },
+    {
+      "trait_type": "Secondary Watch",
+      "value": "Luxury Gold Watch"
+    },
+    {
+      "trait_type": "Hand Interaction",
+      "value": "None"
+    },
+    {
+      "trait_type": "Mental Activity",
+      "value": "Static Punk"
+    },
+    {
+      "trait_type": "Tier",
+      "value": "Common"
+    }
+  ]
+}

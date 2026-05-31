@@ -1,0 +1,85 @@
+{
+  "name": "Luxury Punks #1920",
+  "description": "A high-end collection of luxury cybernetic punks with metallic assets.",
+  "image": "https://raw.githubusercontent.com/amormesbahi/luxury-punks-anim/main/images/1920.svg",
+  "animation_url": "https://amormesbahi.github.io/luxury-punks-anim/html/1920.html",
+  "external_url": "https://amormesbahi.github.io/luxury-punks-anim/html/1920.html",
+  "attributes": [
+    {
+      "trait_type": "Primary Background",
+      "value": "Amber Static"
+    },
+    {
+      "trait_type": "Secondary Background",
+      "value": "Sky Orbit"
+    },
+    {
+      "trait_type": "Skin Tone",
+      "value": "LEGENDARY: Neon Plasma"
+    },
+    {
+      "trait_type": "Archetype Base",
+      "value": "Alien Female Profile"
+    },
+    {
+      "trait_type": "Gender",
+      "value": "female"
+    },
+    {
+      "trait_type": "Headwear",
+      "value": "Crimson High Bun"
+    },
+    {
+      "trait_type": "Eyewear",
+      "value": "LEGENDARY: Cyber Dragon Gaze (Animated)"
+    },
+    {
+      "trait_type": "Facial Hair",
+      "value": "None"
+    },
+    {
+      "trait_type": "Lip Color",
+      "value": "Diamond Studded Lips"
+    },
+    {
+      "trait_type": "Earring Set",
+      "value": "None"
+    },
+    {
+      "trait_type": "Neckwear",
+      "value": "Plasma Carbon Stole"
+    },
+    {
+      "trait_type": "Mouth Accessory",
+      "value": "Rose Gold Cyber Mask"
+    },
+    {
+      "trait_type": "Primary Clothing",
+      "value": "Wavy Ships Prototype"
+    },
+    {
+      "trait_type": "Secondary Clothing",
+      "value": "Nerdy Leather Tech"
+    },
+    {
+      "trait_type": "Primary Watch",
+      "value": "None"
+    },
+    {
+      "trait_type": "Secondary Watch",
+      "value": "Retro Digital Steel"
+    },
+    {
+      "trait_type": "Hand Interaction",
+      "value": "None"
+    },
+    {
+      "trait_type": "Mental Activity",
+      "value": "Suspicious Squint"
+    },
+    {
+      "trait_type": "Tier",
+      "value": "Common"
+    }
+  ]
+}

@@ -1,0 +1,85 @@
+{
+  "name": "Legendary Punk #20",
+  "description": "A high-end collection of luxury cybernetic punks with metallic assets.",
+  "image": "https://raw.githubusercontent.com/amormesbahi/luxury-punks-anim/main/images/20.svg",
+  "animation_url": "https://amormesbahi.github.io/luxury-punks-anim/html/20.html",
+  "external_url": "https://amormesbahi.github.io/luxury-punks-anim/html/20.html",
+  "attributes": [
+    {
+      "trait_type": "Primary Background",
+      "value": "Toxic Gas #21"
+    },
+    {
+      "trait_type": "Secondary Background",
+      "value": "Magenta Static"
+    },
+    {
+      "trait_type": "Skin Tone",
+      "value": "Liquid Mercury"
+    },
+    {
+      "trait_type": "Archetype Base",
+      "value": "Soft Female Profile"
+    },
+    {
+      "trait_type": "Gender",
+      "value": "female"
+    },
+    {
+      "trait_type": "Headwear",
+      "value": "Digital Horns"
+    },
+    {
+      "trait_type": "Eyewear",
+      "value": "LEGENDARY: Neon Lazer Rayons (Animated)"
+    },
+    {
+      "trait_type": "Facial Hair",
+      "value": "None"
+    },
+    {
+      "trait_type": "Lip Color",
+      "value": "None"
+    },
+    {
+      "trait_type": "Earring Set",
+      "value": "Gold Hoop"
+    },
+    {
+      "trait_type": "Neckwear",
+      "value": "Holographic Band"
+    },
+    {
+      "trait_type": "Mouth Accessory",
+      "value": "Radiant Sun Breather (Animated)"
+    },
+    {
+      "trait_type": "Primary Clothing",
+      "value": "Flannel Shirt"
+    },
+    {
+      "trait_type": "Secondary Clothing",
+      "value": "Silk Kimono"
+    },
+    {
+      "trait_type": "Primary Watch",
+      "value": "LEGENDARY: Plasma Engine"
+    },
+    {
+      "trait_type": "Secondary Watch",
+      "value": "Royal Octagon"
+    },
+    {
+      "trait_type": "Hand Interaction",
+      "value": "Peace Sign"
+    },
+    {
+      "trait_type": "Mental Activity",
+      "value": "Suspicious Squint"
+    },
+    {
+      "trait_type": "Tier",
+      "value": "Legendary"
+    }
+  ]
+}

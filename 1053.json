@@ -1,0 +1,85 @@
+{
+  "name": "Luxury Punks #1053",
+  "description": "A high-end collection of luxury cybernetic punks with metallic assets.",
+  "image": "https://raw.githubusercontent.com/amormesbahi/luxury-punks-anim/main/images/1053.svg",
+  "animation_url": "https://amormesbahi.github.io/luxury-punks-anim/html/1053.html",
+  "external_url": "https://amormesbahi.github.io/luxury-punks-anim/html/1053.html",
+  "attributes": [
+    {
+      "trait_type": "Primary Background",
+      "value": "Indigo Pulse"
+    },
+    {
+      "trait_type": "Secondary Background",
+      "value": "Slate Grid"
+    },
+    {
+      "trait_type": "Skin Tone",
+      "value": "Deep Mocha"
+    },
+    {
+      "trait_type": "Archetype Base",
+      "value": "Sharp Angular Female"
+    },
+    {
+      "trait_type": "Gender",
+      "value": "female"
+    },
+    {
+      "trait_type": "Headwear",
+      "value": "Neon Fade (Animated)"
+    },
+    {
+      "trait_type": "Eyewear",
+      "value": "None"
+    },
+    {
+      "trait_type": "Facial Hair",
+      "value": "None"
+    },
+    {
+      "trait_type": "Lip Color",
+      "value": "None"
+    },
+    {
+      "trait_type": "Earring Set",
+      "value": "Gold Hoop"
+    },
+    {
+      "trait_type": "Neckwear",
+      "value": "Ancient Jade Disc"
+    },
+    {
+      "trait_type": "Mouth Accessory",
+      "value": "Floating Pixel Mask (Animated)"
+    },
+    {
+      "trait_type": "Primary Clothing",
+      "value": "Plaid Skirt Set"
+    },
+    {
+      "trait_type": "Secondary Clothing",
+      "value": "Nerdy Leather Neon"
+    },
+    {
+      "trait_type": "Primary Watch",
+      "value": "None"
+    },
+    {
+      "trait_type": "Secondary Watch",
+      "value": "Luxury Gold Watch"
+    },
+    {
+      "trait_type": "Hand Interaction",
+      "value": "None"
+    },
+    {
+      "trait_type": "Mental Activity",
+      "value": "Pulsing Iris (Hypnotic)"
+    },
+    {
+      "trait_type": "Tier",
+      "value": "Common"
+    }
+  ]
+}

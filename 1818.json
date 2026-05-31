@@ -1,0 +1,85 @@
+{
+  "name": "Luxury Punks #1818",
+  "description": "A high-end collection of luxury cybernetic punks with metallic assets.",
+  "image": "https://raw.githubusercontent.com/amormesbahi/luxury-punks-anim/main/images/1818.svg",
+  "animation_url": "https://amormesbahi.github.io/luxury-punks-anim/html/1818.html",
+  "external_url": "https://amormesbahi.github.io/luxury-punks-anim/html/1818.html",
+  "attributes": [
+    {
+      "trait_type": "Primary Background",
+      "value": "Lime Grid"
+    },
+    {
+      "trait_type": "Secondary Background",
+      "value": "Slate Particles"
+    },
+    {
+      "trait_type": "Skin Tone",
+      "value": "Diamond Clear"
+    },
+    {
+      "trait_type": "Archetype Base",
+      "value": "Heavy Ape Profile"
+    },
+    {
+      "trait_type": "Gender",
+      "value": "male"
+    },
+    {
+      "trait_type": "Headwear",
+      "value": "Crystal Circles"
+    },
+    {
+      "trait_type": "Eyewear",
+      "value": "LEGENDARY: Galactic Orbit Lens (Animated)"
+    },
+    {
+      "trait_type": "Facial Hair",
+      "value": "Chinstrap"
+    },
+    {
+      "trait_type": "Lip Color",
+      "value": "None"
+    },
+    {
+      "trait_type": "Earring Set",
+      "value": "None"
+    },
+    {
+      "trait_type": "Neckwear",
+      "value": "Gold Thick Chain"
+    },
+    {
+      "trait_type": "Mouth Accessory",
+      "value": "Hyper-Drive Shield (Animated)"
+    },
+    {
+      "trait_type": "Primary Clothing",
+      "value": "Leather Muscle Toxic"
+    },
+    {
+      "trait_type": "Secondary Clothing",
+      "value": "Puffer Jacket"
+    },
+    {
+      "trait_type": "Primary Watch",
+      "value": "None"
+    },
+    {
+      "trait_type": "Secondary Watch",
+      "value": "Oyster Professional"
+    },
+    {
+      "trait_type": "Hand Interaction",
+      "value": "None"
+    },
+    {
+      "trait_type": "Mental Activity",
+      "value": "Pulsing Iris (Hypnotic)"
+    },
+    {
+      "trait_type": "Tier",
+      "value": "Common"
+    }
+  ]
+}

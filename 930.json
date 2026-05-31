@@ -1,0 +1,85 @@
+{
+  "name": "Luxury Punks #930",
+  "description": "A high-end collection of luxury cybernetic punks with metallic assets.",
+  "image": "https://raw.githubusercontent.com/amormesbahi/luxury-punks-anim/main/images/930.svg",
+  "animation_url": "https://amormesbahi.github.io/luxury-punks-anim/html/930.html",
+  "external_url": "https://amormesbahi.github.io/luxury-punks-anim/html/930.html",
+  "attributes": [
+    {
+      "trait_type": "Primary Background",
+      "value": "Slate Pulse"
+    },
+    {
+      "trait_type": "Secondary Background",
+      "value": "Slate Matrix"
+    },
+    {
+      "trait_type": "Skin Tone",
+      "value": "Warm Olive"
+    },
+    {
+      "trait_type": "Archetype Base",
+      "value": "Soft Female Profile"
+    },
+    {
+      "trait_type": "Gender",
+      "value": "female"
+    },
+    {
+      "trait_type": "Headwear",
+      "value": "LEGENDARY: Blooming Crystal Flowers"
+    },
+    {
+      "trait_type": "Eyewear",
+      "value": "Holographic Butterfly (Animated)"
+    },
+    {
+      "trait_type": "Facial Hair",
+      "value": "None"
+    },
+    {
+      "trait_type": "Lip Color",
+      "value": "Ruby Red Lips"
+    },
+    {
+      "trait_type": "Earring Set",
+      "value": "Diamond Chandelier"
+    },
+    {
+      "trait_type": "Neckwear",
+      "value": "Cyber Sigil Pendant"
+    },
+    {
+      "trait_type": "Mouth Accessory",
+      "value": "Starry Night Shield (Animated)"
+    },
+    {
+      "trait_type": "Primary Clothing",
+      "value": "Blossom Lily Prototype"
+    },
+    {
+      "trait_type": "Secondary Clothing",
+      "value": "Nerdy Leather Prototype"
+    },
+    {
+      "trait_type": "Primary Watch",
+      "value": "None"
+    },
+    {
+      "trait_type": "Secondary Watch",
+      "value": "Luxury Gold Watch"
+    },
+    {
+      "trait_type": "Hand Interaction",
+      "value": "None"
+    },
+    {
+      "trait_type": "Mental Activity",
+      "value": "Pulsing Iris (Hypnotic)"
+    },
+    {
+      "trait_type": "Tier",
+      "value": "Common"
+    }
+  ]
+}

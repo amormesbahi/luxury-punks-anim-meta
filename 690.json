@@ -1,0 +1,105 @@
+{
+  "name": "Luxury Punks #690",
+  "description": "A high-end collection of luxury cybernetic punks with metallic assets.",
+  "image": "https://raw.githubusercontent.com/amormesbahi/luxury-punks-anim/main/images/690.svg",
+  "animation_url": "https://amormesbahi.github.io/luxury-punks-anim/html/690.html",
+  "external_url": "https://amormesbahi.github.io/luxury-punks-anim/html/690.html",
+  "attributes": [
+    {
+      "trait_type": "Primary Background",
+      "value": "Slate Particles"
+    },
+    {
+      "trait_type": "Secondary Background",
+      "value": "Orange Static"
+    },
+    {
+      "trait_type": "Skin Tone",
+      "value": "Rich Brown"
+    },
+    {
+      "trait_type": "Archetype Base",
+      "value": "Male Profile"
+    },
+    {
+      "trait_type": "Gender",
+      "value": "male"
+    },
+    {
+      "trait_type": "Headwear",
+      "value": "None"
+    },
+    {
+      "trait_type": "Eyewear",
+      "value": "Ruby Studded Wayfarers"
+    },
+    {
+      "trait_type": "Facial Hair",
+      "value": "Clean Shaven"
+    },
+    {
+      "trait_type": "Lip Color",
+      "value": "None"
+    },
+    {
+      "trait_type": "Earring Set",
+      "value": "None"
+    },
+    {
+      "trait_type": "Neckwear",
+      "value": "Tech-Knit Scarf"
+    },
+    {
+      "trait_type": "Mouth Accessory",
+      "value": "Lime Glow Guard"
+    },
+    {
+      "trait_type": "Primary Clothing",
+      "value": "Brick Domino Toxic"
+    },
+    {
+      "trait_type": "Secondary Clothing",
+      "value": "Golden Hoodie"
+    },
+    {
+      "trait_type": "Primary Watch",
+      "value": "Oyster Professional"
+    },
+    {
+      "trait_type": "Secondary Watch",
+      "value": "Retro Digital Steel"
+    },
+    {
+      "trait_type": "Hand Interaction",
+      "value": "Thumb Up"
+    },
+    {
+      "trait_type": "Mental Activity",
+      "value": "Static Punk"
+    },
+    {
+      "trait_type": "Tier",
+      "value": "Common"
+    },
+    {
+      "trait_type": "Watch Case",
+      "value": "Trinity Knot"
+    },
+    {
+      "trait_type": "Watch Bezel",
+      "value": "Diver Base"
+    },
+    {
+      "trait_type": "Watch Dial",
+      "value": "Chronograph"
+    },
+    {
+      "trait_type": "Watch Metal",
+      "value": "Yellow Gold"
+    },
+    {
+      "trait_type": "Watch Face",
+      "value": "Salmon"
+    }
+  ]
+}

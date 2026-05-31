@@ -1,0 +1,85 @@
+{
+  "name": "Luxury Punks #2108",
+  "description": "A high-end collection of luxury cybernetic punks with metallic assets.",
+  "image": "https://raw.githubusercontent.com/amormesbahi/luxury-punks-anim/main/images/2108.svg",
+  "animation_url": "https://amormesbahi.github.io/luxury-punks-anim/html/2108.html",
+  "external_url": "https://amormesbahi.github.io/luxury-punks-anim/html/2108.html",
+  "attributes": [
+    {
+      "trait_type": "Primary Background",
+      "value": "Slate Pulse"
+    },
+    {
+      "trait_type": "Secondary Background",
+      "value": "Violet Static"
+    },
+    {
+      "trait_type": "Skin Tone",
+      "value": "Rich Brown"
+    },
+    {
+      "trait_type": "Archetype Base",
+      "value": "Alien Profile"
+    },
+    {
+      "trait_type": "Gender",
+      "value": "male"
+    },
+    {
+      "trait_type": "Headwear",
+      "value": "Galactic Leafs"
+    },
+    {
+      "trait_type": "Eyewear",
+      "value": "Chrome Heart Frames"
+    },
+    {
+      "trait_type": "Facial Hair",
+      "value": "Full Bushy Beard"
+    },
+    {
+      "trait_type": "Lip Color",
+      "value": "None"
+    },
+    {
+      "trait_type": "Earring Set",
+      "value": "None"
+    },
+    {
+      "trait_type": "Neckwear",
+      "value": "Holographic Ruby Rope"
+    },
+    {
+      "trait_type": "Mouth Accessory",
+      "value": "Iridescent Crystal Veil"
+    },
+    {
+      "trait_type": "Primary Clothing",
+      "value": "Mesh Shirt"
+    },
+    {
+      "trait_type": "Secondary Clothing",
+      "value": "Graphic Tee"
+    },
+    {
+      "trait_type": "Primary Watch",
+      "value": "None"
+    },
+    {
+      "trait_type": "Secondary Watch",
+      "value": "Oyster Professional"
+    },
+    {
+      "trait_type": "Hand Interaction",
+      "value": "None"
+    },
+    {
+      "trait_type": "Mental Activity",
+      "value": "Active Smoker & Blinking"
+    },
+    {
+      "trait_type": "Tier",
+      "value": "Common"
+    }
+  ]
+}

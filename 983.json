@@ -1,0 +1,85 @@
+{
+  "name": "Legendary Punk #983",
+  "description": "A high-end collection of luxury cybernetic punks with metallic assets.",
+  "image": "https://raw.githubusercontent.com/amormesbahi/luxury-punks-anim/main/images/983.svg",
+  "animation_url": "https://amormesbahi.github.io/luxury-punks-anim/html/983.html",
+  "external_url": "https://amormesbahi.github.io/luxury-punks-anim/html/983.html",
+  "attributes": [
+    {
+      "trait_type": "Primary Background",
+      "value": "Staking #104"
+    },
+    {
+      "trait_type": "Secondary Background",
+      "value": "Orange Static"
+    },
+    {
+      "trait_type": "Skin Tone",
+      "value": "Pure Gold"
+    },
+    {
+      "trait_type": "Archetype Base",
+      "value": "Heavy Ape Profile"
+    },
+    {
+      "trait_type": "Gender",
+      "value": "male"
+    },
+    {
+      "trait_type": "Headwear",
+      "value": "Solar Crown"
+    },
+    {
+      "trait_type": "Eyewear",
+      "value": "None"
+    },
+    {
+      "trait_type": "Facial Hair",
+      "value": "Chinstrap"
+    },
+    {
+      "trait_type": "Lip Color",
+      "value": "None"
+    },
+    {
+      "trait_type": "Earring Set",
+      "value": "Onyx Spike"
+    },
+    {
+      "trait_type": "Neckwear",
+      "value": "Silk Necktie"
+    },
+    {
+      "trait_type": "Mouth Accessory",
+      "value": "None"
+    },
+    {
+      "trait_type": "Primary Clothing",
+      "value": "Neon Trench Coat"
+    },
+    {
+      "trait_type": "Secondary Clothing",
+      "value": "Cyber Suit"
+    },
+    {
+      "trait_type": "Primary Watch",
+      "value": "LEGENDARY: High Definition"
+    },
+    {
+      "trait_type": "Secondary Watch",
+      "value": "Random Custom Watch"
+    },
+    {
+      "trait_type": "Hand Interaction",
+      "value": "Thumb Up"
+    },
+    {
+      "trait_type": "Mental Activity",
+      "value": "Scanning Cyber Laser"
+    },
+    {
+      "trait_type": "Tier",
+      "value": "Legendary"
+    }
+  ]
+}

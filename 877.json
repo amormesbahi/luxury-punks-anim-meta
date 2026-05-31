@@ -1,0 +1,85 @@
+{
+  "name": "Luxury Punks #877",
+  "description": "A high-end collection of luxury cybernetic punks with metallic assets.",
+  "image": "https://raw.githubusercontent.com/amormesbahi/luxury-punks-anim/main/images/877.svg",
+  "animation_url": "https://amormesbahi.github.io/luxury-punks-anim/html/877.html",
+  "external_url": "https://amormesbahi.github.io/luxury-punks-anim/html/877.html",
+  "attributes": [
+    {
+      "trait_type": "Primary Background",
+      "value": "Cyan Pulse"
+    },
+    {
+      "trait_type": "Secondary Background",
+      "value": "Violet Matrix"
+    },
+    {
+      "trait_type": "Skin Tone",
+      "value": "Rich Brown"
+    },
+    {
+      "trait_type": "Archetype Base",
+      "value": "Heavy Ape Profile"
+    },
+    {
+      "trait_type": "Gender",
+      "value": "male"
+    },
+    {
+      "trait_type": "Headwear",
+      "value": "Bio-luminescent Live Spikes"
+    },
+    {
+      "trait_type": "Eyewear",
+      "value": "Plasma Edge Visor (Animated)"
+    },
+    {
+      "trait_type": "Facial Hair",
+      "value": "Shadow Beard"
+    },
+    {
+      "trait_type": "Lip Color",
+      "value": "None"
+    },
+    {
+      "trait_type": "Earring Set",
+      "value": "Diamond Chandelier"
+    },
+    {
+      "trait_type": "Neckwear",
+      "value": "Neon Sapphire Collar"
+    },
+    {
+      "trait_type": "Mouth Accessory",
+      "value": "Radiant Sun Breather (Animated)"
+    },
+    {
+      "trait_type": "Primary Clothing",
+      "value": "Mesh Shirt"
+    },
+    {
+      "trait_type": "Secondary Clothing",
+      "value": "Leather Muscle Jungle"
+    },
+    {
+      "trait_type": "Primary Watch",
+      "value": "None"
+    },
+    {
+      "trait_type": "Secondary Watch",
+      "value": "Retro Digital Steel"
+    },
+    {
+      "trait_type": "Hand Interaction",
+      "value": "None"
+    },
+    {
+      "trait_type": "Mental Activity",
+      "value": "Rapid Eye Twitch"
+    },
+    {
+      "trait_type": "Tier",
+      "value": "Common"
+    }
+  ]
+}
